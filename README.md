@@ -18,6 +18,7 @@ Formation de deux jours (10h) sur la communication en entreprise, avec un fil ro
 | `global-bottom.vue`         | Lecteur de la musique d'ouverture (fichier audio non fourni) |
 | `docs/cover.png`            | Capture de la couverture, affichée dans ce README          |
 | `CREDITS.md`                | Sources de la citation, des modèles illustrés et des polices          |
+| `.github/workflows/slides.yml` | Build et déploiement du deck sur GitHub Pages          |
 
 ## Lancer les slides
 
@@ -37,6 +38,14 @@ npm run export
 ```
 
 En présentation : `→` / `Espace` pour avancer, `o` pour la vue d'ensemble, `p` pour le mode présentateur. Les notes du formateur (consignes, matériel, variantes) sont dans les notes de chaque slide.
+
+## Déploiement
+
+Chaque push sur `main` (ou un lancement manuel depuis l'onglet Actions) construit le deck et le publie sur GitHub Pages : <https://coda-dijon.github.io/comm-en-entreprise/>.
+
+À faire une fois dans le dépôt : *Settings → Pages → Build and deployment → Source : GitHub Actions*.
+
+La musique d'ouverture n'est pas publiée, puisque le fichier audio n'est pas versionné.
 
 ## Musique d'ouverture
 

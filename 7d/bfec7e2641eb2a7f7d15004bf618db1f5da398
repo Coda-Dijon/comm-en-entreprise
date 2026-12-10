@@ -1,0 +1,89 @@
+.gitignore
+  s_9032573c62a148::t_ad052dd7dd708c 1-9
+01.fondamentaux/slides.md
+  s_9032573c62a148::t_c271a7d5a2796f 1-268
+04.visual-management/slides.md
+  s_9032573c62a148::t_7516870429eac2 1-137
+05.prendre-la-parole/slides.md
+  s_9032573c62a148::t_ba7bec707146b3 1-157
+06.facilitation/slides.md
+  s_9032573c62a148::t_dabd54cc387c33 1-203
+07.feedback/slides.md
+  s_9032573c62a148::t_a5164d7f8a48e6 1-221
+08.freins-et-inconfort/slides.md
+  s_9032573c62a148::t_3a9e4ad13ee1e4 1-137
+CREDITS.md
+  s_9032573c62a148::t_27bca2cc6a8a36 1-31
+README.md
+  s_9032573c62a148::t_6a7049a013803a 1-50
+components/IllusDaily.vue
+  s_9032573c62a148::t_37f2f91a94325d 1-96
+components/IllusFourSides.vue
+  s_9032573c62a148::t_c93bcb19406877 1-127
+components/IllusOsbd.vue
+  s_9032573c62a148::t_fa08504e8fe28a 1-115
+components/IllusSpeakUp.vue
+  s_9032573c62a148::t_c37ba30483e16b 1-119
+components/OpeningCrawl.vue
+  s_9032573c62a148::t_61ada97b24c271 1-92
+components/SwLogo.vue
+  s_9032573c62a148::t_e049fa46c745c9 1-55
+concepts.md
+  s_9032573c62a148::t_717ac4105a505f 1-59
+global-bottom.vue
+  s_9032573c62a148::t_b8103699be6d44 1-73
+package-lock.json
+  s_9032573c62a148::t_03b16dfd7dca78 1-9552
+package.json
+  s_9032573c62a148::t_124cb4838f1e8d 1-20
+plan-cours-star-wars.md
+  s_9032573c62a148::t_d3df88b1ed7e73 1-268
+setup/mermaid.ts
+  s_9032573c62a148::t_25cafca0de60fc 1-11
+slides.md
+  s_9032573c62a148::t_e929ed862221d1 1-197
+styles/components.css
+  s_9032573c62a148::t_90ab2c6fcc7f9d 1-226
+styles/index.ts
+  s_9032573c62a148::t_af4e4ac7964c42 1-4
+styles/star-wars.css
+  s_9032573c62a148::t_618a9ea63b261e 1-427
+theme/global-top.vue
+  s_9032573c62a148::t_85903ca7b02e35 1-25
+theme/layouts/center.vue
+  s_9032573c62a148::t_7f7c35ec023a5f 1-15
+theme/layouts/cover.vue
+  s_9032573c62a148::t_ece09e316ebde1 1-21
+theme/layouts/default.vue
+  s_9032573c62a148::t_902a3639246567 1-13
+theme/layouts/section.vue
+  s_9032573c62a148::t_b1f699c419a117 1-18
+theme/layouts/statement.vue
+  s_9032573c62a148::t_75e66fa16cc4ad 1-16
+theme/package.json
+  s_9032573c62a148::t_749d2a68d59fe5 1-9
+theme/styles/components.css
+  s_9032573c62a148::t_69be32ab31c5c0 1-1995
+theme/styles/course.css
+  s_9032573c62a148::t_5970596fc6422d 1-279
+theme/styles/index.ts
+  s_9032573c62a148::t_91a94e653fd3dc 1-5
+theme/styles/signal.css
+  s_9032573c62a148::t_7c810aed5854e2 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7dbfec7e2641eb2a7f7d15004bf618db1f5da398",
+  "prompts": {},
+  "sessions": {
+    "s_9032573c62a148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f09b171a-7cb7-4421-a163-fe61d3f0985c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

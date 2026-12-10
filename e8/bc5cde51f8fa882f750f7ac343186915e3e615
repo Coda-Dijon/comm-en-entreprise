@@ -1,0 +1,22 @@
+.github/workflows/slides.yml
+  s_9032573c62a148::t_968286c89dc62a 1-68
+README.md
+  s_9032573c62a148::t_c5bdc947d9885f 21,42-48
+  s_9032573c62a148::t_b9829e78b6e356 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e8bc5cde51f8fa882f750f7ac343186915e3e615",
+  "prompts": {},
+  "sessions": {
+    "s_9032573c62a148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f09b171a-7cb7-4421-a163-fe61d3f0985c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

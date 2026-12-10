@@ -1,0 +1,427 @@
+/*
+ * Habillage « galaxie » du thème Signal : fond spatial, jaune du générique,
+ * bleu sabre laser en accent, titres en Orbitron, texte en Exo 2.
+ * Aucune police ni logo officiels de la saga.
+ */
+
+/* Palette : on surcharge les variables du thème (spécificité renforcée) */
+html:root,
+html:root .slidev-layout,
+html:root .gc-dark {
+  --bg: #000000;          /* le vide spatial */
+  --fg: #F1F1EE;
+  --muted: #A3A7AE;
+  --hl: #FFE81F;          /* jaune du logo et du texte déroulant */
+  --onhl: #000000;
+  --line: #4A4F57;        /* gris impérial */
+  --accent: #4BD5EE;      /* bleu de « Il y a bien longtemps… » */
+  --sith: #FF2B2B;
+  --saber-blue: #2FB8FF;
+  --saber-green: #39FF5A;
+  --saber-purple: #B455FF;
+  --saber-red: #FF2B2B;
+  --saber-yellow: #FFE81F;
+  --font: 'Exo 2 Variable', sans-serif;
+  --title: 'Orbitron Variable', sans-serif;
+}
+
+/* Fond spatial : un champ d'étoiles discret sur toutes les slides */
+.slidev-layout {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(255, 255, 255, 0.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 12%, rgba(255, 255, 255, 0.45) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 92% 64%, rgba(255, 255, 255, 0.5) 50%, transparent 51%),
+    radial-gradient(1px 1px at 34% 82%, rgba(255, 255, 255, 0.4) 50%, transparent 51%),
+    radial-gradient(1px 1px at 58% 46%, rgba(255, 255, 255, 0.3) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 6% 70%, rgba(255, 255, 255, 0.45) 50%, transparent 51%);
+  color: var(--fg);
+}
+
+/* Slides d'annonce : un ciel plus dense, avec une lueur bleutée */
+.slidev-layout.gc-dark {
+  background-image:
+    radial-gradient(ellipse at 80% 110%, rgba(75, 213, 238, 0.10), transparent 55%),
+    radial-gradient(1px 1px at 10% 20%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 25% 65%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 40% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 55% 85%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 68% 15%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 82% 45%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 90% 80%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 5% 90%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 72% 60%, #fff 50%, transparent 51%);
+}
+
+/* Titres : Orbitron, en capitales, jaune sur les slides d'annonce */
+.slidev-layout h1,
+.slidev-layout h2 {
+  font-family: var(--title);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.slidev-layout h1 {
+  font-size: 40px;
+}
+
+.slidev-layout h3 {
+  font-family: var(--font);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.slidev-layout.gc-dark h1 {
+  color: var(--hl);
+}
+
+.slidev-layout.gc-dark h1 mark {
+  background: none;
+  color: var(--fg);
+  padding: 0;
+}
+
+/* Couverture : le titre façon générique, jaune plein puis jaune en contour */
+.slidev-layout.gc-cover h1 {
+  font-size: 92px;
+  line-height: 1.05;
+  letter-spacing: 0.06em;
+}
+
+.slidev-layout.gc-cover h1 mark {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--hl);
+}
+
+.slidev-layout.gc-cover .subtitle {
+  color: var(--muted);
+}
+
+/* Libellé au-dessus du titre */
+.kicker,
+.eyebrow {
+  font-family: var(--title);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* Numéro de section : le jaune du générique, en Orbitron */
+.num-box {
+  font-family: var(--title);
+  font-size: 100px;
+  box-shadow: 0 0 40px rgba(255, 232, 31, 0.35);
+}
+
+.gc-section p {
+  border-left-color: var(--accent);
+  color: var(--muted);
+}
+
+/* Cartes et encadrés : coque d'acier, liseré lumineux au survol de l'œil */
+.card,
+.box,
+.johari,
+.scale,
+.chain span,
+.slidev-layout table {
+  border-color: var(--line);
+  background-color: rgba(10, 14, 26, 0.85);
+}
+
+.card.is-key,
+.box--accent,
+.chain span.is-word,
+.scale span.is-active {
+  background: var(--hl);
+  color: var(--onhl);
+  border-color: var(--hl);
+  box-shadow: 0 0 24px rgba(255, 232, 31, 0.25);
+}
+
+.card.is-key h3,
+.box--accent h3 {
+  color: var(--onhl);
+}
+
+.card__key {
+  color: var(--accent);
+}
+
+.card.is-key .card__key {
+  color: var(--onhl);
+}
+
+/* Tableaux : en-tête jaune, lignes d'acier */
+.slidev-layout th {
+  font-family: var(--title);
+  font-size: 0.8em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.slidev-layout th,
+.slidev-layout td {
+  border-color: var(--line);
+}
+
+/* Listes : puces bleu sabre laser */
+.slidev-layout li::marker {
+  color: var(--accent);
+}
+
+/* Citations et scènes */
+.slidev-layout blockquote {
+  border-left-color: var(--accent);
+}
+
+.scene {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.line-before {
+  border-color: var(--sith);
+}
+
+.line-after {
+  border-color: var(--hl);
+}
+
+.johari .is-key {
+  background: var(--hl);
+  color: var(--onhl);
+}
+
+.johari > div {
+  border-color: var(--line);
+}
+
+.sticky {
+  border-color: var(--accent);
+}
+
+/* Liens et code */
+.slidev-layout a {
+  color: var(--accent);
+}
+
+.slidev-layout :not(pre) > code {
+  border-color: var(--line);
+  color: var(--accent);
+}
+
+/* Source en pied de slide */
+.slidev-layout .source {
+  color: var(--muted);
+}
+
+/* Barre de progression : un sabre laser */
+.gc-progress {
+  color: var(--muted);
+}
+
+.gc-progress .track {
+  border-color: var(--line);
+}
+
+.gc-progress .track {
+  position: relative;
+  height: 6px;
+  margin-left: 40px;
+  border: none;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* La poignée à gauche, la lame qui avance avec le cours */
+.gc-progress .track::before {
+  content: '';
+  position: absolute;
+  left: -40px;
+  top: -3px;
+  width: 40px;
+  height: 12px;
+  border-radius: 2px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 45%, rgba(0, 0, 0, 0.45)),
+    repeating-linear-gradient(90deg, #c8ccd2 0 5px, #3b3f46 5px 7px);
+}
+
+.gc-progress .fill {
+  border-radius: 0 3px 3px 0;
+  background: #fff;
+  box-shadow: 0 0 2px #fff, 0 0 6px var(--saber), 0 0 14px var(--saber);
+}
+
+/* Texte secondaire lisible sur le jaune */
+.chain span.is-word small,
+.card.is-key small,
+.box--accent small {
+  color: var(--onhl);
+}
+
+/* Illustrations (components/Illus*.vue) */
+/* Illustration à droite d'une slide à deux colonnes */
+.with-photo-side {
+  margin-right: 300px;
+}
+
+.photo--side {
+  position: absolute;
+  top: 56px;
+  right: 64px;
+  width: 260px;
+}
+
+/* CNV : le bonhomme OSBD à gauche, les quatre étapes empilées à droite */
+.cnv__cards {
+  display: grid;
+  gap: 10px;
+}
+
+.cnv__cards .card {
+  padding: 10px 16px;
+}
+
+.cnv__cards .card p {
+  margin: 4px 0 0;
+}
+
+/* Citation de Bernard Werber */
+.quote-slide {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+  align-items: center;
+}
+
+.slidev-layout blockquote.werber {
+  border-left: 6px solid var(--hl);
+  padding-left: 24px;
+  margin: 0;
+  font-size: 25px;
+  line-height: 1.5;
+  color: var(--fg);
+}
+
+.werber strong {
+  display: block;
+  margin-top: 12px;
+  color: var(--hl);
+}
+
+.slidev-layout p.quote__by {
+  margin-top: 16px;
+  font-family: var(--mono);
+  font-size: 16px;
+  color: var(--accent);
+}
+
+
+/* ---------- Immersion : logo, intro, sabres ---------- */
+
+/* Couverture : tout au centre, comme une affiche */
+.slidev-layout.gc-cover {
+  place-items: center;
+  text-align: center;
+}
+
+.slidev-layout.gc-cover .eyebrow,
+.slidev-layout.gc-cover .author {
+  color: var(--accent);
+}
+
+.duel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 34px 0 22px;
+}
+
+.duel__flash {
+  width: 16px;
+  height: 16px;
+  margin: 0 -8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 12px #fff, 0 0 30px var(--saber-blue), 0 0 30px var(--saber-red);
+  z-index: 1;
+}
+
+/* « Il y a bien longtemps… » : bleu, seul sur fond noir */
+.slidev-layout.intro {
+  background-image: none;
+  background-color: #000;
+}
+
+.slidev-layout .intro__line {
+  max-width: 22ch;
+  margin: 0 auto;
+  border: none;
+  font-family: var(--font);
+  font-size: 44px;
+  line-height: 1.35;
+  color: var(--accent);
+}
+
+/* Texte déroulant : noir et étoiles, sans barre de lecture parasite */
+.slidev-layout.crawl-slide {
+  overflow: hidden;
+}
+
+/* Un sabre sous chaque titre, de la couleur du module */
+.slidev-layout:not(.gc-cover):not(.gc-statement):not(.intro) h1 {
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.slidev-layout:not(.gc-cover):not(.gc-statement):not(.intro) h1::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 190px;
+  height: 11px;
+  background:
+    linear-gradient(#fff, #fff) 36px 50% / calc(100% - 36px) 4px no-repeat,
+    linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 45%, rgba(0, 0, 0, 0.45)) 0 0 / 36px 100% no-repeat,
+    repeating-linear-gradient(90deg, #c8ccd2 0 5px, #3b3f46 5px 7px) 0 0 / 36px 100% no-repeat;
+  filter: drop-shadow(0 0 3px var(--saber)) drop-shadow(0 0 7px var(--saber));
+}
+
+/* Ouverture de module : une lame plus longue, numéro et halo de la même couleur */
+.slidev-layout.gc-section h1::after {
+  width: 420px;
+}
+
+.slidev-layout.gc-section .num-box {
+  box-shadow: 0 0 40px var(--saber);
+}
+
+/* Puces de la couleur du sabre */
+.slidev-layout li::marker {
+  color: var(--saber, var(--accent));
+}
+
+/* Cartes de personnages : une lame en haut de la carte */
+.card[data-saber] {
+  position: relative;
+  border-top: 4px solid #fff;
+}
+
+.card[data-saber='green'] { box-shadow: 0 -4px 14px -2px var(--saber-green); }
+.card[data-saber='purple'] { box-shadow: 0 -4px 14px -2px var(--saber-purple); }
+.card[data-saber='red'] { box-shadow: 0 -4px 14px -2px var(--saber-red); }
+
+/* Les cartes portent la couleur de leur lame */
+.card[data-saber='green'] h3 { color: var(--saber-green); }
+.card[data-saber='purple'] h3 { color: var(--saber-purple); }
+.card[data-saber='red'] h3 { color: var(--saber-red); }
+.card[data-saber='red'] { background-color: rgba(255, 43, 43, 0.12); }
+
+.slidev-layout.gc-cover .subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}

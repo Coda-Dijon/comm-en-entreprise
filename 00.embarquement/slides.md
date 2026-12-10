@@ -1,0 +1,176 @@
+---
+layout: section
+number: 0
+part: Embarquement
+---
+
+# <mark>Embarquement</mark>
+
+Jour 1 · 9h30 · 20 minutes pour former l'équipage.
+
+---
+
+<span class="kicker">Le fil rouge</span>
+
+# La mission
+
+<p class="lead">Une équipe rebelle doit rejoindre une <mark>base cachée</mark> pour remettre des informations décisives.</p>
+
+<div class="grid-2">
+<div class="card">
+<span class="card__key">Jour 1 · Le voyage</span>
+
+L'équipe se forme et traverse des territoires hostiles. Il faut s'écouter, se transmettre des messages et s'adapter quand le plan change.
+
+</div>
+<div class="card">
+<span class="card__key">Jour 2 · La base</span>
+
+L'équipe arrive, cartographie la mission, rend compte au conseil, décide de la route, fait le bilan et affronte les tensions.
+
+</div>
+</div>
+
+---
+
+<span class="kicker">Le fil rouge</span>
+
+# L'équipage
+
+| Archétype              | Personnage        | Ce qu'il incarne au travail                       |
+|------------------------|-------------------|---------------------------------------------------|
+| **Le Capitaine**       | Leia Organa       | Dirige, rassemble, décide vite                    |
+| **Le Guerrier loyal**  | Han Solo          | Fonce, parle franchement, défend l'équipe à haute voix |
+| **L'Érudit**           | C-3PO             | Connaît les protocoles, parle longtemps, détaille tout |
+| **La Pragmatique**     | Cassian Andor     | Va à l'essentiel, refuse le flou                  |
+| **Le Voyageur discret** | Luke Skywalker   | Réfléchit, doute, n'ose pas trancher en public    |
+| **Le Messager**        | Lando Calrissian  | Sociable, négocie, fait le lien avec l'extérieur  |
+
+---
+
+<span class="kicker">Le fil rouge</span>
+
+# Rencontres en chemin
+
+<div class="grid-4">
+<div class="card">
+<span class="card__key">La hiérarchie</span>
+<h3>Mon Mothma</h3>
+
+Attend des résultats et des garanties.
+
+</div>
+<div class="card">
+<span class="card__key">Le client</span>
+<h3>Le négociant de Mos Eisley</h3>
+
+Veut la valeur, pas les détails.
+
+</div>
+<div class="card">
+<span class="card__key">L'écrit différé</span>
+<h3>Les messages de R2-D2</h3>
+
+Laissent une trace, se lisent plus tard.
+
+</div>
+<div class="card is-key">
+<span class="card__key">L'inconfort</span>
+<h3>Boba Fett</h3>
+
+Impulsif, coupe la parole, exige une décision immédiate.
+
+</div>
+</div>
+
+---
+layout: statement
+---
+
+# Un personnage est <mark>un comportement</mark>,<br>pas une personne.
+
+Quand on parle de Han ou de Boba Fett, on parle d'une façon d'agir. Jamais de quelqu'un dans la salle.
+
+---
+
+<span class="kicker">Connexion · seul · 5'</span>
+
+# Votre carte talisman
+
+<div class="cols cols--wide-left">
+<div>
+
+Choisissez une carte parmi celles posées sur la table.
+
+1. Elle dit **votre état d'esprit** ce matin
+2. Elle dit **ce que vous espérez** de ces deux jours
+
+Un tour rapide : une phrase par personne.
+
+</div>
+<div class="box box--accent">
+
+« J'ai pris cette carte parce que… »
+
+</div>
+</div>
+
+<!--
+Cartes : images de l'univers (planètes, vaisseaux, objets) ou cartes neutres de type Dixit.
+-->
+
+---
+
+<span class="kicker">Concepts · 5'</span>
+
+# Les règles de la mission
+
+<div class="grid-3">
+<div class="card">
+<h3>Bâton de parole</h3>
+
+Celui qui le tient parle. Les autres écoutent jusqu'au bout.
+
+</div>
+<div class="card">
+<h3>Minuteur</h3>
+
+Chaque activité a un temps annoncé. Quand il sonne, on conclut.
+
+</div>
+<div class="card">
+<h3>Parking lot</h3>
+
+Un sujet hors du cadre ? On le note sur le paperboard. On y revient plus tard.
+
+</div>
+</div>
+
+---
+
+<span class="kicker">Pratique · tour de table · 7'</span>
+
+# Prenez votre personnage
+
+<p class="lead">Tirez votre personnage, puis dites en <mark>une phrase</mark> ce qu'il apporte à l'équipe.</p>
+
+> « Je suis Cassian. J'apporte de la clarté : je demande toujours ce qu'on attend de nous. »
+
+<!--
+Mode d'attribution : tirage au sort, choix libre ou contre-emploi.
+Au-delà de 6 participants, doubler les personnages ou ajouter des seconds rôles (Chewbacca, Jyn Erso, K-2SO).
+-->
+
+---
+
+<span class="kicker">Conclusion · 3'</span>
+
+# Votre promesse
+
+<p class="lead">Sur un post-it, écrivez <mark>une promesse</mark> que vous vous faites pour ces deux jours.</p>
+
+Gardez-la : on la relira à l'arrivée à la base.
+
+<!--
+Récupérer les post-its et les garder pour la clôture du Jour 2.
+-->

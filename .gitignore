@@ -1,0 +1,9 @@
+.slidev/
+*-export.pdf
+exports/
+node_modules/
+dist/
+.DS_Store
+
+# Musique d'ouverture : fichier fourni par le formateur, non versionné (droits d'auteur)
+public/audio/*.mp3

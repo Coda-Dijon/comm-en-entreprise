@@ -1,0 +1,104 @@
+---
+layout: section
+number: 9
+part: Clôture
+---
+
+# Arrivée <mark>à la base</mark>
+
+Clôture et évaluation · 45 minutes.
+
+---
+
+<span class="kicker">Clôture · 15'</span>
+
+# Où en êtes-vous ?
+
+<div class="scale">
+<span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span class="is-active">7</span><span>8</span><span>9</span><span>10</span>
+</div>
+
+- Où en es-tu **de 1 à 10** pour communiquer en équipe ?
+- Que fais-tu **différemment dans dix jours** pour gagner un point ?
+
+<!--
+Question d'échelle issue de l'approche orientée solutions.
+Relire ensuite les promesses de l'Embarquement : ont-elles été tenues ?
+-->
+
+---
+
+<span class="kicker">Clôture</span>
+
+# Votre promesse, et un mot
+
+<div class="grid-2">
+<div class="card">
+<h3>Relisez votre promesse</h3>
+
+Celle du post-it de l'embarquement. L'avez-vous tenue ?
+
+</div>
+<div class="card is-key">
+<h3>Tour de feedback</h3>
+
+Un mot pour ces deux jours.
+
+</div>
+</div>
+
+---
+
+<span class="kicker">Évaluation · 30'</span>
+
+# Évaluation
+
+<div class="grid-3">
+<div class="card">
+<span class="card__key">10'</span>
+<h3>Acquis</h3>
+
+Questions individuelles sur les objectifs, ou une mise en situation.
+
+</div>
+<div class="card">
+<span class="card__key">10'</span>
+<h3>Reformulation</h3>
+
+En une minute, reformulez un point du cours devant le groupe.
+
+</div>
+<div class="card">
+<span class="card__key">10'</span>
+<h3>Satisfaction</h3>
+
+Le questionnaire à chaud.
+
+</div>
+</div>
+
+---
+
+<span class="kicker">Évaluation · mise en situation</span>
+
+# Un message ambigu
+
+<span class="scene">Un message de R2-D2 arrive sur votre console</span>
+
+<div class="line-before">« Plan modifié. Rendez-vous avancé. Pas Lando. Confirmez. »</div>
+
+1. Qu'est-ce qui est **ambigu** dans ce message ?
+2. **Par quel canal** répondez-vous, et pourquoi ?
+3. **Rédigez** votre réponse
+
+<!--
+Prévoir la grille de correction : ambiguïtés repérées (quel plan, quelle heure, pourquoi pas Lando), choix du canal justifié, réponse qui reformule et pose une question.
+-->
+
+---
+layout: statement
+---
+
+# Que la communication <mark>soit avec vous</mark>.
+
+Merci pour ces deux jours de mission.

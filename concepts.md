@@ -1,0 +1,59 @@
+# Communication en entreprise : concepts abordés
+
+Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le plan (`plan-cours-star-wars.md`).
+
+## Concepts
+
+| Concept | Module | Définition |
+|---|---|---|
+| Modèle émetteur-récepteur | M1 · Fondamentaux | Une personne (l'émetteur) encode un message et l'envoie par un canal à une autre (le récepteur), qui le décode. Le bruit peut déformer le message à chaque étape, et le retour du récepteur (feedback) permet de vérifier qu'il a été compris. |
+| Les quatre oreilles (Schulz von Thun) | M1 · Fondamentaux | Chaque message porte quatre dimensions : le fait (de quoi on parle), la révélation de soi (ce que je dis de moi), la relation (ce que je pense de toi) et l'appel (ce que j'attends de toi). Le récepteur choisit, souvent sans s'en rendre compte, l'oreille avec laquelle il écoute. |
+| Niveaux d'écoute | M1 · Fondamentaux | Niveau 1 : on écoute à travers soi, ses propres pensées et réactions. Niveau 2 : l'attention est entièrement tournée vers l'autre. Niveau 3 : on perçoit aussi le non-dit, les émotions, l'énergie et le contexte. |
+| Écoute active | M1 · Fondamentaux | Posture d'écoute (Carl Rogers) qui consiste à montrer à l'autre qu'on l'a compris, avec la reformulation, les questions ouvertes, les silences et sans jugement. |
+| Distorsion du message | M1 et M2 | Perte ou transformation du sens à chaque fois qu'un message passe d'une personne à une autre ou d'un canal à un autre, surtout quand le récepteur ne peut pas poser de questions. |
+| Communication verbale | M2 · Types de communication | Ce qui passe par les mots : le choix du vocabulaire et la structure des phrases. |
+| Communication non verbale | M2 · Types de communication | Ce qui passe par le corps et la voix : posture, gestes, regard, expressions du visage, ton, débit, silences. |
+| Communication écrite | M2 · Types de communication | Message rédigé (mail, note, ticket). Il laisse une trace et se lit en différé, mais sans ton ni retour immédiat. |
+| Communication numérique | M2 · Types de communication | Échanges passant par des outils : messagerie, visio, outils collaboratifs. Ils mêlent souvent l'écrit et l'oral, en direct ou en différé. |
+| Canal de communication | M2 · Types de communication | Support choisi pour transmettre un message (écrit, oral, signal court, visuel). Le bon canal dépend de l'urgence, de la complexité, du besoin de trace et de la charge émotionnelle. |
+| Communication synchrone ou asynchrone | M2 · Types de communication | Synchrone : les interlocuteurs échangent en même temps et peuvent clarifier tout de suite. Asynchrone : la réponse arrive plus tard, sans boucle de retour immédiate. |
+| Règle des 7-38-55 (Mehrabian) | M2 · Types de communication | Dans l'expression d'un sentiment, quand les mots et l'attitude se contredisent, l'impression viendrait à 7 % des mots, 38 % de la voix et 55 % du visage. Elle est souvent généralisée à tort à toute communication. |
+| Profil de l'interlocuteur | M3 · Adapter sa communication | Ce qu'attend la personne en face : une décision claire (hiérarchie), la valeur et les risques (client), une construction commune (pair). |
+| Adaptation de la communication | M3 · Adapter sa communication | Choisir son entrée en matière, son niveau de détail et sa structure selon l'interlocuteur, sans changer le fond du message. |
+| Visual management | Visual management | Rendre l'information visible et partagée (cartes, tableaux, post-its) pour que l'équipe comprenne d'un coup d'œil l'état d'un travail et les décisions prises. |
+| Grammaire visuelle | Visual management | Opérations de base pour structurer une idée visuellement : utiliser une métaphore, ordonner, délimiter, relier, grouper, cartographier. |
+| Règle « une idée par post-it » | Visual management | Écrire une seule idée par post-it, en capitales et lisible de loin, pour pouvoir trier, déplacer et regrouper les idées facilement. |
+| Structure d'une prise de parole | M4 · Prendre la parole | Un message clé, trois points pour l'étayer, un exemple concret. Elle aide l'auditoire à retenir l'essentiel. |
+| Présence orale | M4 · Prendre la parole | Voix (volume, rythme, pauses), regard (balayer l'auditoire) et posture (ancrage, gestes ouverts), qui soutiennent le message. |
+| Amorces d'intervention | M4 · Prendre la parole | Formules courtes pour prendre la parole en réunion sans couper brutalement : « je rebondis sur… », « je propose de… ». |
+| Dysfonctionnements de réunion | Facilitation | Comportements qui font dérailler un point d'équipe : monologue, retard, distraction, résolution de problème hors sujet, blocage caché, interruptions. |
+| Facilitation | Facilitation | Rôle qui consiste à guider un groupe vers son objectif (comprendre, décider, produire) en s'occupant du processus plutôt que du contenu. |
+| Posture du facilitateur | Facilitation | Le facilitateur n'a pas besoin d'être expert du sujet ni d'avoir un plan parfait, et il n'évite pas le conflit : il le rend utile. |
+| Question ouverte | Facilitation | Question qui ne se répond pas par oui ou non et qui invite à explorer (« Comment… ? », « Qu'est-ce qui… ? »). |
+| Invitation appréciative | Facilitation | Formulation de l'objectif d'une réunion qui donne envie de participer : elle est appréciative (elle part de ce qui fonctionne), attractive et ouverte. |
+| Responsabilité partagée de la facilitation | Facilitation | Chaque participant contribue au bon déroulement d'une réunion, pas seulement l'animateur. |
+| Feedback | Feedback | Retour donné à quelqu'un sur son comportement et ses effets, pour qu'il puisse s'ajuster ou continuer. |
+| Modèle SCI (Situation, Comportement, Impact) | Feedback | Feedback factuel en trois temps : le contexte précis, le comportement observable, puis l'effet qu'il a produit. Il s'inspire du modèle SBI du Center for Creative Leadership. |
+| Communication Non Violente (CNV) | Feedback | Méthode de Marshall Rosenberg pour s'exprimer et écouter sans jugement, en reliant ce qu'on vit à des besoins. |
+| OSBD | Feedback | Les quatre étapes de la CNV : Observation (un fait sans jugement), Sentiment (ce que je ressens), Besoin (ce qui est important pour moi), Demande (une action concrète et négociable). |
+| Observation ou évaluation | Feedback | Distinguer un fait (« tu es arrivé à 9h40 ») d'un jugement (« tu es toujours en retard »). C'est le point de départ de la CNV et du SCI. |
+| Fenêtre de Johari | Feedback | Grille en quatre zones (publique, aveugle, cachée, inconnue) qui croise ce que je sais de moi et ce que les autres en savent. Le feedback réduit la zone aveugle. |
+| Recevoir un feedback | Feedback | Ne pas réagir tout de suite, reformuler pour vérifier qu'on a compris, poser des questions pour obtenir des exemples. |
+| Freins à la communication | Freins et inconfort | Obstacles qui empêchent de bien communiquer : internes (peur, doute, émotions), externes (temps, environnement, outils) ou relationnels (tensions, hiérarchie, confiance). |
+| Situations difficiles | Freins et inconfort | Quatre cas typiques, avec un geste de réponse pour chacun : émotions fortes, monopolisation de la parole, conflit, manque de confiance. |
+| « Je vois, j'entends, je propose » | Freins et inconfort | Formule pour reprendre la main dans un échange tendu : décrire ce qu'on observe, reformuler ce qu'on entend, puis proposer une suite. |
+| Échelle de progression | Clôture | Question d'échelle issue de l'approche orientée solutions : se situer de 1 à 10, puis chercher le petit pas concret qui ferait gagner un point. |
+
+## Formats d'animation utilisés
+
+| Format | Module | Définition |
+|---|---|---|
+| Modèle 4C | Tout le cours | Structure de chaque séquence, tirée de *Training from the Back of the Room* (Sharon Bowman) : Connect, Concept, Pratique concrète, Conclusion. |
+| Bâton de parole | Embarquement | Objet qui donne la parole à la personne qui le tient, pour que chacun parle à son tour. |
+| Parking lot | Embarquement | Espace (souvent un paperboard) où l'on note les sujets hors sujet pour y revenir plus tard sans perdre le fil. |
+| Message du vent | M1 · Fondamentaux | Variante du téléphone sans fil : un message murmuré de personne en personne qui se déforme en chemin. |
+| Specifier and Artist | M2 · Types de communication | Chaîne alternant dessin et mot écrit en temps limité. Chacun ne voit que l'étape précédente, et on compare à la fin le mot de départ et le mot d'arrivée. |
+| Jeu de rôle avec observateur | M3 · Adapter sa communication | Deux personnes jouent une situation pendant qu'une troisième observe avec une grille, puis les rôles tournent. |
+| 1-2-Tweet | Retour J1 et M4 | Résumer une idée en un message très court, au format d'un tweet. |
+| Daily Stand-up from hell | Facilitation | Jeu où chaque participant joue en secret un comportement dysfonctionnel pendant un point d'équipe. Les observateurs doivent deviner les comportements. |
+| Troïka (Troika Consulting) | Freins et inconfort | Format des Liberating Structures : une personne expose un problème, deux autres la conseillent pendant qu'elle les écoute dos tourné, puis on échange. |

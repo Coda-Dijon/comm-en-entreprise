@@ -12,7 +12,6 @@ Formation de deux jours (11h15) sur la communication en entreprise, avec un fil 
 | `slides.md`                 | Deck Slidev : couverture, programme, puis import des parties |
 | `00.embarquement/` … `10.cloture-et-evaluation/` | Slides de chaque module (`slides.md`), dont `04.process-com/` |
 | `HISTOIRE.md`               | L'histoire globale : chapitres, arcs des personnages, points à valider |
-| `ARTEFACTS.md`              | Check-list du matériel à préparer pour les activités |
 | `artefacts/`                | Matériel prêt à imprimer (fiche sentiments et besoins) |
 | `process-comm/`             | Support Process Com d'origine et fiches à imprimer |
 | `components/`               | Illustrations, logo, texte déroulant et sabres lasers (composants Vue en SVG et CSS) |

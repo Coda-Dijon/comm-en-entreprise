@@ -236,43 +236,6 @@ Débrief (3') : qu'est-ce qui a changé dans la réponse de B ? Qu'est-ce qui é
 
 ---
 
-<span class="kicker">Pratique · jeu de rôle · 10'</span>
-
-<Artefacts :items="[['09-freins-et-inconfort/script-boba-fett.html', 'Script de Boba Fett']]" />
-
-# Boba Fett vous coupe la parole
-
-<span class="scene">« On n'a pas le temps pour ça. On fonce, maintenant ! »</span>
-
-<div class="grid-3">
-<div class="card">
-<span class="card__key">Ce que je vois</span>
-
-« Je vois qu'on est pressés… »
-
-</div>
-<div class="card">
-<span class="card__key">Ce que j'entends</span>
-
-« … j'entends que tu veux une décision tout de suite… »
-
-</div>
-<div class="card is-key">
-<span class="card__key">Ce que je propose</span>
-
-« … je propose de finir mon point en une minute, puis on décide. »
-
-</div>
-</div>
-
-<p class="lead" v-click>« Ce que je vois », c'est <mark>l'observation</mark> de la CNV.</p>
-
-<!--
-Boba Fett est joué par un volontaire ou le formateur, avec trois niveaux d'intensité selon l'aisance du participant.
--->
-
----
-
 <span class="kicker">Variante · par trois · 12'</span>
 
 <Artefacts :items="[['09-freins-et-inconfort/fiche-troika.html', 'Fiche Troïka']]" />
@@ -300,7 +263,7 @@ On peut **passer son tour**. Ce qui est partagé reste dans la salle.
 <p class="source">Troika Consulting · Liberating Structures</p>
 
 <!--
-Variante à la place du jeu de rôle avec Boba Fett, si le groupe préfère travailler sur ses freins réels.
+Variante optionnelle, si le temps le permet et si le groupe préfère travailler sur ses freins réels.
 -->
 
 ---

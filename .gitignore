@@ -9,3 +9,6 @@ dist/
 artefacts/10-cloture-et-evaluation/quiz.html
 artefacts/10-cloture-et-evaluation/quiz-corrige.html
 artefacts/10-cloture-et-evaluation/quiz-data.js
+
+# Check-list du matériel : gardée en local, hors du repo
+ARTEFACTS.md

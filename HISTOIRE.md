@@ -51,10 +51,10 @@ Chaque personnage commence avec un défaut de communication et en sort transform
 |---|---|---|
 | **Mon Mothma** | La hiérarchie | 01 (les quatre oreilles), 03 (Leia doit lui faire accepter le changement d'itinéraire), Épisode II (engage Boba Fett) |
 | **Le négociant de Mos Eisley** | Le client | 03. C'est son contact surveillé qui explique pourquoi Leia écartait Lando |
-| **R2-D2** | L'écrit différé | 02 (Hangar Nord), 10 (le message ambigu de l'évaluation) |
-| **Boba Fett** | L'inconfort | 09 : Persécuteur du triangle, jeu de rôle « Boba Fett vous coupe la parole » |
+| **R2-D2** | L'écrit différé | 02 (Hangar Nord) |
+| **Boba Fett** | L'inconfort | 09 : Persécuteur du triangle, carte tension « Leia → Boba Fett » |
 | **Yoda** | Le facilitateur | VII : conseille Leia. Carte du Daily Stand-up from hell |
-| **Mace Windu, l'Empereur** | Des comportements de réunion | Cartes du Daily Stand-up from hell (07) |
+| **Obi-Wan Kenobi, l'Empereur, l'Ewok** | Des comportements de réunion | Cartes du Daily Stand-up from hell (07) |
 
 ## Le fil « sans Lando »
 
@@ -65,7 +65,6 @@ C'est l'intrigue qui traverse les deux jours, et qui donne une raison de suivre 
 3. **V · La carte de la galaxie** : il n'est jamais mentionné dans le fil de 40 messages.
 4. **IX · L'équipage se fissure** : il découvre la vérité et accuse Leia. C'est la carte tension « Lando → Leia » : à chaud, puis en CNV. La carte secrète de Leia révèle qu'elle voulait le protéger, parce que son contact à Mos Eisley était surveillé.
 5. **X · Le grand départ** : Lando confirme lui-même le départ.
-6. **Évaluation** : le message ambigu de R2-D2 dit encore « Pas Lando »… Un clin d'œil que les participants doivent repérer comme une ambiguïté.
 
 ## Points à valider
 

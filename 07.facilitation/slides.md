@@ -88,24 +88,34 @@ Insister : le daily est pour l'équipe, pas un compte rendu au chef.
 
 <span class="kicker">Connexion · les cartes</span>
 
-<Artefacts :items="[['07-facilitation/cartes-comportement.html', 'Cartes comportement']]" />
+<Artefacts :items="[['07-facilitation/cartes-comportement.html', 'Cartes personnage']]" />
 
 # Qui joue quoi ?
 
-<div class="grid-3">
-<div class="card" data-saber="green"><h3>Yoda</h3><p>Parle par énigmes. Personne ne sait ce qu'il a fait. <em>« Avancé, le travail a. Fini, il n'est pas. »</em></p></div>
-<div class="card" data-saber="purple"><h3>Mace Windu</h3><p>Transforme le point en débat de fond et ne lâche rien tant que ce n'est pas tranché.</p></div>
-<div class="card" data-saber="red"><h3>L'Empereur</h3><p>Fait du daily un rapport à sa personne : chacun lui rend des comptes, lui seul décide.</p></div>
-<div class="card"><h3>C-3PO</h3><p>Se lance dans un monologue de détails techniques.</p></div>
-<div class="card"><h3>Han</h3><p>Arrive en retard et demande qu'on reprenne depuis le début.</p></div>
-<div class="card"><h3>Luke</h3><p>Répond « rien à signaler » alors qu'il est bloqué.</p></div>
+<div class="cols">
+<div>
+
+1. Chaque volontaire **tire une carte**, face cachée
+2. Il la lit **seul** : elle dit qui il incarne et comment le jouer
+3. Il la **garde secrète** jusqu'au debrief
+
+<p class="lead">Parmi vous se cachent peut-être <mark>Yoda, Obi-Wan Kenobi, l'Empereur, C-3PO, Han, Luke, un Ewok</mark>…</p>
+
+</div>
+<div class="box">
+
+### Pour les observateurs
+
+- Notez ce que chacun **dit** ou **fait**
+- Devinez **quelle carte** il joue
+- Notez l'**effet** sur la réunion
+
+</div>
 </div>
 
-Et une carte **« participant normal »**, pour brouiller les pistes.
-
 <!--
-Prévoir plus de cartes que de joueurs. Cartes de réserve : Lando est sur son comlink et ne suit pas ; Boba Fett coupe la parole et conteste chaque décision.
-L'Empereur est la carte la plus instructive : elle montre le daily détourné en reporting au chef, l'inverse de ce qu'on vient de rappeler.
+Les cartes (une par personnage, avec la façon de le jouer et une réplique) sont à imprimer : 7 comportements, Lando et Boba Fett en réserve. Une carte par volontaire.
+Ne pas montrer le détail des comportements avant le jeu : il est révélé après le debrief.
 Éviter de donner à quelqu'un une carte trop proche de sa façon d'être réelle.
 -->
 
@@ -124,6 +134,28 @@ L'Empereur est la carte la plus instructive : elle montre le daily détourné en
 Gardez la liste : on la retrouve dans le module **Freins et situations d'inconfort**.
 
 </div>
+
+---
+
+<span class="kicker">Connexion · les cartes révélées</span>
+
+# Qui jouait quoi ?
+
+<div class="grid-3 daily-cards">
+<DailyCard id="yoda" name="Yoda" color="#39FF5A" quote="Avancé, le travail a. Fini, il n'est pas.">Parle par énigmes : personne ne sait ce qu'il a fait.</DailyCard>
+<DailyCard id="obi-wan" name="Obi-Wan Kenobi" color="#2FB8FF" quote="Vrai… d'un certain point de vue.">Transforme le point en débat de fond.</DailyCard>
+<DailyCard id="empereur" name="L'Empereur" color="#FF2B2B" quote="Et toi, pourquoi ce n'est pas fini ?">Fait du daily un rapport à sa personne : lui seul décide.</DailyCard>
+<DailyCard id="c3po" name="C-3PO" color="#2FB8FF" quote="Pour être tout à fait précis…">Se lance dans un monologue de détails techniques.</DailyCard>
+<DailyCard id="han" name="Han" color="#FFE81F" quote="On peut refaire un rapide tour ?">Arrive en retard et fait tout reprendre depuis le début.</DailyCard>
+<DailyCard id="luke" name="Luke" color="#C9A27E" quote="Pour moi, rien à signaler.">Se tait alors qu'il est bloqué.</DailyCard>
+<DailyCard id="ewok" name="L'Ewok" color="#C08A55" quote="Yub… yub ? Hmmm.">Ne parle qu'en petits sons : personne ne sait s'il est d'accord.</DailyCard>
+<DailyCard id="lando" name="Lando" color="#FF8A2B" reserve quote="Tu peux répéter la question ?">Sur son comlink, il ne suit pas.</DailyCard>
+<DailyCard id="boba-fett" name="Boba Fett" color="#8a93a6" reserve quote="On n'a pas le temps pour ça.">Coupe la parole et conteste chaque décision.</DailyCard>
+</div>
+
+<!--
+L'Empereur est la carte la plus instructive : elle montre le daily détourné en reporting au chef, l'inverse de ce qu'on vient de rappeler.
+-->
 
 ---
 

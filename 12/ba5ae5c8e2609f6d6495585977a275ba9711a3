@@ -1,0 +1,14 @@
+.gitignore
+  h_0a88d9aba8622a 6-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "12ba5ae5c8e2609f6d6495585977a275ba9711a3",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

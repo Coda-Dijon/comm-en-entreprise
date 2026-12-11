@@ -51,6 +51,7 @@ Légende : `[x]` existe déjà dans le dépôt · `[ ]` à créer.
 - [ ] **Fiches immeuble vierges** (« La maison des autres », « Votre immeuble ») : six étages, une case « base », une case « indice ». Prévoir une fiche par autre membre du sous-groupe, plus une pour soi (environ 5 par personne)
 - [ ] **Affiche des règles** de « La maison des autres » : hypothèse, indices observés, dernier mot à la personne, droit de passer
 - [x] **Quadrant Process Com** : `process-comm/print/quadrant-pcm.pdf`, repris dans le deck (« Les six pilotes sur deux axes »)
+- [ ] **Photos des personnages** (les six slides « Le type … ») : une image de film par personnage, au format paysage 16:9, dans `public/images/pcm/` (`lando`, `chewbacca`, `han`, `c3po`, `leia`, `luke`, en `.jpg`, `.png` ou `.webp`). Attention : ce dossier est publié avec le site
 - [x] **Fiches des six types** : `process-comm/print/types-personnalité.pdf`, reprises dans le deck (une slide par type)
   - Les PDF contiennent des photos de personnes réelles : à n'utiliser qu'en salle, imprimés, et pas sur le site publié
 - [x] **Lien vers le test en ligne** : <https://owlnext-fr.github.io/process-gomme/> (sur la slide de conclusion)

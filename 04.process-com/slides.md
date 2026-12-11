@@ -123,6 +123,7 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 </div>
 <div class="card pcm-pilot" data-pcm="promoteur">
 <span class="card__key">Dans l'équipage · Le Messager</span>
+<PilotPhoto id="lando" alt="Lando Calrissian" />
 <h3>Lando Calrissian</h3>
 <p><em>« Allons-y ! Mets le paquet, je m'occupe du reste. »</em></p>
 <p><strong>Canal préféré :</strong> directif</p>
@@ -149,6 +150,7 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 </div>
 <div class="card pcm-pilot" data-pcm="empathique">
 <span class="card__key">Dans l'équipage · Le Cœur</span>
+<PilotPhoto id="chewbacca" alt="Chewbacca" />
 <h3>Chewbacca</h3>
 <p><em>Traduit par C-3PO : « Il dit qu'il sent que Luke ne va pas bien. »</em></p>
 <p><strong>Canal préféré :</strong> nourricier</p>
@@ -175,6 +177,7 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 </div>
 <div class="card pcm-pilot" data-pcm="energiseur">
 <span class="card__key">Dans l'équipage · Le Guerrier loyal</span>
+<PilotPhoto id="han" alt="Han Solo" />
 <h3>Han Solo</h3>
 <p><em>« Waouh, j'adore ce tas de ferraille ! J'ai envie de le piloter. »</em></p>
 <p><strong>Canal préféré :</strong> ludique</p>
@@ -201,6 +204,7 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 </div>
 <div class="card pcm-pilot" data-pcm="analyseur">
 <span class="card__key">Dans l'équipage · L'Érudit</span>
+<PilotPhoto id="c3po" alt="C-3PO" />
 <h3>C-3PO</h3>
 <p><em>« Premièrement, le moteur. Deuxièmement, le bouclier. Quelles options nous reste-t-il ? »</em></p>
 <p><strong>Canal préféré :</strong> interrogatif</p>
@@ -227,6 +231,7 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 </div>
 <div class="card pcm-pilot" data-pcm="perseverant">
 <span class="card__key">Dans l'équipage · Le Capitaine</span>
+<PilotPhoto id="leia" alt="Leia Organa" />
 <h3>Leia Organa</h3>
 <p><em>« À mon avis, nous devrions tenir notre engagement envers le conseil. »</em></p>
 <p><strong>Canal préféré :</strong> interrogatif</p>
@@ -253,6 +258,7 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 </div>
 <div class="card pcm-pilot" data-pcm="imagineur">
 <span class="card__key">Dans l'équipage · Le Voyageur discret</span>
+<PilotPhoto id="luke" alt="Luke Skywalker" />
 <h3>Luke Skywalker</h3>
 <p><em>« Et si on passait par la ceinture ? Laissez-moi y réfléchir. »</em></p>
 <p><strong>Canal préféré :</strong> directif ou interrogatif</p>

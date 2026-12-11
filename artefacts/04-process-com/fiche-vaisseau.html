@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Plans de vaisseau · Module 04</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 04 · Pratique « Le vaisseau des autres » et Conclusion « Votre vaisseau »
+  Le plan reprend la slide « Un vaisseau, six compartiments » : six compartiments
+  autour du réacteur, un par type. On numérote de 1 (le plus alimenté, la base) à 6.
+  Page 1 : 2 plans « Le vaisseau de … », un par autre membre du sous-groupe
+           (imprimer 2 feuilles par personne pour un groupe de 5).
+  Page 2 : 2 plans « Mon vaisseau », avec le QR code du test en ligne (un par personne).
+-->
+<style>
+  .plan { padding: 7mm 10mm 7mm 11mm; display: grid; grid-template-columns: 92mm 1fr; grid-template-rows: auto 1fr; gap: 2mm 7mm; }
+  .plan header { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: flex-end; }
+  .plan h2 { font: 800 15pt var(--title); margin: 0; }
+  .plan h2 span { display: inline-block; width: 50mm; border-bottom: .4mm solid var(--ink); }
+  .plan svg { width: 92mm; height: auto; align-self: center; }
+
+  .hull-s * { fill: none; stroke: var(--ink); stroke-width: 5; }
+  .hull-f * { fill: #fff; stroke: none; }
+  .engine { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; }
+  .room { fill: #fff; stroke-width: 2.2; }
+  .type { font: 700 13px var(--font); text-anchor: middle; fill: var(--ink); }
+  .rname { font: 400 10.5px var(--font); text-anchor: middle; fill: var(--muted); }
+  .rank { fill: #fff; stroke-width: 2.2; }
+  .core { fill: #FFF6B0; stroke: var(--ink); stroke-width: 1.5; }
+  .core-t { font: 700 9px var(--title); text-anchor: middle; fill: var(--ink); letter-spacing: .04em; }
+  .svg-hint { font: 400 10px var(--font); fill: var(--muted); text-anchor: middle; }
+
+  .side { display: flex; flex-direction: column; gap: 2.3mm; font-size: 8.8pt; }
+  .side h4 { margin: 0 0 .8mm; font: 600 7.4pt var(--title); text-transform: uppercase; letter-spacing: .1em; }
+  .how { margin: 0; padding-left: 4mm; font-size: 8.4pt; }
+  .how li { margin: .4mm 0; }
+  .area { border: .3mm solid var(--line); border-radius: 1.5mm; flex: 1; min-height: 13mm; padding: 1.5mm 2.5mm; font-size: 7.6pt; color: var(--muted); }
+  .canaux { display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 2mm; font-size: 8.4pt; }
+  .rule { font-size: 7.4pt; color: var(--muted); }
+  .qr { display: grid; grid-template-columns: 21mm 1fr; gap: 3mm; align-items: center; font-size: 8pt; }
+  .qr img { width: 21mm; height: 21mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Plans de vaisseau · page 1 : le vaisseau des autres (2 feuilles par personne) · page 2 : mon vaisseau, avec le QR code du test</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet"><div class="cards cards--2x1" id="autres"></div></section>
+<section class="sheet"><div class="cards cards--2x1" id="moi"></div></section>
+
+<script>
+/* Même plan que components/IllusVaisseau.vue : places fixes des compartiments */
+const ROOMS = [
+  ['imagineur', 'Imagineur', 'observatoire', -90],
+  ['promoteur', 'Promoteur', 'tourelle', -30],
+  ['analyseur', 'Analyseur', 'machinerie', 30],
+  ['perseverant', 'Persévérant', 'soute', 90],
+  ['empathique', 'Empathique', 'infirmerie', 150],
+  ['energiseur', 'Énergiseur', 'salle de jeux', 210]
+];
+const cx = 230, cy = 215, rIn = 46, rOut = 140;
+const rad = d => d * Math.PI / 180;
+const pt = (r, d) => [cx + r * Math.cos(rad(d)), cy + r * Math.sin(rad(d))];
+const sector = a => {
+  const [x0, y0] = pt(rOut, a - 28), [x1, y1] = pt(rOut, a + 28), [x2, y2] = pt(rIn, a + 28), [x3, y3] = pt(rIn, a - 28);
+  return `M${x0} ${y0} A${rOut} ${rOut} 0 0 1 ${x1} ${y1} L${x2} ${y2} A${rIn} ${rIn} 0 0 0 ${x3} ${y3} Z`;
+};
+const hullShapes = `
+  <circle cx="${cx}" cy="${cy}" r="172" />
+  <rect x="310" y="146" width="150" height="48" rx="9" />
+  <rect x="310" y="236" width="150" height="48" rx="9" />
+  <rect x="290" y="58" width="100" height="28" rx="11" transform="rotate(-18 290 72)" />
+  <circle cx="398" cy="46" r="21" />`;
+const [e0x, e0y] = pt(178, 140), [e1x, e1y] = pt(178, 220);
+
+const svg = `
+<svg viewBox="40 10 440 405" role="img" aria-label="Plan vierge du vaisseau : six compartiments à numéroter autour du réacteur">
+  <g class="hull-s">${hullShapes}</g>
+  <g class="hull-f">${hullShapes}</g>
+  <path d="M${e0x} ${e0y} A178 178 0 0 1 ${e1x} ${e1y}" class="engine" />
+  ${ROOMS.map(([k, t, r, a]) => {
+    const [lx, ly] = pt(96, a), [bx, by] = pt(158, a);
+    return `<g>
+      <path d="${sector(a)}" class="room" style="stroke: var(--pcm-${k})" />
+      <text x="${lx}" y="${ly - 3}" class="type">${t}</text>
+      <text x="${lx}" y="${ly + 11}" class="rname">${r}</text>
+      <circle cx="${bx}" cy="${by}" r="13" class="rank" style="stroke: var(--pcm-${k})" />
+    </g>`;
+  }).join('')}
+  <circle cx="${cx}" cy="${cy}" r="34" class="core" />
+  <text x="${cx}" y="${cy + 3}" class="core-t">RÉACTEUR</text>
+  <text x="472" y="219" class="svg-hint" style="text-anchor:end">avant ›</text>
+</svg>`;
+
+const canaux = ['Nourricier', 'Interrogatif', 'Ludique', 'Directif'].map(c => `<span><span class="check"></span>${c}</span>`).join('');
+
+const autre = `
+  <article class="plan">
+    <header>
+      <div><span class="kicker">Module 04 · Pratique · Le vaisseau des autres</span><h2>Le vaisseau de <span></span></h2></div>
+      <span class="small muted">Tracé par : ………………</span>
+    </header>
+    ${svg}
+    <div class="side">
+      <div><h4>Comment remplir</h4>
+        <ol class="how">
+          <li>Dans les ronds, numérotez les compartiments de <strong>1</strong> (le plus alimenté) à <strong>6</strong></li>
+          <li>Le <strong>1</strong> est sa <strong>base</strong> : repassez-le en gras</li>
+        </ol>
+      </div>
+      <h4 style="margin:0">Un indice pour sa base, vu dans la vraie vie</h4>
+      <div class="area">Un mot qu’il dit souvent, un comportement observé. Un fait, pas un jugement.</div>
+      <div><h4>Le canal à essayer avec lui dès lundi</h4><div class="canaux">${canaux}</div></div>
+      <div class="rule">Une hypothèse, pas un verdict. La personne concernée a le dernier mot.</div>
+    </div>
+  </article>`;
+
+const moi = `
+  <article class="plan">
+    <header>
+      <div><span class="kicker">Module 04 · Conclusion · Votre vaisseau</span><h2>Mon vaisseau</h2></div>
+      <span class="small muted">Prénom : ………………</span>
+    </header>
+    ${svg}
+    <div class="side">
+      <div><h4>Comment remplir</h4>
+        <ol class="how">
+          <li>Numérotez vos compartiments de <strong>1</strong> à <strong>6</strong> : le 1 est votre <strong>base</strong></li>
+          <li>Dessinez le <strong>pilote</strong> (une croix) là où vous êtes en ce moment : votre <strong>phase</strong></li>
+        </ol>
+      </div>
+      <h4 style="margin:0">Ce qui me surprend dans les plans du groupe</h4>
+      <div class="area"></div>
+      <div class="qr">
+        <img src="qr-test.svg" alt="QR code du test en ligne">
+        <span><strong>Pour aller plus loin : faites le test.</strong><br>owlnext-fr.github.io/process-gomme<br><span class="muted">Le test parle d’un immeuble : la base est le rez-de-chaussée.</span></span>
+      </div>
+    </div>
+  </article>`;
+
+document.getElementById('autres').innerHTML = autre + autre;
+document.getElementById('moi').innerHTML = moi + moi;
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Une minute d'écriture · Module 09</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 09 · Connexion « Une minute d'écriture »
+  2 feuilles par A4 (A5 paysage), une par personne.
+  Personne ne lit sans accord. Prévoir des enveloppes pour ceux qui veulent garder leur texte.
+  La feuille resservira pour la Troïka (variante) : le frein réel peut venir de là.
+-->
+<style>
+  .wr { padding: 8mm 14mm 6mm; display: flex; flex-direction: column; gap: 2mm; }
+  .wr .title { font-size: 14pt; margin: 0; }
+  .wr .hints { display: flex; flex-wrap: wrap; gap: 1.5mm 5mm; font-size: 8.5pt; color: var(--muted); }
+  .wr .hints b { color: var(--ink); }
+  .wr .lines { flex: 1; display: grid; grid-template-rows: repeat(9, 1fr); }
+  .wr .lines div { border-bottom: .3mm solid var(--line); }
+  .wr .conf { display: flex; justify-content: space-between; font-size: 8pt; color: var(--muted); border-top: .3mm dashed var(--line); padding-top: 1.5mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Une minute d'écriture · 2 feuilles A5 par A4</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x1" id="p"></div></section>
+<script>
+const feuille = `
+  <div class="wr">
+    <span class="kicker">Module 09 · Freins et inconfort · Une minute d'écriture</span>
+    <h1 class="title">Une situation professionnelle inconfortable</h1>
+    <div class="hints"><span><b>Où</b> et <b>avec qui</b> ?</span><span><b>Ce qui s'est passé</b>, les faits</span><span><b>Ce que j'ai ressenti</b></span><span><b>Ce que j'aurais voulu</b> dire ou faire</span></div>
+    <div class="lines">${'<div></div>'.repeat(9)}</div>
+    <div class="conf"><span>Personne ne lira ce texte sans votre accord. Ce qui est dit ici reste ici.</span><span>Vous pouvez le plier et le garder.</span></div>
+  </div>`;
+document.getElementById('p').innerHTML = feuille + feuille;
+</script>
+</body>
+</html>

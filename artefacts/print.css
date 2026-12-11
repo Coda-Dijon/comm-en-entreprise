@@ -1,0 +1,113 @@
+/*
+ * Feuille de style commune des artefacts imprimables.
+ * Papier blanc (économie d'encre), titres en Orbitron, accents jaune et cyan du deck.
+ * Imprimer depuis Chrome : marges « aucune », « graphiques d'arrière-plan » coché.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,400&family=Orbitron:wght@600;800&display=swap');
+
+:root {
+  --hl: #FFE81F;
+  --accent: #4BD5EE;
+  --sith: #FF2B2B;
+  --ink: #111317;
+  --muted: #5B616B;
+  --line: #C9CDD3;
+  --soft: #F3F4F6;
+  --night: #05070B;
+  --saber-blue: #2FB8FF;
+  --saber-green: #39C95A;
+  --saber-purple: #B455FF;
+  --saber-red: #FF2B2B;
+  --pcm-analyseur: #2FB8FF;
+  --pcm-perseverant: #B455FF;
+  --pcm-empathique: #FF8A2B;
+  --pcm-imagineur: #C9A27E;
+  --pcm-energiseur: #FFE81F;
+  --pcm-promoteur: #FF2B2B;
+  --title: 'Orbitron', 'Arial Black', sans-serif;
+  --font: 'Exo 2', 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: var(--font);
+  color: var(--ink);
+  background: #1A1D23;
+  font-size: 10.5pt;
+  line-height: 1.4;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Barre d'outils, écran seulement */
+.toolbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; gap: 14px; align-items: center; justify-content: center;
+  padding: 10px; background: var(--night); color: #F1F1EE; font-size: 11pt;
+}
+.toolbar button {
+  font: 600 10pt var(--font); background: var(--hl); color: #000;
+  border: 0; border-radius: 4px; padding: 6px 14px; cursor: pointer;
+}
+
+/* Feuilles */
+.sheet {
+  width: 210mm; height: 297mm; margin: 12mm auto; background: #fff;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, .5);
+  position: relative; overflow: hidden;
+  break-after: page; page-break-after: always;
+}
+.sheet--landscape { width: 297mm; height: 210mm; }
+.sheet--pad { padding: 14mm 16mm; }
+
+/* Grilles de cartes à découper (traits de coupe en pointillés) */
+.cards { display: grid; width: 100%; height: 100%; }
+.cards--2x2 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.cards--2x1 { grid-template-rows: 1fr 1fr; }
+.cards--3x3 { grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); }
+.cards--4x4 { grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(4, 1fr); }
+.cards > * { border-right: 1px dashed var(--muted); border-bottom: 1px dashed var(--muted); position: relative; overflow: hidden; }
+.cards--2x2 > :nth-child(2n), .cards--3x3 > :nth-child(3n), .cards--4x4 > :nth-child(4n), .cards--2x1 > * { border-right: 0; }
+.cards--2x2 > :nth-last-child(-n+2), .cards--3x3 > :nth-last-child(-n+3), .cards--4x4 > :nth-last-child(-n+4), .cards--2x1 > :last-child { border-bottom: 0; }
+
+/* Éléments typographiques */
+.kicker {
+  font: 600 7.5pt var(--title); text-transform: uppercase; letter-spacing: .16em; color: var(--muted);
+}
+.title { font: 800 20pt var(--title); margin: 1mm 0 3mm; line-height: 1.1; letter-spacing: .02em; }
+.title--xl { font-size: 34pt; }
+.band {
+  background: var(--night); color: var(--hl); padding: 2.5mm 4mm; border-radius: 1.5mm;
+  font-weight: 700;
+}
+mark { background: var(--hl); color: #000; padding: 0 .15em; }
+.muted { color: var(--muted); }
+.small { font-size: 8.5pt; }
+.box { border: .4mm solid var(--line); border-radius: 2mm; padding: 3mm 4mm; }
+.box--hl { border-color: var(--ink); border-left: 2mm solid var(--hl); background: var(--soft); }
+.box--accent { border-left: 2mm solid var(--accent); background: var(--soft); }
+
+/* Lignes et cases à remplir */
+.write { border-bottom: .3mm solid var(--line); height: 8mm; }
+.check { display: inline-block; width: 4mm; height: 4mm; border: .4mm solid var(--ink); border-radius: .6mm; vertical-align: -.6mm; margin-right: 1.5mm; }
+
+table.grid { width: 100%; border-collapse: collapse; }
+table.grid th, table.grid td { border: .3mm solid var(--line); padding: 2mm 3mm; vertical-align: top; text-align: left; }
+table.grid th { background: var(--night); color: var(--hl); font: 600 8pt var(--title); text-transform: uppercase; letter-spacing: .08em; }
+
+.foot {
+  position: absolute; right: 10mm; bottom: 5mm;
+  font-size: 7pt; color: var(--muted); letter-spacing: .04em;
+}
+
+@page { size: A4; margin: 0; }
+@page landscape { size: A4 landscape; margin: 0; }
+.sheet--landscape { page: landscape; }
+
+@media print {
+  body { background: none; }
+  .toolbar { display: none; }
+  .sheet { margin: 0; box-shadow: none; }
+  .sheet:last-child { break-after: auto; page-break-after: auto; }
+}

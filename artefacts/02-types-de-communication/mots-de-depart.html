@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mots de départ · Module 02</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 02 · Connexion « Specifier and Artist »
+  16 cartes à découper. Chacun tire une carte et l'écrit dans la case « Mot de départ » de son carnet.
+  Les mots abstraits dérivent davantage : en mélanger dans chaque groupe.
+-->
+<style>
+  .word { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3mm; text-align: center; padding: 4mm; }
+  .word b { font: 800 14pt var(--title); letter-spacing: .03em; }
+  .word .tag { font-size: 7pt; text-transform: uppercase; letter-spacing: .14em; padding: .6mm 2mm; border-radius: 1mm; }
+  .word.concret .tag { background: var(--accent); color: #000; }
+  .word.abstrait .tag { background: var(--hl); color: #000; }
+  .word .back { position: absolute; top: 3mm; left: 4mm; font-size: 6.5pt; color: var(--muted); letter-spacing: .1em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Mots de départ · 16 cartes à découper</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--4x4" id="words"></div></section>
+<script>
+const CONCRETS = ['Vaisseau', 'Carte stellaire', 'Base cachée', 'Sabre laser', 'Droïde', 'Hangar', 'Convoi', 'Astéroïde'];
+const ABSTRAITS = ['Confiance', 'Trahison', 'Urgence', 'Embuscade', 'Espoir', 'Loyauté', 'Doute', 'Rébellion'];
+const cards = [];
+CONCRETS.forEach((m, i) => cards.push(['concret', m], ['abstrait', ABSTRAITS[i]]));
+document.getElementById('words').innerHTML = cards.map(([k, m]) =>
+  `<div class="word ${k}"><span class="back">Mot de départ</span><b>${m}</b><span class="tag">${k}</span></div>`).join('');
+</script>
+</body>
+</html>

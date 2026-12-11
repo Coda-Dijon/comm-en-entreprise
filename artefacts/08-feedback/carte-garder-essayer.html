@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Carte « Garder, essayer » · Module 08</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 08 · Conclusion « Garder, essayer »
+  4 cartes par feuille A4 (A6), une par personne, à emporter.
+-->
+<style>
+  .ge { padding: 8mm 9mm 6mm; display: flex; flex-direction: column; gap: 3mm; }
+  .ge .title { font-size: 15pt; margin: 0; }
+  .ge .zone { flex: 1; border-radius: 2mm; padding: 3mm 4mm; display: flex; flex-direction: column; }
+  .ge .zone h2 { font-size: 10.5pt; margin: 0; }
+  .ge .zone p { margin: 0 0 1mm; font-size: 8.2pt; color: var(--muted); }
+  .ge .zone .lines { flex: 1; display: grid; }
+  .ge .zone .lines div { border-bottom: .3mm solid var(--line); }
+  .ge .who { display: grid; grid-template-columns: auto 1fr; gap: 1mm 2mm; font-size: 8.5pt; align-items: end; }
+  .ge .who span { border-bottom: .3mm solid var(--line); height: 5.5mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Carte « Garder, essayer » · 4 cartes A6 par feuille</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x2" id="p"></div></section>
+<script>
+const carte = `
+  <article class="ge">
+    <span class="kicker">Module 08 · Feedback</span>
+    <h1 class="title">Garder, essayer</h1>
+    <div class="zone box--accent">
+      <h2>Une chose à garder</h2>
+      <p>Ce que je fais déjà bien quand je donne ou reçois un feedback.</p>
+      <div class="lines" style="grid-template-rows:repeat(3,1fr)"><div></div><div></div><div></div></div>
+    </div>
+    <div class="zone box--hl">
+      <h2>Une chose à essayer demain</h2>
+      <p>Ce que je vais tester, concrètement.</p>
+      <div class="lines" style="grid-template-rows:repeat(2,1fr)"><div></div><div></div></div>
+      <div class="who"><b>Avec qui ?</b><span></span><b>Quand ?</b><span></span></div>
+    </div>
+  </article>`;
+document.getElementById('p').innerHTML = carte.repeat(4);
+</script>
+</body>
+</html>

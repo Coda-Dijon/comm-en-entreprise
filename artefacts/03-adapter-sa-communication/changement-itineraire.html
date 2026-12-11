@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le changement d'itinéraire · Module 03</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 03 · Pratique « Le changement d'itinéraire » (par trois, 3 rotations de 15')
+  Page 1 : fiches secrètes de Mon Mothma, versions 1 et 2.
+  Page 2 : fiche secrète version 3, et la fiche de rôle de Leia.
+  Imprimer en RECTO SEUL (sinon le secret de Mon Mothma se lit au dos de la fiche de Leia).
+  Deux feuilles par trio. Découper au milieu.
+  Rotation 1 → version 1, rotation 2 → version 2, rotation 3 → version 3 :
+  la scène change à chaque fois, même si les participants ont vu la précédente.
+-->
+<style>
+  .role { padding: 8mm 11mm 9mm 13mm; display: flex; flex-direction: column; gap: 3mm; font-size: 10.6pt; }
+  .role::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4mm; background: var(--c, var(--saber-purple)); }
+  .role header { display: flex; justify-content: space-between; align-items: flex-start; }
+  .role h2 { font: 800 16pt var(--title); margin: 0; }
+  .role .stamp { font: 800 8pt var(--title); letter-spacing: .14em; border: .5mm solid var(--sith); color: var(--sith); padding: 1mm 2.5mm; transform: rotate(3deg); white-space: nowrap; }
+  .role .stamp--leia { border-color: var(--accent); color: #0A7C90; }
+  .role .situ { margin: 0; }
+  .role .two { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm 5mm; }
+  .role h4 { margin: 0 0 .8mm; font: 600 7.5pt var(--title); text-transform: uppercase; letter-spacing: .1em; border-bottom: .4mm solid var(--c, var(--saber-purple)); padding-bottom: .5mm; }
+  .role ul { margin: 0; padding-left: 4mm; }
+  .role li { margin: .3mm 0; }
+  .role .say li { font-style: italic; }
+  .role .yes { margin-top: auto; }
+  .opts { width: 100%; border-collapse: collapse; font-size: 9.4pt; }
+  .opts th, .opts td { border: .3mm solid var(--line); padding: 1.2mm 2mm; text-align: left; vertical-align: top; }
+  .opts th { background: var(--soft); font-weight: 700; }
+  .opts tr.is-reco td:first-child { border-left: 1.5mm solid var(--hl); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Le changement d'itinéraire · 3 fiches secrètes de Mon Mothma + la fiche de Leia · 2 feuilles par trio, en recto seul</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet"><div class="cards cards--2x1" id="p1"></div></section>
+<section class="sheet"><div class="cards cards--2x1" id="p2"></div></section>
+
+<script>
+const MOTHMA = [
+  {
+    v: 1, nom: 'La prudente',
+    situ: 'Le conseil de la Rébellion se réunit demain matin. Vous devrez y affirmer que la mission reste sûre. Vous n’avez pas encore d’avis sur la nouvelle route.',
+    veut: ['La recommandation de Leia, en une phrase, dès le début', 'Une garantie que le convoi arrive', 'Un plan B si la nouvelle route échoue'],
+    agace: ['Les justifications longues avant la conclusion', 'Les détails techniques de navigation', '« On n’a pas le choix »'],
+    dit: ['Où voulez-vous en venir, Leia ?', 'Que vais-je dire au conseil demain ?', 'Et si ça ne marche pas ?'],
+    oui: 'Vous acceptez si vous avez entendu la recommandation en premier, une garantie d’arrivée et un plan B. Sinon, vous demandez « un rapport écrit pour demain » et vous coupez la communication.'
+  },
+  {
+    v: 2, nom: 'La pressée',
+    situ: 'Vous êtes entre deux réunions et la liaison holographique est instable. Vous avez trois minutes, pas une de plus. Vous le dites d’entrée.',
+    veut: ['Quoi : la décision à prendre', 'Combien : le retard, le coût', 'Le risque principal, en une phrase'],
+    agace: ['Qu’on vous fasse attendre la conclusion', 'Qu’on raconte l’historique de la patrouille', 'Les « euh » et les hésitations'],
+    dit: ['Je vous arrête : que me demandez-vous ?', 'Combien de temps de retard ?', 'Vous avez encore une minute.'],
+    oui: 'Au bout de 30 secondes sans conclusion, vous coupez la parole. Vous acceptez si, en moins de deux minutes, vous savez quoi, combien et quel risque. Sinon : « Rappelez-moi quand vous serez prête. »'
+  },
+  {
+    v: 3, nom: 'La diplomate',
+    situ: 'Le négociant de Mos Eisley vient de vous appeler : il a entendu parler d’un changement et menace de retirer son financement. Vous êtes inquiète pour l’alliance, plus que pour la route.',
+    veut: ['Ce que le négociant gagne à la nouvelle route', 'Qui va le prévenir, et quand', 'Que votre inquiétude soit entendue'],
+    agace: ['Qu’on minimise votre inquiétude (« ce n’est rien »)', 'Qu’on ne parle que de navigation', 'Qu’on oublie le négociant'],
+    dit: ['Le négociant m’a appelée. Il est furieux.', 'Vous avez pensé à lui ?', 'Je ne peux pas perdre ce financement.'],
+    oui: 'Vous acceptez si Leia reformule votre inquiétude, explique ce que le négociant y gagne et propose de le prévenir elle-même. Sinon, vous demandez de « reporter jusqu’à ce que le négociant soit rassuré ».'
+  }
+];
+
+const li = a => a.map(t => `<li>${t}</li>`).join('');
+
+const mothma = m => `
+  <article class="role" style="--c: var(--saber-purple)">
+    <header>
+      <div><span class="kicker">Module 03 · Fiche secrète · Rotation ${m.v}</span><h2>Mon Mothma · ${m.nom}</h2></div>
+      <span class="stamp">Confidentiel · version ${m.v}/3</span>
+    </header>
+    <p class="situ"><strong>Votre situation.</strong> ${m.situ}</p>
+    <div class="two">
+      <div><h4>Ce que vous voulez entendre</h4><ul>${li(m.veut)}</ul></div>
+      <div><h4>Ce qui vous agace</h4><ul>${li(m.agace)}</ul></div>
+    </div>
+    <div><h4>Phrases à placer</h4><ul class="say">${li(m.dit)}</ul></div>
+    <div class="box box--hl yes"><strong>Votre décision.</strong> ${m.oui}</div>
+    <span class="small muted">Ne montrez pas cette fiche à Leia. Jouez la contrainte franchement : c’est elle qui rend l’exercice utile.</span>
+  </article>`;
+
+const leia = `
+  <article class="role" style="--c: var(--accent)">
+    <header>
+      <div><span class="kicker">Module 03 · Fiche de rôle · Toutes les rotations</span><h2>Leia Organa</h2></div>
+      <span class="stamp stamp--leia">Votre mission</span>
+    </header>
+    <p class="situ"><strong>La situation.</strong> Le convoi part demain. Une patrouille impériale bloque la route prévue. Les éclaireurs ont repéré un passage par la ceinture d’astéroïdes. Vous devez annoncer le changement à Mon Mothma et <strong>obtenir son accord</strong>, en 8 minutes.</p>
+    <table class="opts">
+      <tr><th>Option</th><th>Ce qu’elle donne</th><th>Ce qu’elle coûte</th></tr>
+      <tr><td>Route prévue</td><td>Aucun retard</td><td>Contrôle impérial presque certain, cargaison saisie</td></tr>
+      <tr class="is-reco"><td>Ceinture (votre choix)</td><td>Risque de contrôle nul, cargaison intacte</td><td>4h de retard, navigation délicate : Han aux commandes</td></tr>
+      <tr><td>Reporter de 48h</td><td>On attend que la patrouille parte</td><td>Fenêtre de saut perdue, le négociant se retire</td></tr>
+    </table>
+    <div class="two">
+      <div><h4>Avant de commencer</h4><ul><li>Votre phrase d’ouverture : la conclusion d’abord</li><li>Ce qu’elle y gagne, à elle</li><li>Votre plan B</li></ul></div>
+      <div><h4>Pendant l’échange</h4><ul><li>Observez sa réaction et adaptez-vous</li><li>Reformulez ses objections avant d’y répondre</li><li>Demandez clairement son accord</li></ul></div>
+    </div>
+    <span class="small muted">Mon Mothma a une fiche secrète, différente à chaque rotation. Vous ne la connaissez pas : écoutez.</span>
+  </article>`;
+
+document.getElementById('p1').innerHTML = mothma(MOTHMA[0]) + mothma(MOTHMA[1]);
+document.getElementById('p2').innerHTML = mothma(MOTHMA[2]) + leia;
+</script>
+</body>
+</html>

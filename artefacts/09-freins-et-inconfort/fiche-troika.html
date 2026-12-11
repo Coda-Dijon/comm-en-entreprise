@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fiche Troïka · Module 09</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 09 · Variante « Troïka » (Troika Consulting, Liberating Structures)
+  2 fiches par feuille A4 (A5 paysage), une par trio.
+-->
+<style>
+  .half { padding: 9mm 12mm 7mm; display: flex; flex-direction: column; gap: 4mm; }
+  .half .title { font-size: 14pt; margin: 0; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
+  .steps div { border: .4mm solid var(--line); border-top: 1.5mm solid var(--hl); border-radius: 1.5mm; padding: 2.5mm 3mm; font-size: 9.8pt; line-height: 1.4; }
+  .steps b { display: block; font-size: 10.2pt; }
+  .steps .t { font: 800 12pt var(--title); }
+  .steps em { color: var(--muted); }
+  .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; font-size: 9.8pt; }
+  .rules ul { margin: 1mm 0 0; padding-left: 4.5mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Fiche Troïka · 2 par feuille, une par trio</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x1" id="p"></div></section>
+<script>
+const fiche = `
+  <div class="half">
+    <span class="kicker">Module 09 · Variante · Troika Consulting (Liberating Structures)</span>
+    <h1 class="title">Troïka : un client, deux consultants</h1>
+    <div class="steps">
+      <div><span class="t">2'</span><b>Le client expose</b>son frein réel. Les consultants écoutent.<br><em>« Ce qui me bloque, c'est… »</em></div>
+      <div><span class="t">1'</span><b>Les consultants clarifient</b>Des questions, pas de conseils.<br><em>« Quand est-ce que ça arrive ? »</em></div>
+      <div><span class="t">5'</span><b>Le client se retourne</b>Dos au groupe, il écoute sans intervenir. Les consultants en parlent entre eux.<br><em>« Ce que j'entends… Ce que je ferais… »</em></div>
+      <div><span class="t">2'</span><b>Le client revient</b>Il dit ce qu'il retient. Il ne justifie rien.<br><em>« Ce que je garde, c'est… »</em></div>
+    </div>
+    <div class="rules">
+      <div class="box box--accent"><strong>Confidentialité</strong>
+        <ul><li>Ce qui est partagé <strong>reste dans le trio</strong></li><li>Au débrief collectif, on parle du format, pas des histoires</li><li>On peut <strong>passer son tour</strong>, sans se justifier</li></ul></div>
+      <div class="box"><strong>Pour les consultants</strong>
+        <ul><li>Parlez du frein, pas de la personne</li><li>Proposez des pistes, pas des verdicts</li><li>Un minuteur visible : on tourne si le temps le permet</li></ul></div>
+    </div>
+  </div>`;
+document.getElementById('p').innerHTML = fiche + fiche;
+</script>
+</body>
+</html>

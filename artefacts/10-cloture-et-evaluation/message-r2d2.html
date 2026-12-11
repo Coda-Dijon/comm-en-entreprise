@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Un message ambigu · Module 10</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 10 · Évaluation « Un message ambigu » (mise en situation)
+  Page 1 : 2 sujets par feuille A4 (A5 paysage), un par personne.
+  Page 2 : la grille de correction, pour le formateur seulement.
+  Clin d'œil : « Pas Lando » reprend le fil « sans Lando ». Les participants doivent le repérer comme une ambiguïté.
+-->
+<style>
+  .half { padding: 7mm 12mm 5mm; display: flex; flex-direction: column; gap: 1.8mm; }
+  .half .title { font-size: 13pt; margin: 0; }
+  .console { background: var(--night); color: var(--hl); border-radius: 2mm; padding: 3mm 5mm; font: 600 12pt var(--title); letter-spacing: .03em; display: flex; align-items: center; gap: 4mm; }
+  .console small { color: var(--accent); font: 600 7pt var(--title); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+  .qs { display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 6mm; flex: 1; }
+  .qs .q { display: flex; flex-direction: column; }
+  .qs .q.wide { grid-column: 1 / -1; }
+  .qs b { font-size: 9.2pt; }
+  .qs .write { height: 6.8mm; }
+  .who { display: flex; gap: 2mm; font-size: 8.5pt; align-items: flex-end; }
+  .who span { border-bottom: .3mm solid var(--line); width: 55mm; height: 5mm; }
+
+  .grille td { font-size: 9pt; padding: 2mm 3mm; }
+  .grille td.pts { width: 16mm; text-align: center; font-weight: 700; }
+  .grille td:first-child { width: 38mm; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Un message ambigu · page 1 : 2 sujets par feuille · page 2 : grille du formateur</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet"><div class="cards cards--2x1" id="p"></div></section>
+
+<section class="sheet sheet--pad">
+  <span class="kicker">Module 10 · Évaluation · Page du formateur</span>
+  <h1 class="title">Un message ambigu : la grille de correction</h1>
+
+  <div class="console" style="margin-bottom:4mm"><small>Console · de R2-D2</small>« Plan modifié. Rendez-vous avancé. Pas Lando. Confirmez. »</div>
+
+  <table class="grid grille">
+    <thead><tr><th>Critère</th><th>Ce qu'on attend</th><th>Points</th></tr></thead>
+    <tbody>
+      <tr><td>1 · Les ambiguïtés</td><td>
+        Une par point, jusqu'à 4 :
+        <b>quel plan</b> (la route, l'heure, le lieu ?) ·
+        <b>avancé à quand</b>, et où ? ·
+        <b>« Pas Lando »</b> : Lando ne vient pas ? il ne faut pas le prévenir ? ce n'est pas lui qui a modifié ? ·
+        <b>confirmer quoi</b>, à qui, avant quand ?
+        <br><span class="muted">Bonus du fil rouge : faire le lien avec le « sans Lando » du chapitre I.</span></td><td class="pts">/ 4</td></tr>
+      <tr><td>2 · Le canal</td><td>
+        Un canal <b>synchrone</b> (appel, visio, en face à face) pour lever l'ambiguïté vite, <b>puis un écrit</b> pour garder la trace de ce qui est confirmé.
+        Ou un écrit argumenté s'il est justifié (R2 n'est joignable qu'à l'écrit, trace nécessaire).
+        Ce qui compte : <b>le choix est justifié</b> par l'urgence, la complexité ou le besoin de trace.</td><td class="pts">/ 2</td></tr>
+      <tr><td>3 · La réponse</td><td>
+        <b>Reformule</b> ce qui a été compris (1 point) ·
+        pose des <b>questions précises</b> sur les ambiguïtés, au lieu de confirmer à l'aveugle (2 points) ·
+        <b>propose</b> une suite : un appel, une heure limite, les personnes à prévenir (1 point).</td><td class="pts">/ 4</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box--hl" style="margin-top:5mm">
+    <strong>Exemple de réponse à 10 / 10</strong>
+    <p style="margin:2mm 0 0; font-style:italic">« Bien reçu, R2. Je comprends que le plan change et que le rendez-vous est avancé. Avant de confirmer, trois questions :
+    quelle nouvelle heure, et toujours au hangar nord ? Qu'est-ce qui change dans le plan ? Et « pas Lando » : il ne vient pas, ou il ne faut pas le prévenir ?
+    Je t'appelle dans dix minutes pour valider, puis je l'écris dans le canal de l'équipage. »</p>
+  </div>
+
+  <div class="box box--accent" style="margin-top:4mm">
+    <strong>Pièges fréquents</strong>
+    <ul style="margin:1.5mm 0 0; padding-left:5mm">
+      <li>Répondre « Confirmé ! » : on valide un message qu'on n'a pas compris</li>
+      <li>Interpréter « Pas Lando » sans le demander : c'est exactement l'erreur du chapitre I</li>
+      <li>Choisir un canal sans dire pourquoi</li>
+    </ul>
+  </div>
+  <span class="foot">Formateur · total sur 10</span>
+</section>
+
+<script>
+const sujet = `
+  <div class="half">
+    <div style="display:flex; justify-content:space-between; align-items:flex-end">
+      <div><span class="kicker">Module 10 · Évaluation · Mise en situation</span><h1 class="title">Un message ambigu</h1></div>
+      <div class="who"><b>Nom</b><span></span></div>
+    </div>
+    <p class="small" style="margin:0">Un message de R2-D2 arrive sur votre console :</p>
+    <div class="console"><small>Console · de R2-D2</small>« Plan modifié. Rendez-vous avancé. Pas Lando. Confirmez. »</div>
+    <div class="qs">
+      <div class="q"><b>1 · Qu'est-ce qui est ambigu ?</b>${'<div class="write"></div>'.repeat(4)}</div>
+      <div class="q"><b>2 · Par quel canal répondez-vous, et pourquoi ?</b>${'<div class="write"></div>'.repeat(4)}</div>
+      <div class="q wide"><b>3 · Rédigez votre réponse</b>${'<div class="write"></div>'.repeat(4)}</div>
+    </div>
+  </div>`;
+document.getElementById('p').innerHTML = sujet + sujet;
+</script>
+</body>
+</html>

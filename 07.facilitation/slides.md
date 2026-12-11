@@ -71,6 +71,8 @@ Insister : le daily est pour l'équipe, pas un compte rendu au chef.
 
 <span class="kicker">Connexion · en groupe · 15'</span>
 
+<Artefacts :items="[['07-facilitation/cartes-comportement.html', 'Cartes comportement'], ['07-facilitation/fiche-observateur-daily.html', 'Fiche observateur'], ['07-facilitation/tableau-daily.html', 'Tableau du daily']]" />
+
 # Daily Stand-up from hell
 
 <span class="scene">Le briefing de l'escadron qui tourne mal</span>
@@ -85,6 +87,8 @@ Insister : le daily est pour l'équipe, pas un compte rendu au chef.
 ---
 
 <span class="kicker">Connexion · les cartes</span>
+
+<Artefacts :items="[['07-facilitation/cartes-comportement.html', 'Cartes comportement']]" />
 
 # Qui joue quoi ?
 
@@ -183,6 +187,8 @@ Elle ne se répond pas par oui ou non. Elle invite à explorer.
 ---
 
 <span class="kicker">Pratique · par trois · 17'</span>
+
+<Artefacts :items="[['07-facilitation/cartes-sujet.html', 'Cartes sujet']]" />
 
 # Votre mini-réunion
 

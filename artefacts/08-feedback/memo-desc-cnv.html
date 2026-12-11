@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mémo DESC et CNV · Module 08</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 08 · Pratique « Le débriefing après le combat »
+  2 mémos par feuille A4 (A5 paysage), un par personne.
+  Les deux méthodes côte à côte avec l'exemple de Han et Luke, puis les quatre gestes pour recevoir.
+-->
+<style>
+  .memo { padding: 8mm 12mm 6mm; display: flex; flex-direction: column; gap: 2.5mm; }
+  .memo .title { font-size: 14pt; margin: 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .model h2 { font: 800 9.5pt var(--title); margin: 0 0 1.5mm; letter-spacing: .04em; }
+  .step { display: grid; grid-template-columns: 7mm 1fr; gap: 1mm 2mm; margin-bottom: 1.5mm; font-size: 8.8pt; line-height: 1.3; }
+  .step .l { grid-row: span 2; font: 800 12pt var(--title); background: var(--night); color: var(--hl); border-radius: 1.2mm; display: grid; place-items: center; height: 7mm; }
+  .step b { font-size: 9pt; }
+  .step em { color: var(--muted); }
+  .before { font-size: 8.8pt; padding: 1.5mm 3mm; border-left: 1.2mm solid var(--sith); background: var(--soft); }
+  .recv { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; font-size: 8.5pt; }
+  .recv div { border-top: .6mm solid var(--accent); padding-top: 1mm; }
+  .recv b { display: block; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Mémo DESC et CNV · 2 par feuille</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x1" id="p"></div></section>
+<script>
+const memo = `
+  <div class="memo">
+    <span class="kicker">Module 08 · Feedback · Le débriefing après le combat</span>
+    <h1 class="title">Préparer un feedback : DESC ou CNV</h1>
+    <div class="before">À chaud, Han : <em>« Luke, tu nous as encore fait perdre du temps ! »</em> → un jugement, Luke se ferme. D'abord : <b>« Tu es disponible ? »</b></div>
+    <div class="two">
+      <div class="model">
+        <h2>DESC · simple et direct</h2>
+        <div class="step"><span class="l">D</span><b>Décrire les faits</b><em>« Pendant le convoi d'essai, tu as attendu dix minutes avant de donner ton avis sur la route… »</em></div>
+        <div class="step"><span class="l">E</span><b>Exprimer l'émotion, en « je »</b><em>« … j'étais tendu. »</em></div>
+        <div class="step"><span class="l">S</span><b>Spécifier la solution</b><em>« La prochaine fois, peux-tu me dire tout de suite quand tu hésites ? »</em></div>
+        <div class="step"><span class="l">C</span><b>Conséquences positives</b><em>« Comme ça, on décidera à temps, et ton avis comptera. »</em></div>
+      </div>
+      <div class="model">
+        <h2>CNV · relié aux besoins</h2>
+        <div class="step"><span class="l">O</span><b>Observation, sans jugement</b><em>« Quand tu as attendu dix minutes avant de donner ton avis sur la route… »</em></div>
+        <div class="step"><span class="l">S</span><b>Sentiment : ce que je ressens</b><em>« … j'étais tendu… »</em></div>
+        <div class="step"><span class="l">B</span><b>Besoin : ce qui compte pour moi</b><em>« … parce que j'ai besoin qu'on avance avant la patrouille. »</em></div>
+        <div class="step"><span class="l">D</span><b>Demande : concrète, négociable</b><em>« Est-ce que tu peux me dire tout de suite quand tu hésites ? »</em></div>
+      </div>
+    </div>
+    <div class="recv">
+      <div><b>1 · Ne pas réagir</b>tout de suite</div>
+      <div><b>2 · Reformuler</b>« Si je comprends bien… »</div>
+      <div><b>3 · Questionner</b>« Tu as un exemple ? »</div>
+      <div><b>4 · Remercier</b>puis décider seul quoi en faire</div>
+    </div>
+  </div>`;
+document.getElementById('p').innerHTML = memo + memo;
+</script>
+</body>
+</html>

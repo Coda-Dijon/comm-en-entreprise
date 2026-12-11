@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fiche de retour · Module 06</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 06 · Pratique « Le compte rendu au conseil »
+  Une fiche par participant (A4 paysage). Une ligne par binôme qui présente.
+  Pour chaque critère : une coche sur l'échelle. Puis une seule force et une seule piste.
+-->
+<style>
+  .fb th { white-space: nowrap; }
+  .fb td { height: 19mm; }
+  .fb td.who { width: 34mm; }
+  .fb td.crit { width: 33mm; vertical-align: middle; }
+  .fb .scale { display: flex; justify-content: space-around; font-size: 10pt; font-weight: 700; color: var(--muted); }
+  .fb .scale span { display: flex; align-items: center; gap: 1.2mm; }
+  .fb .scale .check { margin: 0; }
+  .legend { display: grid; grid-template-columns: repeat(3, 1fr) 1.2fr; gap: 4mm; margin: 3mm 0 4mm; font-size: 9pt; }
+  .legend b { display: block; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Fiche de retour · une par participant</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet sheet--landscape sheet--pad">
+  <span class="kicker">Module 06 · Prendre la parole · Le compte rendu au conseil</span>
+  <h1 class="title">Fiche de retour</h1>
+
+  <div class="legend">
+    <div class="box"><b>Clarté</b>Le message clé : je pourrais le répéter en une phrase.</div>
+    <div class="box"><b>Structure</b>Trois points, un exemple, une fin nette.</div>
+    <div class="box"><b>Présence</b>La voix, le regard, la posture.</div>
+    <div class="box box--hl"><b>Mon retour</b>Une seule force, une seule piste. Une piste commence par « Tu pourrais… ».</div>
+  </div>
+  <p class="small muted" style="margin:-1mm 0 3mm">Pour chaque critère : <b>–</b> pas encore · <b>±</b> en partie · <b>+</b> oui</p>
+
+  <table class="grid fb">
+    <thead><tr><th>Binôme</th><th>Clarté</th><th>Structure</th><th>Présence</th><th>Une force</th><th>Une piste</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <span class="foot">Deux minutes par binôme · minuteur visible</span>
+</section>
+
+<script>
+const echelle = `<div class="scale"><span><i class="check"></i>–</span><span><i class="check"></i>±</span><span><i class="check"></i>+</span></div>`;
+document.getElementById('rows').innerHTML = Array.from({ length: 6 }, () =>
+  `<tr><td class="who"></td><td class="crit">${echelle}</td><td class="crit">${echelle}</td><td class="crit">${echelle}</td><td></td><td></td></tr>`
+).join('');
+</script>
+</body>
+</html>

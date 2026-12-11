@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Affiche des triangles · Module 09</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 09 · « Le triangle dramatique » et « Sortir du triangle »
+  Une affiche A4 paysage (agrandir en A3) : le triangle de Karpman à gauche,
+  le triangle des gagnants d'Acey Choy à droite, chaque rôle face à sa sortie.
+-->
+<style>
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; margin-top: 2mm; }
+  .tri h2 { font: 800 12pt var(--title); margin: 0; letter-spacing: .03em; }
+  .tri p.src { margin: .5mm 0 0; font-size: 8pt; color: var(--muted); }
+  .tri svg { width: 100%; height: auto; display: block; margin-top: 2mm; }
+  .tri svg .edge { fill: none; stroke: var(--ink); stroke-width: 2.2; }
+  .tri svg .turn { fill: none; stroke: var(--muted); stroke-width: 1.4; stroke-dasharray: 4 3; }
+  .tri svg .role { font: 800 18px var(--title); text-anchor: middle; }
+  .tri svg .verb { font: 700 14px var(--font); text-anchor: middle; }
+  .tri svg .ex { font: italic 12.5px var(--font); text-anchor: middle; fill: var(--muted); }
+  .tri svg .hint { font: italic 12px var(--font); text-anchor: middle; fill: var(--muted); }
+  .bottom { margin-top: 3mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; font-size: 10pt; }
+  .bottom div { border-top: 1mm solid var(--c); padding-top: 1.5mm; }
+  .bottom b { display: block; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Affiche des triangles · A4 paysage (agrandir en A3)</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet sheet--landscape sheet--pad">
+  <span class="kicker">Module 09 · Freins et situations d'inconfort</span>
+  <h1 class="title" style="margin-bottom:1mm">Entrer dans le triangle… et en sortir</h1>
+
+  <div class="two">
+    <div class="tri">
+      <h2>Le triangle dramatique</h2>
+      <p class="src">Stephen B. Karpman, 1968 · des rôles qu'on prend sans s'en rendre compte</p>
+      <svg viewBox="0 0 440 340" id="drama"></svg>
+    </div>
+    <div class="tri">
+      <h2>Le triangle des gagnants</h2>
+      <p class="src">Acey Choy, 1990 · on ne change pas l'autre, on change de rôle</p>
+      <svg viewBox="0 0 440 340" id="win"></svg>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div style="--c:var(--saber-red)"><b>Persécuteur → Assertif</b>Je dis ce que je veux, je pose mes limites. CNV : l'observation et la demande.</div>
+    <div style="--c:var(--saber-purple)"><b>Sauveur → Attentionné</b>J'aide si on me le demande, je ne fais pas à la place, je dis pourquoi. CNV : écouter le besoin de l'autre.</div>
+    <div style="--c:var(--saber-green)"><b>Victime → Vulnérable</b>Je nomme ce que je ressens et ce dont j'ai besoin, puis j'agis. CNV : le sentiment et le besoin.</div>
+  </div>
+  <span class="foot">Les rôles sont des positions, pas des personnes</span>
+</section>
+<script>
+// Triangle pointe en bas, comme dans le deck
+function triangle(id, nodes, hint) {
+  const P = [[90, 92], [350, 92], [220, 272]];
+  const col = ['var(--saber-red)', 'var(--saber-purple)', 'var(--saber-green)'];
+  const lab = [[90, 30], [350, 30], [220, 302]];
+  let s = `<path class="edge" d="M${P[0]} L${P[1]} L${P[2]} Z"/>`;
+  if (hint) {
+    s += `<defs><marker id="a-${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--muted)"/></marker></defs>
+      <path class="turn" d="M130 108 Q220 128 310 108" marker-end="url(#a-${id})"/>
+      <path class="turn" d="M330 122 Q262 196 236 252" marker-end="url(#a-${id})"/>
+      <path class="turn" d="M204 252 Q178 196 110 122" marker-end="url(#a-${id})"/>
+      <text class="hint" x="220" y="160">${hint}</text>`;
+  }
+  nodes.forEach(([role, verb, ex], i) => {
+    const [x, y] = P[i], [lx, ly] = lab[i];
+    s += `<circle cx="${x}" cy="${y}" r="10" fill="${col[i]}"/>
+      <text class="role" x="${lx}" y="${ly}" fill="${col[i]}">${role}</text>
+      <text class="verb" x="${lx}" y="${ly + 19}">${verb}</text>
+      <text class="ex" x="${lx}" y="${ly + 36}">${ex}</text>`;
+  });
+  document.getElementById(id).innerHTML = s;
+}
+triangle('drama', [
+  ['Persécuteur', 'accuse, impose', '« On part sans vous. » (Boba Fett)'],
+  ['Sauveur', 'aide sans qu\'on demande', 'Leia écarte Lando « pour le protéger »'],
+  ['Victime', 'subit, se plaint, attend', '« On ne me dit jamais rien. » (Lando)'],
+], 'les rôles tournent');
+triangle('win', [
+  ['Assertif', 'demande, sans attaquer', '« Je propose de finir mon point. »'],
+  ['Attentionné', 'aide si on le demande', '« Tu veux que je t\'explique pourquoi ? »'],
+  ['Vulnérable', 'dit ce qu\'il vit, puis agit', '« Je suis inquiet, j\'ai besoin de savoir. »'],
+]);
+</script>
+</body>
+</html>

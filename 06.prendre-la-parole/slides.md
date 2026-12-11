@@ -19,7 +19,7 @@ music: true
 
 La carte est prête. Le conseil de la Rébellion attend un compte rendu de deux minutes, pas une de plus.
 
-Luke a trouvé une route plus sûre par la ceinture d'astéroïdes. Il le sait depuis le conseil de guerre, mais il n'a jamais osé le dire.
+Pour le convoi final, Luke a une idée : reprendre la ceinture d'astéroïdes, celle qu'il avait repérée pendant le voyage. C'est la route la plus sûre. Il le sait depuis l'arrivée, mais il n'a jamais osé le dire.
 
 Cassian le pousse vers l'estrade. Aujourd'hui, Luke doit trouver sa première phrase.
 
@@ -28,6 +28,8 @@ Cassian le pousse vers l'estrade. Aujourd'hui, Luke doit trouver sa première ph
 ---
 
 <span class="kicker">Connexion · seul · 5'</span>
+
+<Artefacts :items="[['jour-2/cartes-tweet.html', 'Cartes tweet']]" />
 
 # 1-2-Tweet
 
@@ -108,6 +110,8 @@ Une scène concrète qui rend le message vivant.
 
 <span class="kicker">Concepts</span>
 
+<Artefacts :items="[['06-prendre-la-parole/carte-amorces.html', 'Carte des amorces']]" />
+
 # Oser intervenir
 
 <div class="cols">
@@ -135,6 +139,8 @@ Luke a souvent la bonne idée. Il lui manque **la première phrase**.
 ---
 
 <span class="kicker">Pratique · en binômes · 30'</span>
+
+<Artefacts :items="[['06-prendre-la-parole/fiche-retour.html', 'Fiche de retour']]" />
 
 # Le compte rendu au conseil
 

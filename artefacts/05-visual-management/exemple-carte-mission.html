@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Exemple de carte de mission · Module 05</title>
+<link rel="stylesheet" href="../print.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap">
+<!--
+  Module 05 · Pratique « La carte de la mission »
+  Un exemple à montrer avant que les équipes dessinent : volontairement simple et fait main,
+  pour ne pas intimider. Une autre mission que celle des participants (la réparation du Faucon),
+  pour qu'ils ne recopient pas.
+  À projeter, ou à imprimer en A4 paysage et afficher à côté des paperboards.
+-->
+<style>
+  .board { position: absolute; inset: 0; font-family: 'Gochi Hand', 'Comic Sans MS', cursive; color: #1d2a44; }
+  .board svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .board h1 {
+    position: absolute; left: 14mm; top: 9mm; margin: 0;
+    font: 400 26pt 'Gochi Hand', cursive; letter-spacing: .02em; transform: rotate(-1.2deg);
+  }
+  .board h1 u { text-decoration-color: #d33; text-decoration-thickness: 1mm; text-underline-offset: 2mm; }
+
+  .pi {
+    position: absolute; width: 36mm; min-height: 25mm; padding: 2.5mm 3mm;
+    font-size: 14pt; line-height: 1.05; text-transform: uppercase;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    box-shadow: .6mm .8mm 0 rgba(0, 0, 0, .12);
+  }
+  .pi--etape { background: #FFF27A; }
+  .pi--obstacle { background: #FF9EC4; }
+  .pi--decision { background: #8FE3F5; }
+
+  .lbl { position: absolute; font-size: 15pt; text-transform: uppercase; line-height: 1; }
+  .dot {
+    position: absolute; width: 9mm; height: 9mm; border-radius: 50%; background: #5BC96A;
+    box-shadow: .4mm .5mm 0 rgba(0, 0, 0, .15);
+  }
+  .dot + .lbl { font-size: 12pt; }
+
+  .legend {
+    position: absolute; right: 12mm; bottom: 10mm; padding: 3mm 4mm;
+    border: .5mm solid #1d2a44; border-radius: 2mm; font-size: 12.5pt; line-height: 1.5;
+    transform: rotate(.8deg); background: #fff;
+  }
+  .legend i { display: inline-block; width: 6mm; height: 4.5mm; vertical-align: -.6mm; margin-right: 2mm; }
+  .legend i.round { width: 4.5mm; border-radius: 50%; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Exemple de carte de mission · A4 paysage, à projeter ou à afficher</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet sheet--landscape">
+  <div class="board">
+    <svg viewBox="0 0 297 210" aria-hidden="true">
+      <!-- La route, tracée à la main -->
+      <path d="M22 176 C 40 150, 30 118, 52 104 S 92 92, 102 120 S 118 170, 146 160 S 160 110, 168 92
+               S 196 62, 214 96 S 228 150, 252 134 S 262 84, 268 62"
+            fill="none" stroke="#1d2a44" stroke-width="1" stroke-dasharray="3 2.2" stroke-linecap="round" />
+      <!-- Flèche d'arrivée -->
+      <path d="M262.5 67 L268 61 L270 69" fill="none" stroke="#1d2a44" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <!-- Le départ : une croix -->
+      <path d="M17 172 l9 9 M26 172 l-9 9" stroke="#d33" stroke-width="1.3" stroke-linecap="round" />
+      <!-- Un petit Faucon griffonné à l'arrivée -->
+      <g transform="translate(270 40) rotate(-12)" fill="none" stroke="#1d2a44" stroke-width=".8" stroke-linecap="round">
+        <circle r="9" />
+        <path d="M6 -4 L15 -2 M6 4 L15 2" />
+        <circle cx="-3" cy="9" r="2.4" />
+        <circle r="2.5" />
+      </g>
+      <!-- Trait de « blocage » sur la route -->
+      <path d="M86 92 l7 6 M93 92 l-7 6" stroke="#d33" stroke-width="1.1" stroke-linecap="round" />
+    </svg>
+
+    <h1>Mission : <u>réparer le Faucon</u></h1>
+
+    <span class="lbl" style="left:30mm; top:178mm">Départ · lundi</span>
+
+    <div class="pi pi--etape" style="left:16mm; top:70mm; transform:rotate(-3deg)">Diagnostic de l'hyperdrive</div>
+    <div class="pi pi--obstacle" style="left:72mm; top:58mm; transform:rotate(2.5deg)">Pièce introuvable</div>
+    <div class="pi pi--decision" style="left:66mm; top:128mm; transform:rotate(-2deg)">On l'achète d'occasion à Mos Eisley</div>
+
+    <div class="dot" style="left:125mm; top:162mm"></div>
+    <span class="lbl" style="left:136mm; top:166mm">Pause · mercredi</span>
+
+    <div class="pi pi--obstacle" style="left:120mm; top:72mm; transform:rotate(-2.2deg)">Han et Chewie pas d'accord</div>
+    <div class="pi pi--decision" style="left:172mm; top:38mm; transform:rotate(2deg)">Chewie a le dernier mot</div>
+    <div class="pi pi--etape" style="left:186mm; top:118mm; transform:rotate(-1.5deg)">Remontage</div>
+    <div class="pi pi--etape" style="left:232mm; top:84mm; transform:rotate(2.8deg)">Vol d'essai</div>
+
+    <span class="lbl" style="left:232mm; top:20mm; font-size:17pt">Arrivée : il vole !<br><span style="font-size:13pt">vendredi</span></span>
+
+    <div class="legend">
+      <div><i style="background:#FFF27A"></i>Étape</div>
+      <div><i style="background:#FF9EC4"></i>Obstacle</div>
+      <div><i style="background:#8FE3F5"></i>Décision</div>
+      <div><i class="round" style="background:#5BC96A"></i>Point de repos</div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

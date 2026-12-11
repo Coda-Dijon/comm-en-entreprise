@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le vaisseau des autres · les règles · Module 04</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 04 · Pratique « Le vaisseau des autres »
+  Une affiche A4 paysage par sous-groupe (ou une seule en A3 au mur).
+-->
+<style>
+  .poster { height: 100%; padding: 13mm 16mm; display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: auto 1fr; gap: 6mm 12mm; }
+  .poster header { grid-column: 1 / -1; }
+  .rules { display: grid; grid-template-rows: repeat(4, 1fr); gap: 4mm; }
+  .rules div { display: grid; grid-template-columns: 15mm 1fr; align-items: center; border: .5mm solid var(--ink); border-radius: 2mm; padding: 2mm 5mm 2mm 0; }
+  .rules b { font: 800 22pt var(--title); text-align: center; color: var(--muted); }
+  .rules p { margin: 0; font-size: 15pt; line-height: 1.25; }
+  .rules small { display: block; font-size: 9.5pt; color: var(--muted); margin-top: 1mm; }
+  .steps { display: flex; flex-direction: column; gap: 4mm; }
+  .steps .step { border-left: 2mm solid var(--hl); background: var(--soft); padding: 3mm 5mm; border-radius: 0 2mm 2mm 0; }
+  .steps .step h3 { margin: 0 0 1mm; font: 800 11pt var(--title); }
+  .steps .step p { margin: 0; font-size: 10.5pt; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Le vaisseau des autres · affiche des règles, A4 paysage (ou A3)</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet sheet--landscape">
+  <div class="poster">
+    <header>
+      <span class="kicker">Module 04 · Process Com · Pratique · par 4 ou 5 · 25'</span>
+      <h1 class="title title--xl" style="margin:1mm 0 0">Le vaisseau des autres</h1>
+    </header>
+    <div class="rules">
+      <div><b>1</b><p>Une <mark>hypothèse</mark>, pas un verdict<small>« Je dirais… », « J'ai l'impression que… »</small></p></div>
+      <div><b>2</b><p>Des <mark>indices observés</mark>, pas des jugements<small>Ce qu'il dit, ce qu'il fait. Pas ce qu'il « est ».</small></p></div>
+      <div><b>3</b><p>La personne concernée a <mark>le dernier mot</mark><small>C'est elle qui connaît son vaisseau.</small></p></div>
+      <div><b>4</b><p>On peut <mark>passer son tour</mark><small>Écouter sans commenter, c'est participer aussi.</small></p></div>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Seul · 8'</h3><p>Un plan par autre membre du groupe : numérotez ses compartiments de 1 à 6 (le 1 est sa base), notez un indice vu dans la vraie vie.</p></div>
+      <div class="step"><h3>Tour de table · 12'</h3><p>Chacun à son tour écoute les plans tracés pour lui. Puis il dit ce qui lui parle.</p></div>
+      <div class="step"><h3>Débrief · 5'</h3><p>Avec chacun : quel canal allez-vous essayer dès lundi ?</p></div>
+    </div>
+  </div>
+  <span class="foot">La mission rebelle · Chapitre IV · Six pilotes, six langues</span>
+</section>
+</body>
+</html>

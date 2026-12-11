@@ -29,6 +29,8 @@ La tension monte dans le hangar. La mission ne survivra pas à une nouvelle disp
 
 <span class="kicker">Connexion · seul · 5'</span>
 
+<Artefacts :items="[['09-freins-et-inconfort/feuille-ecriture.html', 'Feuille d\'écriture']]" />
+
 # Une minute d'écriture
 
 <p class="lead">Écrivez une <mark>situation professionnelle inconfortable</mark> que vous avez vécue.</p>
@@ -69,6 +71,8 @@ Tensions, hiérarchie, manque de confiance.
 
 <span class="kicker">Concepts · Stephen Karpman</span>
 
+<Artefacts :items="[['09-freins-et-inconfort/affiche-triangles.html', 'Affiche des triangles']]" />
+
 # Le triangle dramatique
 
 <div class="cols cols--wide-right">
@@ -96,6 +100,8 @@ Faire chercher dans le Daily Stand-up from hell : l'Empereur persécute, C-3PO s
 ---
 
 <span class="kicker">Concepts · Acey Choy</span>
+
+<Artefacts :items="[['09-freins-et-inconfort/affiche-triangles.html', 'Affiche des triangles']]" />
 
 # Sortir du triangle
 
@@ -145,6 +151,8 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 
 <span class="kicker">Boîte à outils · CNV</span>
 
+<Artefacts :items="[['sentiments-besoins.html', 'Fiche à imprimer']]" />
+
 # Les mots des sentiments
 
 <div class="grid-3">
@@ -163,7 +171,7 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 </div>
 </div>
 
-<p class="source">D'après les listes de Marshall B. Rosenberg et du Center for Nonviolent Communication · version imprimable dans artefacts/sentiments-besoins.md</p>
+<p class="source">D'après les listes de Marshall B. Rosenberg et du Center for Nonviolent Communication · version imprimable : la fiche sentiments et besoins</p>
 
 ---
 
@@ -185,6 +193,8 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 ---
 
 <span class="kicker">Pratique · par trois · 17'</span>
+
+<Artefacts :items="[['09-freins-et-inconfort/cartes-tension.html', 'Cartes tension'], ['09-freins-et-inconfort/fiche-observateur-cnv.html', 'Fiche observateur'], ['sentiments-besoins.html', 'Sentiments et besoins']]" />
 
 # À chaud, puis en CNV
 
@@ -218,7 +228,7 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 </div>
 
 <!--
-Distribuer la fiche sentiments et besoins (artefacts/sentiments-besoins.md) à chaque trio, et les cartes tension imprimées.
+Distribuer la fiche sentiments et besoins à chaque trio, les cartes tension (une feuille par trio, la carte secrète de Leia à part) et une fiche observateur. Liens en haut à droite.
 Carte Leia (secret, pour la personne qui joue Leia face à Lando) : elle a écarté Lando parce que son contact à Mos Eisley était surveillé. Elle voulait le protéger. C'est le Sauveur du triangle : en CNV, elle peut enfin dire pourquoi.
 Exemple pour Lando : « Quand je lis "sans Lando" dans chaque ordre depuis trois jours (O), je suis inquiet et un peu seul (S), parce que j'ai besoin de confiance et d'être informé (B). Est-ce que tu peux me dire ce soir pourquoi tu m'écartes ? (D) »
 Débrief (3') : qu'est-ce qui a changé dans la réponse de B ? Qu'est-ce qui était difficile à écrire ?
@@ -227,6 +237,8 @@ Débrief (3') : qu'est-ce qui a changé dans la réponse de B ? Qu'est-ce qui é
 ---
 
 <span class="kicker">Pratique · jeu de rôle · 10'</span>
+
+<Artefacts :items="[['09-freins-et-inconfort/script-boba-fett.html', 'Script de Boba Fett']]" />
 
 # Boba Fett vous coupe la parole
 
@@ -262,6 +274,8 @@ Boba Fett est joué par un volontaire ou le formateur, avec trois niveaux d'inte
 ---
 
 <span class="kicker">Variante · par trois · 12'</span>
+
+<Artefacts :items="[['09-freins-et-inconfort/fiche-troika.html', 'Fiche Troïka']]" />
 
 # Troïka
 

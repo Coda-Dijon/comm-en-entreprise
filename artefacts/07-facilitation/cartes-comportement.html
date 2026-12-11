@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cartes comportement · Module 07</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 07 · Connexion « Daily Stand-up from hell » · « Qui joue quoi ? »
+  10 cartes par feuille A4 : 6 comportements, 2 de réserve (Lando, Boba Fett), 2 « participant normal ».
+  Découper, retourner face cachée, faire tirer en secret. Prévoir plus de cartes que de joueurs.
+  Les cartes décrivent des comportements, pas des personnes.
+-->
+<style>
+  .deck { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(5, 1fr); height: 100%; }
+  .deck > article { border-right: .3mm dashed var(--muted); border-bottom: .3mm dashed var(--muted); padding: 4mm 5mm 3mm 7mm; position: relative; display: flex; flex-direction: column; gap: 1.2mm; overflow: hidden; }
+  .deck > article:nth-child(2n) { border-right: 0; }
+  .deck > article:nth-last-child(-n+2) { border-bottom: 0; }
+  .deck > article::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2.5mm; background: var(--c, var(--line)); }
+  .deck .top { display: flex; justify-content: space-between; align-items: baseline; }
+  .deck h2 { font: 800 15pt var(--title); margin: 0; letter-spacing: .02em; }
+  .deck .badge { font: 600 6.5pt var(--title); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+  .deck .what { font-weight: 700; font-size: 11pt; margin: 0; }
+  .deck ul { margin: 1mm 0 0; padding-left: 4mm; font-size: 10pt; line-height: 1.4; }
+  .deck .line { margin-top: auto; font-style: italic; font-size: 10.5pt; border-top: .3mm solid var(--soft); padding-top: 1.2mm; }
+  .deck .secret { position: absolute; right: 5mm; bottom: 2.5mm; font-size: 6pt; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Cartes comportement · 10 cartes par feuille</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="deck" id="p"></div></section>
+<script>
+const CARTES = [
+  { nom: 'Yoda', c: 'var(--saber-green)', quoi: 'Vous parlez par énigmes. Personne ne sait ce que vous avez fait.',
+    jeu: ['Inversez vos phrases, restez vague sur l\'avancée', 'Si on vous demande de préciser, répondez par une autre énigme'],
+    rep: '« Avancé, le travail a. Fini, il n\'est pas. »' },
+  { nom: 'Mace Windu', c: 'var(--saber-purple)', quoi: 'Vous transformez le point en débat de fond.',
+    jeu: ['Accrochez-vous à un détail d\'un collègue et contestez-le', 'Ne lâchez rien tant que ce n\'est pas tranché'],
+    rep: '« Attends, on ne peut pas passer à la suite sans régler ça. »' },
+  { nom: 'L\'Empereur', c: 'var(--saber-red)', quoi: 'Le daily est un rapport à votre personne. Lui seul décide.',
+    jeu: ['Donnez la parole, demandez des comptes à chacun', 'Tranchez tous les sujets, même ceux qui ne vous concernent pas'],
+    rep: '« Bien. Et toi, pourquoi ce n\'est pas fini ? »' },
+  { nom: 'C-3PO', c: 'var(--pcm-analyseur)', quoi: 'Vous vous lancez dans un monologue de détails techniques.',
+    jeu: ['Donnez des chiffres, des pourcentages, des références', 'Ne remarquez pas que les autres décrochent'],
+    rep: '« Pour être tout à fait précis, il faut d\'abord rappeler que… »' },
+  { nom: 'Han', c: 'var(--pcm-energiseur)', quoi: 'Vous arrivez en retard et demandez qu\'on reprenne depuis le début.',
+    jeu: ['Entrez une minute après le début, sans vous excuser', 'Posez une question à laquelle on vient de répondre'],
+    rep: '« Je n\'ai rien raté ? On peut refaire un rapide tour ? »' },
+  { nom: 'Luke', c: 'var(--pcm-imagineur)', quoi: 'Vous êtes bloqué, mais vous répondez « rien à signaler ».',
+    jeu: ['Choisissez en secret un vrai blocage, et taisez-le', 'Si on insiste, minimisez : « ça va aller »'],
+    rep: '« Pour moi, rien à signaler. »' },
+  { nom: 'Lando', c: 'var(--pcm-promoteur)', reserve: true, quoi: 'Vous êtes sur votre comlink et vous ne suivez pas.',
+    jeu: ['Regardez votre téléphone, répondez à côté', 'Quand c\'est votre tour, demandez « on en est où ? »'],
+    rep: '« Pardon, tu peux répéter la question ? »' },
+  { nom: 'Boba Fett', c: 'var(--ink)', reserve: true, quoi: 'Vous coupez la parole et contestez chaque décision.',
+    jeu: ['Interrompez au milieu des phrases', 'Remettez en cause ce qui vient d\'être décidé'],
+    rep: '« On n\'a pas le temps pour ça. »' },
+  { nom: 'Participant normal', quoi: 'Vous jouez le point normalement.',
+    jeu: ['Hier, aujourd\'hui, ce qui me bloque : en moins d\'une minute', 'Gardez votre carte secrète : on peut vous soupçonner aussi'],
+    rep: '« Hier j\'ai fini les vivres, aujourd\'hui la route, rien ne me bloque. »' },
+];
+CARTES.push(CARTES[8]);
+
+document.getElementById('p').innerHTML = CARTES.map(k => `
+  <article style="--c:${k.c || 'var(--line)'}">
+    <div class="top"><h2>${k.nom}</h2><span class="badge">Carte secrète${k.reserve ? ' · réserve' : ''}</span></div>
+    <p class="what">${k.quoi}</p>
+    <ul>${k.jeu.map(j => `<li>${j}</li>`).join('')}</ul>
+    <div class="line">${k.rep}</div>
+  </article>`).join('');
+</script>
+</body>
+</html>

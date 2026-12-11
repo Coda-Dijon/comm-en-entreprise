@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cartes sujet · Votre mini-réunion · Module 07</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 07 · Pratique « Votre mini-réunion »
+  4 cartes par feuille A4 (A6) : trois sujets et une carte libre. Une feuille par trio.
+  Chaque animateur tire un sujet. La carte donne le contexte et les positions en présence,
+  pas la question : c'est à l'animateur de préparer sa question ouverte et son invitation.
+-->
+<style>
+  .sj { padding: 7mm 8mm 6mm; display: flex; flex-direction: column; gap: 2.4mm; }
+  .sj h2 { font: 800 15pt var(--title); margin: 0; line-height: 1.15; }
+  .sj p { margin: 0; font-size: 10.8pt; }
+  .sj h3 { margin: 2mm 0 0; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+  .sj ul { margin: 0; padding-left: 4mm; font-size: 10.4pt; line-height: 1.4; }
+  .sj .prep { margin-top: auto; border-top: .3mm solid var(--line); padding-top: 2mm; font-size: 9pt; }
+  .sj .prep .write { height: 9mm; margin-bottom: 1.5mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Cartes sujet · 4 cartes A6 par feuille, une feuille par trio</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x2" id="p"></div></section>
+<script>
+const SUJETS = [
+  { t: 'Choisir entre deux routes', ctx: 'Le conseil est divisé. Le convoi doit partir demain à 6h.',
+    pos: ['La route prévue : connue, mais la patrouille y passe vers 7h', 'La ceinture d\'astéroïdes : repérée par Luke, plus rapide, plus risquée pour les cargos lourds'],
+    but: 'Une route choisie, et tout le monde sait pourquoi.' },
+  { t: 'Répartir les tours de garde', ctx: 'Cette nuit, il faut surveiller le hangar de 22h à 6h. Tout le monde est fatigué.',
+    pos: ['Han veut dormir avant de piloter', 'Chewbacca veut rester près du Faucon', 'C-3PO propose de tout faire seul (personne n\'est d\'accord)'],
+    but: 'Un planning accepté, sans que personne ne se sacrifie.' },
+  { t: 'Décider quoi laisser derrière soi', ctx: 'Le convoi est trop lourd de deux caisses. Il faut en laisser deux.',
+    pos: ['Vivres, pièces de rechange, matériel médical, archives de la Rébellion', 'Chacun pense que sa caisse est indispensable'],
+    but: 'Deux caisses désignées, et un critère que tout le monde comprend.' },
+  { t: 'Sujet libre', ctx: 'Une vraie décision de votre équipe, de votre promo ou de votre entreprise.',
+    pos: ['Écrivez les positions en présence :', '…'],
+    but: 'À vous de le définir.' },
+];
+document.getElementById('p').innerHTML = SUJETS.map(s => `
+  <article class="sj">
+    <span class="kicker">Module 07 · Votre mini-réunion · 5 minutes</span>
+    <h2>${s.t}</h2>
+    <p>${s.ctx}</p>
+    <h3>Les positions</h3>
+    <ul>${s.pos.map(p => `<li>${p}</li>`).join('')}</ul>
+    <h3>À la fin des 5 minutes</h3>
+    <p>${s.but}</p>
+    <div class="prep">
+      <b>Ma question ouverte</b> (pas de oui ou non) <div class="write"></div>
+      <b>Mon invitation</b> (appréciative, attractive, ouverte) <div class="write"></div>
+    </div>
+  </article>`).join('');
+</script>
+</body>
+</html>

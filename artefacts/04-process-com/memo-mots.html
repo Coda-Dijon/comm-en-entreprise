@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Les mots des six types · Module 04</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 04 · « Relisez vos notes » et « Le vaisseau des autres »
+  Un mémo par binôme : les six types, leur perception, leur canal et leurs mots typiques.
+  Contenu repris des six slides « Le type … » du deck.
+-->
+<style>
+  .memo { padding: 12mm 13mm; display: flex; flex-direction: column; gap: 4mm; height: 100%; }
+  .types { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 4mm; }
+  .type { --pcm: #888; border: .4mm solid var(--line); border-top: 3mm solid var(--pcm); border-radius: 2mm; padding: 3mm 4mm; display: flex; flex-direction: column; gap: 2.2mm; font-size: 10.4pt; }
+  .type h3 { margin: 0; font: 800 13pt var(--title); display: flex; justify-content: space-between; align-items: baseline; }
+  .type h3 small { font: 600 7.5pt var(--font); color: var(--muted); letter-spacing: .06em; }
+  .type .meta { display: flex; flex-direction: column; gap: .3mm; font-size: 9pt; color: var(--muted); }
+  .type .meta b { color: var(--ink); }
+  .type .words { margin: 0; padding: 2mm 3mm; background: color-mix(in srgb, var(--pcm) 14%, white); border-radius: 1.5mm; font-weight: 600; line-height: 1.5; }
+  .type .dream { margin: 0; font-size: 9.6pt; }
+  .type .dream em { color: var(--ink); }
+  .type[data-pcm="analyseur"] { --pcm: var(--pcm-analyseur); }
+  .type[data-pcm="perseverant"] { --pcm: var(--pcm-perseverant); }
+  .type[data-pcm="empathique"] { --pcm: var(--pcm-empathique); }
+  .type[data-pcm="imagineur"] { --pcm: var(--pcm-imagineur); }
+  .type[data-pcm="energiseur"] { --pcm: var(--pcm-energiseur); }
+  .type[data-pcm="promoteur"] { --pcm: var(--pcm-promoteur); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Les mots des six types · un mémo par binôme</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet">
+  <div class="memo">
+    <div>
+      <span class="kicker">Module 04 · Process Com · Mémo</span>
+      <h1 class="title" style="margin-bottom:1mm">Les mots des six types</h1>
+      <p style="margin:0" class="small">Relisez vos notes et soulignez les mots qui ressemblent à un type. <strong>Le vocabulaire montre surtout la phase</strong> : l'étage qu'on vit en ce moment. C'est un indice, pas un diagnostic.</p>
+    </div>
+    <div class="types" id="types"></div>
+  </div>
+  <span class="foot">La mission rebelle · Chapitre IV · Six pilotes, six langues · D'après Taibi Kahler</span>
+</section>
+<script>
+const TYPES = [
+  ['analyseur', 'Analyseur', 'C-3PO', 'la pensée logique', 'interrogatif',
+   '« Quelles options… » « Je pense… » « Que signifie… » « les faits » « Premièrement, deuxièmement… » « Optimiser »',
+   '« D’abord, je vais planifier les étapes et calculer ce qu’il me faut. »'],
+  ['perseverant', 'Persévérant', 'Leia', 'les opinions, les valeurs', 'interrogatif',
+   '« À mon avis… » « Nous devrions… » « Je crois que… » « respect » « valeurs » « engagement » « point de vue »',
+   '« Ce rêve a du sens pour moi, je m’y engage. »'],
+  ['empathique', 'Empathique', 'Chewbacca', 'les émotions', 'nourricier',
+   '« Je sens que… » « Je ressens… » « Je comprends ce que tu ressens » « bien-être » « Je me sens proche »',
+   '« Pour être bien, avec les gens que j’aime. »'],
+  ['imagineur', 'Imagineur', 'Luke', 'l’imagination', 'directif ou interrogatif',
+   '« Je vais voir… » « Prendre du recul » « Et si… » « perspective » « projeter » « Prendre le temps de réfléchir »',
+   '« Et si un jour… J’imagine souvent la scène. »'],
+  ['energiseur', 'Énergiseur', 'Han', 'les réactions (humour)', 'ludique',
+   'Des mots familiers et des onomatopées : « Waouh ! » « J’adore… » « J’ai envie… » « Trop bien »',
+   '« Waouh, ce serait génial ! J’ai trop envie d’y être. »'],
+  ['promoteur', 'Promoteur', 'Lando', 'l’action', 'directif',
+   '« Allons-y ! » « Fais-le » « Mets le paquet » « Faisons en sorte que ça arrive ! »',
+   '« Je fonce. Je commence lundi, et je trouverai en route. »']
+];
+document.getElementById('types').innerHTML = TYPES.map(([k, n, who, perc, canal, words, dream]) => `
+  <article class="type" data-pcm="${k}">
+    <h3>${n} <small>comme ${who}</small></h3>
+    <div class="meta"><span>Perception : <b>${perc}</b></span><span>Canal : <b>${canal}</b></span></div>
+    <p class="words">${words}</p>
+    <p class="dream">Son rêve pourrait sonner ainsi : <em>${dream}</em></p>
+  </article>`).join('');
+</script>
+</body>
+</html>

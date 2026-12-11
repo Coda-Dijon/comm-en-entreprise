@@ -46,6 +46,8 @@ La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans
 
 <span class="kicker">Clôture · 15'</span>
 
+<Artefacts :items="[['10-cloture-et-evaluation/echelle-1-10.html', 'Échelle au sol']]" />
+
 # Où en êtes-vous ?
 
 <div class="scale">
@@ -85,14 +87,16 @@ Un mot pour ces deux jours.
 
 <span class="kicker">Évaluation · 30'</span>
 
+<Artefacts :items="[['10-cloture-et-evaluation/quiz.html', 'Quiz'], ['10-cloture-et-evaluation/quiz-corrige.html', 'Corrigé']]" />
+
 # Évaluation
 
-<div class="grid-3">
-<div class="card">
-<span class="card__key">10'</span>
-<h3>Acquis</h3>
+<div class="grid-2">
+<div class="card is-key">
+<span class="card__key">20'</span>
+<h3>Le quiz</h3>
 
-Questions individuelles sur les objectifs, ou une mise en situation.
+Vingt questions sur les concepts du cours : 18 fermées, à choix simple ou multiple, et 2 ouvertes.
 
 </div>
 <div class="card">
@@ -102,18 +106,19 @@ Questions individuelles sur les objectifs, ou une mise en situation.
 En une minute, reformulez un point du cours devant le groupe.
 
 </div>
-<div class="card">
-<span class="card__key">10'</span>
-<h3>Satisfaction</h3>
-
-Le questionnaire à chaud.
-
 </div>
-</div>
+
+<!--
+Le quiz est individuel. Le corrigé et le barème sur 20 sont dans un fichier à part, pour le formateur.
+Le questionnaire de satisfaction est géré dans un outil à part.
+Alternative au quiz : la mise en situation « Un message ambigu » (slide suivante).
+-->
 
 ---
 
 <span class="kicker">Évaluation · mise en situation</span>
+
+<Artefacts :items="[['10-cloture-et-evaluation/message-r2d2.html', 'Message et grille']]" />
 
 # Un message ambigu
 

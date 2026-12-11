@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Carte des amorces · Module 06</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 06 · « Oser intervenir »
+  10 cartes au format carte de visite (85 × 55 mm) par feuille A4.
+  Les cinq amorces, à garder sur soi (portefeuille, coque de téléphone, badge).
+-->
+<style>
+  .biz { display: grid; grid-template-columns: repeat(2, 85mm); grid-template-rows: repeat(5, 55mm); justify-content: center; align-content: center; height: 100%; }
+  .biz > article { border: .3mm dashed var(--muted); margin: -.15mm; padding: 4mm 5mm 3mm; display: flex; flex-direction: column; position: relative; }
+  .biz > article::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2mm; background: var(--accent); }
+  .biz .kicker { font-size: 6pt; margin-top: 1mm; }
+  .biz ul { list-style: none; margin: 1.5mm 0 0; padding: 0; font-size: 8.6pt; line-height: 1.5; }
+  .biz li::before { content: '›'; color: var(--muted); margin-right: 1.5mm; font-weight: 700; }
+  .biz .tip { margin-top: auto; font-size: 6.8pt; color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Carte des amorces · 10 cartes de visite par feuille</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="biz" id="p"></div></section>
+<script>
+const carte = `
+  <article>
+    <span class="kicker">Oser intervenir · la première phrase</span>
+    <ul>
+      <li>« <b>Je rebondis sur</b> ce que dit… »</li>
+      <li>« <b>Je propose de</b>… »</li>
+      <li>« <b>Je voudrais ajouter</b> un point… »</li>
+      <li>« <b>Est-ce que je peux</b> préciser un élément ? »</li>
+      <li>« <b>Avant de décider</b>, j'ai une question. »</li>
+    </ul>
+    <span class="tip">Luke avait la bonne idée. Il lui manquait la première phrase.</span>
+  </article>`;
+document.getElementById('p').innerHTML = carte.repeat(10);
+</script>
+</body>
+</html>

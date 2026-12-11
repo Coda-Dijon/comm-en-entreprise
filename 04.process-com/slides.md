@@ -28,6 +28,8 @@ Ils disent les mêmes mots, mais ils n'entendent pas la même chose. Pour arrive
 
 <span class="kicker">Connexion · en binômes · 10'</span>
 
+<Artefacts :items="[['04-process-com/notes-reve.html', 'Fiche de notes']]" />
+
 # Parle-moi de ton rêve
 
 <span class="scene">Nuit en hyperespace : chacun raconte ce qu'il fera quand la guerre sera finie</span>
@@ -270,6 +272,8 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 
 <span class="kicker">Connexion · retour en binômes · 5'</span>
 
+<Artefacts :items="[['04-process-com/memo-mots.html', 'Mémo des mots']]" />
+
 # Relisez vos notes
 
 <div class="cols">
@@ -366,17 +370,48 @@ Le stress vient d'un besoin non nourri : on ne « répare » pas la personne, on
 
 ---
 
+<span class="kicker">Pratique · le briefing</span>
+
+# De l'immeuble au vaisseau
+
+<span class="scene">Pour la pratique, l'immeuble devient le plan du Faucon : six compartiments autour du réacteur</span>
+
+<div class="cols cols--wide-right">
+<div class="pcm-table">
+
+| Dans l'immeuble | Sur le plan du vaisseau |
+|---|---|
+| Six étages | Six **compartiments** |
+| La **base**, au rez-de-chaussée | Le compartiment **n° 1**, branché sur le réacteur |
+| L'ordre des étages | Les numéros **1 à 6** |
+| La **phase**, l'ascenseur | Le **pilote** |
+| La descente vers le stress | Les **alertes** |
+
+</div>
+<IllusVaisseau />
+</div>
+
+<!--
+Même modèle, autre image : l'immeuble sert aux concepts (c'est le vocabulaire du modèle et du test en ligne), le vaisseau sert au jeu.
+Chaque type a une place fixe sur le plan : Analyseur en machinerie, Persévérant dans la soute, Empathique à l'infirmerie, Imagineur à l'observatoire, Énergiseur en salle de jeux, Promoteur à la tourelle. Ce qui change d'une personne à l'autre, ce sont les numéros.
+Exemple à l'écran : le vaisseau de Leia, le même profil que son immeuble.
+-->
+
+---
+
 <span class="kicker">Pratique · par 4 ou 5 · 25'</span>
 
-# La maison des autres
+<Artefacts :items="[['04-process-com/fiche-vaisseau.html', 'Plans de vaisseau'], ['04-process-com/regles-vaisseau.html', 'Affiche des règles'], ['04-process-com/memo-mots.html', 'Mémo des mots']]" />
 
-<span class="scene">Avant d'arriver à la base, chacun dessine l'immeuble de ses coéquipiers… dans la vraie vie</span>
+# Le vaisseau des autres
+
+<span class="scene">Avant d'arriver à la base, chacun trace le plan du vaisseau de ses coéquipiers… dans la vraie vie</span>
 
 <div class="cols">
 <div>
 
-1. **Seul (8')** : une fiche immeuble vierge **par autre membre** du groupe. Placez sa base, l'ordre des étages, et notez **un indice** pour la base : un mot, un comportement vu en vrai
-2. **Tour de table (12')** : chacun à son tour, les autres lui présentent l'immeuble qu'ils ont dessiné pour lui. Il écoute, puis dit **ce qui lui parle**
+1. **Seul (8')** : un plan de vaisseau vierge **par autre membre** du groupe. Placez sa base, numérotez les compartiments de 1 à 6, et notez **un indice** pour la base : un mot, un comportement vu en vrai
+2. **Tour de table (12')** : chacun à son tour, les autres lui présentent le plan qu'ils ont tracé pour lui. Il écoute, puis dit **ce qui lui parle**
 3. **Débrief (5')** : avec chacun, quel canal allez-vous essayer **dès lundi** ?
 
 </div>
@@ -393,7 +428,7 @@ Le stress vient d'un besoin non nourri : on ne « répare » pas la personne, on
 </div>
 
 <!--
-Matériel : des fiches immeuble vierges (six étages, une case « base », une case « indice »), assez pour que chacun en remplisse une par autre membre du groupe.
+Matériel : des plans de vaisseau vierges (six compartiments à numéroter, une case « base », une case « indice »), assez pour que chacun en remplisse une par autre membre du groupe.
 Former les sous-groupes avec des personnes qui se connaissent dans la vraie vie (même équipe, même promo) : sinon, s'appuyer sur ce qu'on a vu pendant la journée.
 Ce que les autres voient de nous et que nous ne voyons pas : c'est la zone aveugle de la fenêtre de Johari, qu'on retrouve au module Feedback.
 Si une personne est mal à l'aise, elle peut écouter sans commenter, ou passer son tour.
@@ -403,13 +438,15 @@ Si une personne est mal à l'aise, elle peut écouter sans commenter, ou passer 
 
 <span class="kicker">Conclusion · 10'</span>
 
-# Votre immeuble
+<Artefacts :items="[['04-process-com/fiche-vaisseau.html', 'Plan « Mon vaisseau »']]" />
+
+# Votre vaisseau
 
 <div class="cols">
 <div>
 
-1. **Dessinez** votre propre immeuble : quelle base, quelle phase ?
-2. **Comparez** avec les immeubles que le groupe a dessinés pour vous : qu'est-ce qui vous **surprend** ?
+1. **Tracez** le plan de votre propre vaisseau : quelle base, quelle phase ?
+2. **Comparez** avec les plans que le groupe a tracés pour vous : qu'est-ce qui vous **surprend** ?
 
 <p class="lead">Et Cassian ? <mark>Quelle est sa base</mark>, d'après vous ?</p>
 
@@ -418,7 +455,7 @@ Si une personne est mal à l'aise, elle peut écouter sans commenter, ou passer 
 
 ### Pour aller plus loin : faites le test
 
-Un questionnaire en ligne pour estimer votre immeuble, à faire au calme.
+Un questionnaire en ligne pour estimer votre profil, à faire au calme. Il parle d'immeuble : la base est le rez-de-chaussée, la phase l'étage de l'ascenseur.
 
 <p class="test-link"><a href="https://owlnext-fr.github.io/process-gomme/" target="_blank">owlnext-fr.github.io/process-gomme</a></p>
 

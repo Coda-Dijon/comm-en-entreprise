@@ -19,14 +19,21 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 | `IllusDaily.vue` | Un daily, normalement (07) | Ken Schwaber et Jeff Sutherland, *The Scrum Guide* (2020) |
 | `IllusOsbd.vue` | La Communication Non Violente (08) | Marshall B. Rosenberg, *Les mots sont des fenêtres (ou bien ce sont des murs)* : le « bonhomme OSBD » |
 | `IllusCondo.vue` | Un immeuble à six étages (04) | Taibi Kahler, Process Communication Model : l'immeuble de personnalité |
+| `IllusVaisseau.vue` | De l'immeuble au vaisseau (04) | Le même modèle transposé sur le plan d'un cargo inspiré du Faucon Millenium (dessin maison), pour la pratique |
 | `IllusQuadrant.vue` | Les six pilotes sur deux axes (04) | Quadrant Process Com de `process-comm/print/quadrant-pcm.pdf`, avec l'équipage à la place des photos |
 | `IllusKarpman.vue` | Le triangle dramatique (09) | Stephen B. Karpman, « Fairy Tales and Script Drama Analysis », *Transactional Analysis Bulletin* (1968) |
 
+## Sketchnote
+
+- **Le feedback** (module 08) : planche dessinée par @blocculus, fournie par l'auteur du cours et découpée en sept images dans `public/images/feedback/` (slides « Qu'est-ce qu'un feedback ? », « Pas seulement l'affaire des managers », « Trois pièges », « Trois règles d'or », « Trois méthodes pour préparer un feedback », « Donnez, et demandez »). Le crédit est affiché sous chaque image (composant `Sketch.vue`).
+
 ## Modèles et contenus
+
+- **Méthode DESC** : Sharon Anthony Bower et Gordon H. Bower, *Asserting Yourself* (1976).
 
 - **Process Com** : Taibi Kahler, Process Communication Model (Kahler Communications). Contenu du module 04 adapté du support `process-comm/process-comm.pptx` et des fiches `process-comm/print/` (modèle, six types, quadrant). Les photos de personnes réelles de ces supports ne sont pas reprises dans le deck publié. Process Communication Model est une marque déposée.
 - **Triangle des gagnants** : Acey Choy, « The Winner's Triangle », *Transactional Analysis Journal* (1990).
-- **Sentiments et besoins** : d'après Marshall B. Rosenberg et les listes du Center for Nonviolent Communication (`artefacts/sentiments-besoins.md`).
+- **Sentiments et besoins** : d'après Marshall B. Rosenberg et les listes du Center for Nonviolent Communication (`artefacts/sentiments-besoins.html`).
 - **Test en ligne** : <https://owlnext-fr.github.io/process-gomme/>, lien externe proposé en conclusion du module 04.
 
 ## Habillage

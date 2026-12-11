@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Échelle de 1 à 10 · Module 10</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 10 · Clôture « Où en êtes-vous ? »
+  Les chiffres de 1 à 10 à poser au sol, le long d'une ligne de ruban adhésif.
+  2 chiffres par feuille A4 (A5 paysage), 5 feuilles. Couper au milieu.
+-->
+<style>
+  .n { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2mm; }
+  .n .big { font: 800 260px/1 var(--title); }
+  .n small { font-size: 10pt; color: var(--muted); text-transform: uppercase; letter-spacing: .14em; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Échelle de 1 à 10 · 5 feuilles, 2 chiffres par feuille</span><button onclick="print()">Imprimer</button></div>
+<div id="p"></div>
+<script>
+const libelle = { 1: 'je débute', 10: 'je maîtrise' };
+let html = '';
+for (let i = 1; i <= 10; i += 2) {
+  const n = k => `<div class="n"><span class="big">${k}</span><small>${libelle[k] || '&nbsp;'}</small></div>`;
+  html += `<section class="sheet"><div class="cards cards--2x1">${n(i)}${n(i + 1)}</div></section>`;
+}
+document.getElementById('p').innerHTML = html;
+</script>
+</body>
+</html>

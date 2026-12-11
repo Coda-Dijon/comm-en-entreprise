@@ -6,7 +6,7 @@ part: Adapter sa communication
 
 # Adapter <mark>sa communication</mark>
 
-Scène de Mon Mothma qui change le plan la veille du départ · 90 minutes.
+Scène du changement d'itinéraire à faire accepter par Mon Mothma · 90 minutes.
 
 
 ---
@@ -17,11 +17,11 @@ music: true
 
 <OpeningCrawl episode="Chapitre III" title="Le plan change">
 
-Au hangar nord, un hologramme s'allume : Mon Mothma veut changer d'itinéraire, la veille du départ. Le négociant de Mos Eisley, qui finance la cargaison, menace de se retirer.
+La veille du départ, une patrouille impériale bloque la route prévue. Les éclaireurs ont repéré un passage par la ceinture d'astéroïdes.
 
-Leia connaît ses principes par cœur. Mais face à la hiérarchie et au client, ils ne suffisent plus.
+Leia doit annoncer le changement à Mon Mothma et obtenir son accord. Le négociant de Mos Eisley, qui finance la cargaison, menace déjà de se retirer.
 
-Pour convaincre, elle devra commencer par ce que l'autre a besoin d'entendre.
+Leia connaît ses principes par cœur. Mais face à la hiérarchie et au client, ils ne suffisent plus : elle devra commencer par ce que l'autre a besoin d'entendre.
 
 </OpeningCrawl>
 
@@ -95,6 +95,8 @@ Prévoir un plan B si le sujet réveille une situation sensible : proposer « un
 
 <span class="kicker">Pratique · par trois · 50'</span>
 
+<Artefacts :items="[['03-adapter-sa-communication/changement-itineraire.html', 'Fiches de rôle'], ['03-adapter-sa-communication/grille-observateur.html', 'Grille observateur']]" />
+
 # Le changement d'itinéraire
 
 <div class="cols">
@@ -130,6 +132,8 @@ Fiche secrète de Mon Mothma : le conseil se réunit demain, elle doit pouvoir d
 ---
 
 <span class="kicker">Conclusion · 15'</span>
+
+<Artefacts :items="[['03-adapter-sa-communication/carte-phrase-adaptation.html', 'Cartes à découper']]" />
 
 # Votre phrase d'adaptation
 

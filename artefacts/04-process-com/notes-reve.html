@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Parle-moi de ton rêve · fiche de notes · Module 04</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 04 · Connexion « Parle-moi de ton rêve » et « Relisez vos notes »
+  Deux fiches par feuille A4, une par personne.
+  La colonne « type supposé » ne se remplit qu'après les six slides de types :
+  ne pas l'expliquer au début, pour garder un vocabulaire spontané.
+-->
+<style>
+  .notes { padding: 8mm 12mm 8mm; display: flex; flex-direction: column; gap: 2.5mm; }
+  .notes header { display: flex; justify-content: space-between; align-items: flex-end; }
+  .notes h2 { font: 800 15pt var(--title); margin: 0; }
+  .notes .who { font-size: 9.5pt; color: var(--muted); }
+  .notes .who span { display: inline-block; width: 48mm; border-bottom: .3mm solid var(--line); }
+  .notes .q { margin: 0; font-size: 9.5pt; }
+  .cols2 { flex: 1; display: grid; grid-template-columns: 1fr 34mm; border: .3mm solid var(--line); border-radius: 1.5mm; overflow: hidden; }
+  .cols2 > div { display: flex; flex-direction: column; }
+  .cols2 h4 { margin: 0; padding: 1.5mm 3mm; background: var(--night); color: var(--hl); font: 600 7.5pt var(--title); text-transform: uppercase; letter-spacing: .1em; }
+  .cols2 .later h4 { background: var(--soft); color: var(--muted); }
+  .cols2 .lines { flex: 1; background: repeating-linear-gradient(to bottom, transparent 0 7.6mm, var(--line) 7.6mm 7.9mm); }
+  .cols2 .later { border-left: .3mm solid var(--line); }
+  .hint { display: flex; gap: 5mm; font-size: 8.3pt; color: var(--muted); }
+  .hint b { color: var(--ink); }
+  .hypo { font-size: 9.5pt; }
+  .hypo span { display: inline-block; width: 60mm; border-bottom: .3mm solid var(--ink); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Parle-moi de ton rêve · 2 fiches de notes par feuille, une par personne</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x1" id="p"></div></section>
+<script>
+const fiche = `
+  <article class="notes">
+    <header>
+      <div><span class="kicker">Module 04 · Connexion · en binômes</span><h2>Parle-moi de ton rêve</h2></div>
+      <div class="who">Les mots de <span></span></div>
+    </header>
+    <p class="q"><strong>La question :</strong> « Quel est ton rêve ? Comment comptes-tu te mettre <strong>en action</strong> pour l’atteindre ? »</p>
+    <div class="hint"><span><b>Notez ses mots exacts</b>, pas un résumé</span><span>Les mots qui <b>reviennent</b></span><span>Comment il parle de <b>l’action</b></span><span>Ce qui lui <b>donne de l’énergie</b></span></div>
+    <div class="cols2">
+      <div><h4>Ses mots exacts</h4><div class="lines"></div></div>
+      <div class="later"><h4>Plus tard</h4><div class="lines"></div></div>
+    </div>
+    <div class="hypo">Mon hypothèse, après les concepts : type prédominant <span></span></div>
+  </article>`;
+document.getElementById('p').innerHTML = fiche + fiche;
+</script>
+</body>
+</html>

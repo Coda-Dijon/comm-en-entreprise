@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tableau du daily · Module 07</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 07 · Connexion « Daily Stand-up from hell »
+  Le tableau fictif sur lequel les volontaires font leur point. Une colonne par étape de la mission.
+  A4 paysage, à projeter ou à imprimer (agrandir en A3 pour l'afficher).
+  Quelques pièges pour les joueurs : le ticket de Luke est bloqué (sa carte dit « rien à signaler »),
+  et « Prévenir Lando » n'a personne.
+-->
+<style>
+  .head { display: flex; align-items: baseline; justify-content: space-between; gap: 6mm; }
+  .goal { font-weight: 700; font-size: 12pt; }
+  .goal mark { font-weight: 800; }
+  .board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3.5mm; margin-top: 4mm; height: 146mm; }
+  .col { background: var(--soft); border-radius: 2mm; padding: 3mm; display: flex; flex-direction: column; gap: 3mm; }
+  .col h2 { font: 800 10pt var(--title); text-transform: uppercase; letter-spacing: .06em; margin: 0 0 1mm; padding-bottom: 2mm; border-bottom: .5mm solid var(--ink); }
+  .tk { background: #fff; border-radius: 1.5mm; padding: 4mm 3.5mm; box-shadow: 0 .4mm 1mm rgba(0,0,0,.12); border-left: 1.6mm solid var(--line); font-size: 10.5pt; min-height: 30mm; display: flex; flex-direction: column; }
+  .tk b { display: block; font-size: 12pt; line-height: 1.25; }
+  .tk .meta { display: flex; justify-content: space-between; margin-top: auto; padding-top: 2mm; font-size: 9.5pt; color: var(--muted); }
+  .tk .st { font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: 8pt; }
+  .tk--fini { border-left-color: var(--saber-green); }
+  .tk--fini .st { color: #1f8a37; }
+  .tk--cours { border-left-color: var(--saber-blue); }
+  .tk--cours .st { color: #1477b0; }
+  .tk--bloque { border-left-color: var(--sith); }
+  .tk--bloque .st { color: var(--sith); }
+  .tk--afaire .st { color: var(--muted); }
+  .tk .note { font-size: 9.5pt; color: var(--muted); font-style: italic; margin-top: 1mm; }
+  .tk .owner--none { color: var(--sith); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Tableau du daily · A4 paysage (agrandir en A3 pour l'afficher)</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet sheet--landscape sheet--pad">
+  <div class="head">
+    <div>
+      <span class="kicker">Module 07 · Facilitation · Le briefing de l'escadron</span>
+      <h1 class="title" style="margin-bottom:0">Tableau de la mission</h1>
+    </div>
+    <div class="goal">Objectif : <mark>le convoi part à 6h</mark>, au complet.</div>
+  </div>
+  <div class="board" id="board"></div>
+  <span class="foot">Daily · 15 minutes au plus · hier, aujourd'hui, ce qui me bloque</span>
+</section>
+<script>
+const ETAT = { fini: 'Fini', cours: 'En cours', bloque: 'Bloqué', afaire: 'À faire' };
+const COLONNES = [
+  ['Préparer le Faucon', [
+    ['Réviser l\'hyperdrive', 'Han, Chewbacca', 'cours'],
+    ['Vérifier les compensateurs d\'inertie', 'C-3PO', 'fini'],
+  ]],
+  ['Charger les vivres', [
+    ['Deux caisses au hangar nord, 5h30', 'Cassian', 'cours'],
+    ['Rations des droïdes', 'C-3PO', 'fini'],
+  ]],
+  ['Repérer la route', [
+    ['Horaires de la patrouille', 'R2-D2', 'fini'],
+    ['Passage par la ceinture', 'Luke', 'bloque', 'La carte des éclaireurs s\'arrête au milieu de la ceinture'],
+  ]],
+  ['Prévenir l\'équipage', [
+    ['Confirmer l\'heure de départ à tous', 'Leia', 'cours'],
+    ['Prévenir Lando', null, 'afaire'],
+  ]],
+  ['Escorte', [
+    ['Présenter le plan à Boba Fett', 'Mon Mothma', 'afaire'],
+    ['Fréquences radio du convoi', 'R2-D2', 'cours'],
+  ]],
+];
+document.getElementById('board').innerHTML = COLONNES.map(([titre, tickets]) => `
+  <div class="col"><h2>${titre}</h2>${tickets.map(([t, qui, st, note]) => `
+    <div class="tk tk--${st}"><b>${t}</b>${note ? `<div class="note">${note}</div>` : ''}
+      <div class="meta"><span class="${qui ? '' : 'owner--none'}">${qui || 'Personne'}</span><span class="st">${ETAT[st]}</span></div>
+    </div>`).join('')}</div>`).join('');
+</script>
+</body>
+</html>

@@ -19,7 +19,7 @@ music: true
 
 Avant le départ, Leia réunit l'équipage dans un avant-poste oublié. Les espions de l'Empire écoutent les ondes : l'ordre de départ passera de bouche à oreille.
 
-Mais l'ordre arrive déformé. Han a entendu 8h, C-3PO s'est perdu dans les détails, et Lando se demande pourquoi le message dit « sans Lando ».
+Mais l'ordre arrive déformé. Han a entendu 8h, C-3PO s'est perdu dans les détails. Et dans le message, deux mots sont passés sans que personne ne les relève : « sans Lando ».
 
 Luke, lui, a senti l'inquiétude de Leia. Il n'a rien dit… Avant de partir, l'équipage doit apprendre à s'écouter.
 
@@ -28,6 +28,8 @@ Luke, lui, a senti l'inquiétude de Leia. Il n'a rien dit… Avant de partir, l'
 ---
 
 <span class="kicker">Connexion · en ligne · 5'</span>
+
+<Artefacts :items="[['01-fondamentaux/message-du-vent.html', 'Message du vent']]" />
 
 # Le message du vent
 
@@ -106,16 +108,22 @@ Faire le lien avec le message du vent : chaque étape de la citation est un endr
 
 Tout message a **quatre faces**, et le récepteur a **quatre oreilles** pour l'entendre :
 
-- **Fait** : l'information
-- **Révélation de soi** : ce que je dis de moi
-- **Relation** : ce que je pense de toi, de nous
-- **Appel** : ce que j'attends de toi
+- **Fait** : ce dont je parle, l'information
+- **Révélation de soi** : ce que je montre de moi, souvent **sans le vouloir** : mon humeur, mes émotions, mes priorités
+- **Relation** : ce que je pense de toi, et de nous
+- **Appel** : ce que je veux que tu fasses
 
 </div>
 <IllusFourSides />
 </div>
 
 <p class="source">Friedemann Schulz von Thun, Miteinander reden (1981)</p>
+
+<!--
+Révélation de soi (Selbstoffenbarung) : en parlant, je laisse toujours voir quelque chose de moi, même quand je crois ne parler que des faits.
+Exemple simple : « Il est déjà 18h ! » Fait : l'heure. Révélation de soi : je suis fatigué, ou je suis en retard. Relation : tu me retiens. Appel : on s'arrête.
+La slide suivante déroule un exemple complet avec Mon Mothma.
+-->
 
 ---
 
@@ -136,7 +144,7 @@ De quoi parle-t-on ?
 <div class="card">
 <span class="card__key">Révélation de soi</span>
 
-Que dit-elle d'elle ?
+Que montre-t-elle d'elle-même ?
 
 <p><em>Je suis inquiète, je suis pressée.</em></p>
 </div>
@@ -277,6 +285,8 @@ Au tableau : Luke et C-3PO servent d'exemples des deux niveaux.
 ---
 
 <span class="kicker">Conclusion · 10'</span>
+
+<Artefacts :items="[['01-fondamentaux/mur-du-conseil.html', 'Affiche du mur']]" />
 
 # Trois mots
 

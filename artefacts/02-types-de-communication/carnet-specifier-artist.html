@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Carnet Specifier and Artist · Module 02</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 02 · Connexion « Specifier and Artist »
+  Un carnet par personne (une feuille A4). Chaque case se plie vers l'arrière
+  après usage, pour que la personne suivante ne voie que l'étape d'avant.
+  Imprimer autant de pages que de participants : la page se répète (COPIES).
+-->
+<style>
+  .carnet { height: 100%; padding: 8mm 12mm 9mm; display: flex; flex-direction: column; }
+  .carnet header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2mm; }
+  .carnet header .title { font-size: 14pt; margin: 0; }
+  .carnet header .owner { font-size: 9pt; color: var(--muted); }
+  .carnet header .owner span { display: inline-block; width: 45mm; border-bottom: .3mm solid var(--line); }
+  .steps { flex: 1; display: grid; grid-template-rows: 19mm 1fr 19mm 1fr 19mm 1fr 19mm; }
+  .step { display: grid; grid-template-columns: 30mm 1fr; border-bottom: .3mm dashed var(--muted); position: relative; }
+  .step:last-child { border-bottom: 0; }
+  .step:not(:last-child)::after {
+    content: '✂ plier ici'; position: absolute; right: 0; bottom: -2.3mm;
+    background: #fff; padding: 0 1.5mm; font-size: 6.2pt; color: var(--muted);
+  }
+  .step .label { padding: 2mm 3mm 2mm 0; display: flex; flex-direction: column; justify-content: center; gap: .5mm; }
+  .step .label b { font: 800 9pt var(--title); }
+  .step .label span { font-size: 7.4pt; color: var(--muted); line-height: 1.25; }
+  .step .zone { margin: 2mm 0; border-radius: 1.5mm; }
+  .step--word .zone { border: .4mm solid var(--ink); background: var(--soft); }
+  .step--word.is-start .zone { border-left: 2mm solid var(--hl); }
+  .step--word.is-end .zone { border-left: 2mm solid var(--accent); }
+  .step--draw .zone { border: .4mm solid var(--line); }
+  .step--draw .label b { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Carnet Specifier and Artist · une feuille par personne</span><button onclick="print()">Imprimer</button></div>
+<main id="carnets"></main>
+
+<script>
+const COPIES = 1; // passer à 6, 12… pour imprimer directement un carnet par personne
+const STEPS = [
+  ['word is-start', 'Mot de départ', 'Écrit par le propriétaire du carnet. Pliez, puis passez à droite.'],
+  ['draw', 'Artist 1', 'Dessinez le mot en 45 s. Ni lettres ni chiffres. Pliez pour cacher le mot.'],
+  ['word', 'Specifier 1', 'Regardez le dessin, écrivez un mot. Pliez pour cacher le dessin.'],
+  ['draw', 'Artist 2', 'Dessinez le mot en 45 s. Ni lettres ni chiffres. Pliez.'],
+  ['word', 'Specifier 2', 'Écrivez le mot que vous voyez. Pliez.'],
+  ['draw', 'Artist 3', 'Dessinez le mot en 45 s. Ni lettres ni chiffres. Pliez.'],
+  ['word is-end', 'Mot d’arrivée', 'Écrivez le mot. Rendez le carnet à son propriétaire.']
+];
+const page = () => `
+<section class="sheet">
+  <div class="carnet">
+    <header>
+      <div><span class="kicker">Module 02 · Connexion</span><h1 class="title">Specifier and Artist</h1></div>
+      <div class="owner">Carnet de <span></span></div>
+    </header>
+    <div class="steps">
+      ${STEPS.map(([cls, t, s]) => `
+        <div class="step step--${cls}">
+          <div class="label"><b>${t}</b><span>${s}</span></div>
+          <div class="zone"></div>
+        </div>`).join('')}
+    </div>
+  </div>
+  <span class="foot">La mission rebelle · Chapitre II · Le hangar nord</span>
+</section>`;
+document.getElementById('carnets').innerHTML = page().repeat(COPIES);
+</script>
+</body>
+</html>

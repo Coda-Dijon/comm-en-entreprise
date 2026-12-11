@@ -29,6 +29,8 @@ Leia tranche : désormais, tout ce qui compte sera visible, sur une carte, aux y
 
 <span class="kicker">Connexion · en groupe · 10'</span>
 
+<Artefacts :items="[['05-visual-management/fil-comlink.html', 'Le fil du comlink']]" />
+
 # Où est la décision ?
 
 <span class="scene">Le départ à 6h a été décidé cette nuit, quelque part dans le fil du comlink</span>
@@ -38,8 +40,9 @@ Leia tranche : désormais, tout ce qui compte sera visible, sur une carte, aux y
 Chronométrez-vous sur le fil affiché.
 
 <!--
-Préparer un vrai fil de 40 messages, fictif ou anonymisé, avec une décision noyée au milieu (artefact à créer : voir ARTEFACTS.md).
-Dans l'histoire : la décision « départ à 6h » est au message 27, Lando n'y est pas mentionné, et Han parle encore de 8h au message 31.
+Projeter le fil (lien en haut à droite) et lancer son chronomètre. Question aux équipes : quelle heure, quel lieu, qui est au courant ? On arrête quand une équipe a les trois réponses.
+Dans l'histoire : la décision « départ à 6h, hangar nord » est au message 27, Han écrit encore « Ok pour 8h » au message 31, et Lando n'est ni dans le canal ni mentionné.
+Le bouton « Révéler » surligne les messages 27 et 31 pour le débrief. La version imprimée (un exemplaire par équipe) a une page de réponses pour le formateur.
 -->
 
 ---
@@ -119,6 +122,8 @@ Ce qui compte ressort. Le reste passe au second plan.
 
 <span class="kicker">Pratique · en équipes · 25'</span>
 
+<Artefacts :items="[['05-visual-management/exemple-carte-mission.html', 'Exemple de carte']]" />
+
 # La carte de la mission
 
 <span class="scene">Le conseil veut voir la mission d'un seul coup d'œil</span>
@@ -143,7 +148,7 @@ Cette carte vous suit toute la journée : elle sert pour la prise de parole et p
 
 <!--
 Matériel : paperboards, feutres épais, post-its de trois couleurs, gommettes.
-Montrer un exemple de carte simple, pas trop beau pour ne pas intimider.
+Montrer l'exemple de carte (lien en haut à droite) : une autre mission, la réparation du Faucon, faite main et pas trop belle pour ne pas intimider. Les équipes ne doivent pas la recopier.
 -->
 
 ---

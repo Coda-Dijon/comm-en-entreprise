@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le message du vent · Module 01</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 01 · Connexion « Le message du vent »
+  Page 1 : 4 messages à découper, puis plier en deux (le message à l'intérieur).
+           Un message par ligne de joueurs, donné à la première personne.
+  Page 2 : la grille du formateur, pour noter ce qui a survécu à chaque ligne.
+-->
+<style>
+  .msg { display: grid; grid-template-rows: 1fr 1fr; }
+  .msg > div { padding: 7mm 8mm; display: flex; flex-direction: column; justify-content: center; }
+  .msg .out { text-align: center; gap: 2mm; border-bottom: .3mm dashed var(--line); position: relative; }
+  .msg .out::after {
+    content: 'plier ici'; position: absolute; bottom: -2.2mm; right: 4mm;
+    background: #fff; padding: 0 1.5mm; font-size: 6.5pt; color: var(--muted);
+  }
+  .msg .out .seal { font: 800 15pt var(--title); letter-spacing: .06em; }
+  .msg .in { gap: 3mm; }
+  .msg .in blockquote { margin: 0; font-size: 12pt; line-height: 1.45; font-weight: 600; }
+  .msg .rule { font-size: 8pt; color: var(--muted); }
+
+  .check-table td:first-child { width: 60mm; font-weight: 600; }
+  .check-table td:not(:first-child), .check-table th:not(:first-child) { text-align: center; width: 22mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Le message du vent · 4 messages + la grille du formateur</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet">
+  <div class="cards cards--2x2" id="msgs"></div>
+</section>
+
+<section class="sheet sheet--pad">
+  <span class="kicker">Module 01 · Fondamentaux · Grille du formateur</span>
+  <h1 class="title">Le message du vent : qu'est-ce qui a survécu ?</h1>
+  <p>Cochez chaque information encore présente dans le message dit à voix haute par la dernière personne de chaque ligne.</p>
+
+  <table class="grid check-table">
+    <thead><tr><th>Information</th><th>Ligne 1</th><th>Ligne 2</th><th>Ligne 3</th><th>Ligne 4</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <div class="box box--hl" style="margin-top:6mm">
+    <strong>Pour le débrief</strong>
+    <ul style="margin:2mm 0 0; padding-left:5mm">
+      <li>Qu'est-ce qui a changé ? À quel moment ?</li>
+      <li>Quelles informations tiennent le mieux : les chiffres, les noms, les conditions ?</li>
+      <li>Les ajouts : qu'est-ce que la ligne a inventé pour que le message « tienne debout » ?</li>
+    </ul>
+  </div>
+
+  <div class="box box--accent" style="margin-top:4mm">
+    <strong>À garder pour la suite de l'histoire.</strong> Si « sans Lando » a disparu, ne le signalez pas :
+    ce détail revient aux chapitres II, V et IX. S'il a survécu, notez que personne ne s'en est étonné.
+  </div>
+
+  <span class="foot">La mission rebelle · Chapitre I · Le conseil de guerre</span>
+</section>
+
+<script>
+const MESSAGE = 'Le convoi part de la lune d’Endor à 6h, sans Lando, avec deux caisses de vivres et le plan B si la patrouille arrive par l’est.';
+const INFOS = ['Le convoi part', 'De la lune d’Endor', 'À 6h', 'Sans Lando', 'Deux caisses de vivres', 'Le plan B', 'Si la patrouille arrive par l’est'];
+
+document.getElementById('msgs').innerHTML = [1, 2, 3, 4].map(n => `
+  <article class="msg">
+    <div class="out">
+      <span class="kicker">Conseil de guerre · Ligne ${n}</span>
+      <span class="seal">Message du vent</span>
+      <span class="small muted">À ouvrir seul. Ne le montrez à personne.</span>
+    </div>
+    <div class="in">
+      <blockquote>« ${MESSAGE} »</blockquote>
+      <span class="rule">Lisez-le, repliez-le, puis murmurez-le <strong>une seule fois</strong> à votre voisin.</span>
+    </div>
+  </article>`).join('');
+
+document.getElementById('rows').innerHTML = INFOS.map(i =>
+  `<tr><td>${i}</td>${'<td><span class="check"></span></td>'.repeat(4)}</tr>`).join('')
+  + `<tr><td>Ajouté ou inventé</td>${'<td style="height:16mm"></td>'.repeat(4)}</tr>`;
+</script>
+</body>
+</html>

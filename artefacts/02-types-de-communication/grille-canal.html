@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Quel canal pour quel message ? · Module 02</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 02 · Conclusion « Quel canal pour quel message ? »
+  Une feuille par personne : la grille de référence de la slide, puis des lignes
+  pour ses propres messages de la semaine.
+-->
+<style>
+  .ref td:first-child { font-weight: 700; width: 55mm; }
+  .mine td { height: 15mm; }
+  .mine td:nth-child(2) { width: 52mm; font-size: 8pt; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Quel canal pour quel message ? · une feuille par personne</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet sheet--landscape sheet--pad">
+  <span class="kicker">Module 02 · Types de communication · Conclusion</span>
+  <h1 class="title">Quel canal pour quel message ?</h1>
+
+  <table class="grid ref small">
+    <thead><tr><th>Si le message est…</th><th>Privilégier</th><th>Éviter</th></tr></thead>
+    <tbody>
+      <tr><td>Urgent</td><td>Signal court, puis oral</td><td>Un long mail</td></tr>
+      <tr><td>Une décision à tracer</td><td>Écrit, après en avoir parlé</td><td>L'oral seul</td></tr>
+      <tr><td>Complexe ou spatial</td><td>Visuel, avec un temps d'échange</td><td>Un message court</td></tr>
+      <tr><td>Sensible ou émotionnel</td><td>Oral, en face à face</td><td>L'écrit, la messagerie</td></tr>
+    </tbody>
+  </table>
+
+  <h2 style="font: 800 11pt var(--title); margin: 6mm 0 2mm">Mes messages de la semaine</h2>
+  <table class="grid mine">
+    <thead><tr><th>Mon message</th><th>Il est…</th><th>Canal que j'utilise d'habitude</th><th>Canal que je vais essayer</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <span class="foot">La mission rebelle · Chapitre II · Le hangar nord</span>
+</section>
+<script>
+document.getElementById('rows').innerHTML =
+  '<tr><td></td><td>urgent · décision · complexe · sensible</td><td></td><td></td></tr>'.repeat(5);
+</script>
+</body>
+</html>

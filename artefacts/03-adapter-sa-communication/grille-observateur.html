@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Grille de l'observateur · Module 03</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 03 · Pratique « Le changement d'itinéraire »
+  Deux grilles par feuille. Il en faut 3 par trio, une par rotation.
+-->
+<style>
+  .obs { padding: 8mm 12mm 9mm; display: flex; flex-direction: column; gap: 2.5mm; }
+  .obs header { display: flex; justify-content: space-between; align-items: flex-end; }
+  .obs h2 { font: 800 15pt var(--title); margin: 0; }
+  .obs .rot { display: flex; gap: 4mm; font-size: 9pt; }
+  .crit td { padding: 1.8mm 2.5mm; }
+  .crit td:first-child { width: 72mm; }
+  .crit td.scale { width: 56mm; font-size: 8.5pt; }
+  .crit td.scale span.opt { white-space: nowrap; margin-right: 2.5mm; }
+  .crit td.note { height: 11mm; }
+  .free { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .free div { border: .3mm solid var(--line); border-radius: 1.5mm; padding: 1.5mm 2.5mm; height: 20mm; font-size: 8.5pt; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Grille de l'observateur · 2 par feuille, 3 par trio</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x1" id="p"></div></section>
+<script>
+const CRIT = [
+  ['Le <strong>message clé</strong> arrive-t-il en premier ?', 'Première phrase de Leia :'],
+  ['Leia <strong>s’adapte</strong>-t-elle aux réactions de Mon Mothma ?', 'À quel moment :'],
+  ['<strong>Reformule</strong>-t-elle les objections avant d’y répondre ?', 'Exemple :'],
+  ['<strong>Demande</strong>-t-elle clairement l’accord ?', 'Réponse obtenue :']
+];
+const grille = `
+  <article class="obs">
+    <header>
+      <div><span class="kicker">Module 03 · Le changement d’itinéraire</span><h2>Grille de l’observateur</h2></div>
+      <div class="rot">Rotation : <span><span class="check"></span>1</span><span><span class="check"></span>2</span><span><span class="check"></span>3</span></div>
+    </header>
+    <table class="grid crit">
+      ${CRIT.map(([q, n]) => `<tr><td>${q}</td><td class="scale"><span class="opt"><span class="check"></span>oui</span><span class="opt"><span class="check"></span>en partie</span><span class="opt"><span class="check"></span>non</span></td><td class="note small muted">${n}</td></tr>`).join('')}
+    </table>
+    <div class="free">
+      <div>Ce qui a débloqué l’échange</div>
+      <div>Un conseil pour Leia la prochaine fois</div>
+    </div>
+    <span class="small muted">Au retour (7') : d’abord Leia dit ce qu’elle a ressenti, puis Mon Mothma, puis vous. Des faits observés, pas des jugements.</span>
+  </article>`;
+document.getElementById('p').innerHTML = grille + grille;
+</script>
+</body>
+</html>

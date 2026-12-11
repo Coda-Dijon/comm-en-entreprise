@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Opération Hangar Nord · Module 02</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 02 · Pratique « Opération Hangar Nord »
+  Page 1   : 4 cartes canal, une tirée par escouade.
+  Page 2   : 4 messages, à ne donner qu'aux escouades émettrices (ne pas montrer aux receveurs).
+  Pages 3-4: 4 fiches de réception, une par escouade.
+  Page 5   : la feuille de score, à recopier au paperboard ou à projeter.
+  Transmission : A envoie à B, B à C, C à D, D à A.
+-->
+<style>
+  /* Cartes canal */
+  .canal { --c: var(--accent); padding: 9mm 9mm 8mm; display: flex; flex-direction: column; gap: 3mm; border-top: 4mm solid var(--c) !important; }
+  .canal[data-c="green"] { --c: var(--saber-green); }
+  .canal[data-c="red"] { --c: var(--saber-red); }
+  .canal[data-c="purple"] { --c: var(--saber-purple); }
+  .canal .icon { font-size: 26pt; line-height: 1; }
+  .canal h2 { font: 800 16pt var(--title); margin: 0; }
+  .canal .kind { font-size: 8pt; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+  .canal ul { margin: 0; padding-left: 5mm; }
+  .canal li { margin: 1mm 0; }
+  .canal .forbid { margin-top: auto; padding: 2mm 3mm; background: var(--night); color: var(--hl); border-radius: 1.5mm; font-weight: 600; font-size: 9.5pt; }
+
+  /* Messages */
+  .ordre { padding: 9mm; display: flex; flex-direction: column; gap: 3mm; }
+  .ordre blockquote { margin: 0; font-size: 13pt; font-weight: 600; line-height: 1.45; }
+  .ordre ol { margin: 0; padding-left: 5mm; font-size: 9pt; }
+
+  /* Fiche de réception */
+  .recep { padding: 9mm 12mm; display: flex; flex-direction: column; gap: 2.5mm; }
+  .recep .meta { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; font-size: 9pt; }
+  .recep .meta div { border-bottom: .3mm solid var(--line); padding-bottom: 1mm; }
+  .recep .q { display: grid; grid-template-columns: 30mm 1fr; align-items: end; gap: 3mm; }
+  .recep .q b { font: 800 11pt var(--title); }
+  .recep .q .write { height: 10mm; }
+  .recep .confirm { display: flex; gap: 6mm; align-items: center; font-size: 9.5pt; }
+
+  /* Score */
+  .score td, .score th { text-align: center; }
+  .score td:first-child { font: 800 14pt var(--title); }
+  .score td { height: 20mm; }
+  .score th.minus { background: var(--sith); color: #fff; }
+  .score th { white-space: nowrap; }
+  .score th:nth-child(2) { width: 45mm; }
+  .score th:nth-child(7), .score th:nth-child(8), .score th:nth-child(9) { white-space: normal; width: 30mm; }
+  .loop { display: flex; align-items: center; gap: 3mm; font: 800 12pt var(--title); }
+  .loop i { font-style: normal; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Opération Hangar Nord · cartes canal, messages, fiches de réception, score</span><button onclick="print()">Imprimer</button></div>
+
+<!-- 1. Cartes canal -->
+<section class="sheet">
+  <div class="cards cards--2x2">
+    <article class="canal" data-c="green">
+      <span class="icon">✉</span><span class="kind">Écrit · asynchrone</span><h2>R2-D2</h2>
+      <ul>
+        <li>Un post-it, <strong>15 mots maximum</strong></li>
+        <li>Déposé devant l'escouade suivante <strong>sans un mot</strong></li>
+        <li>Les receveurs ne peuvent poser <strong>aucune question</strong></li>
+      </ul>
+      <p class="forbid">Interdit : parler, ajouter un 2e post-it</p>
+    </article>
+    <article class="canal">
+      <span class="icon">🗣</span><span class="kind">Oral · synchrone</span><h2>Le messager</h2>
+      <ul>
+        <li>Le messager lit le message <strong>une fois, 30 s</strong>, puis le rend</li>
+        <li>Il le répète à un <strong>1er relais</strong>, qui le répète à un <strong>2e relais</strong></li>
+        <li>Le 2e relais le dit à l'escouade suivante</li>
+      </ul>
+      <p class="forbid">Interdit : relire, prendre des notes</p>
+    </article>
+    <article class="canal" data-c="red">
+      <span class="icon">✦</span><span class="kind">Non verbal · synchrone</span><h2>Signal lumineux</h2>
+      <ul>
+        <li><strong>30 secondes</strong> de transmission</li>
+        <li>Gestes, sons, mimes, lampe de téléphone</li>
+        <li>Vous pouvez convenir d'un code… seulement entre vous</li>
+      </ul>
+      <p class="forbid">Interdit : tout mot, écrit ou oral</p>
+    </article>
+    <article class="canal" data-c="purple">
+      <span class="icon">◈</span><span class="kind">Visuel · asynchrone</span><h2>Holo-message</h2>
+      <ul>
+        <li>Un dessin sur <strong>une feuille A4</strong></li>
+        <li>Remis à l'escouade suivante sans explication</li>
+        <li>Comment dessiner « 6h » sans chiffre ? À vous d'inventer</li>
+      </ul>
+      <p class="forbid">Interdit : lettres et chiffres</p>
+    </article>
+  </div>
+  <span class="foot">La mission rebelle · Chapitre II · Le hangar nord</span>
+</section>
+
+<!-- 2. Messages pour les émetteurs -->
+<section class="sheet">
+  <div class="cards cards--2x2" id="ordres"></div>
+</section>
+
+<!-- 3-4. Fiches de réception -->
+<section class="sheet"><div class="cards cards--2x1" id="recep1"></div></section>
+<section class="sheet"><div class="cards cards--2x1" id="recep2"></div></section>
+
+<!-- 5. Score -->
+<section class="sheet sheet--landscape sheet--pad">
+  <span class="kicker">Module 02 · Opération Hangar Nord</span>
+  <div style="display:flex; justify-content:space-between; align-items:flex-end">
+    <h1 class="title">Feuille de score</h1>
+    <div class="loop">A <i>→</i> B <i>→</i> C <i>→</i> D <i>→</i> A</div>
+  </div>
+  <p class="small muted" style="margin:0 0 3mm">Les points vont à l'escouade <strong>émettrice</strong> : elle marque sur ce que l'escouade suivante a reçu.</p>
+  <table class="grid score">
+    <thead><tr>
+      <th>Escouade</th><th>Canal</th><th>Où ?<br>+1</th><th>Quand ?<br>+1</th><th>Qui ?<br>+1</th><th>Que faire ?<br>+1</th>
+      <th>Confirmation, même canal<br>+1</th><th>Le plus rapide<br>+1</th><th class="minus">Inventions<br>−1 chacune</th><th>Total</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>A</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>B</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>C</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>D</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table>
+  <div class="box box--accent" style="margin-top:4mm; font-size:9.5pt">
+    <strong>Réponses attendues</strong> · Où : le hangar nord · Quand : demain, 6h (et non plus 8h) · Qui : toute l'équipe · Que faire : prévenir tout le monde et confirmer.
+  </div>
+  <span class="foot">La mission rebelle · Chapitre II · Le hangar nord</span>
+</section>
+
+<script>
+const MESSAGE = 'Le rendez-vous de demain est déplacé au <strong>hangar nord</strong>, à <strong>6h</strong> au lieu de 8h. Prévenez <strong>toute l’équipe</strong> et <strong>confirmez</strong>.';
+document.getElementById('ordres').innerHTML = ['A', 'B', 'C', 'D'].map(e => `
+  <article class="ordre">
+    <span class="kicker">Escouade ${e} · Message à transmettre · Secret</span>
+    <blockquote>« ${MESSAGE} »</blockquote>
+    <span class="small"><strong>Quatre informations</strong> rapportent des points :</span>
+    <ol><li>Le lieu</li><li>L'heure</li><li>Les destinataires</li><li>L'action attendue : confirmer</li></ol>
+    <span class="small muted">Envoyez-le avec <strong>votre carte canal</strong>. Bonus si la confirmation vous revient par le même canal.</span>
+  </article>`).join('');
+
+const fiche = e => `
+  <article class="recep">
+    <span class="kicker">Opération Hangar Nord · Fiche de réception</span>
+    <h2 class="title" style="font-size:15pt; margin:0">Ce que nous avons reçu</h2>
+    <div class="meta">
+      <div>Escouade : <strong>${e}</strong></div>
+      <div>Canal reçu :</div>
+      <div>Reçu à :</div>
+    </div>
+    <div class="q"><b>Où ?</b><div class="write"></div></div>
+    <div class="q"><b>Quand ?</b><div class="write"></div></div>
+    <div class="q"><b>Qui ?</b><div class="write"></div></div>
+    <div class="q"><b>Que faire ?</b><div class="write"></div></div>
+    <div class="confirm"><b>Confirmation renvoyée ?</b><span><span class="check"></span>oui</span><span><span class="check"></span>non</span><span>par quel canal : ………………………</span></div>
+    <div class="q"><b class="small" style="font-family:var(--font); font-size:9pt">Ce qui restait flou</b><div class="write"></div></div>
+  </article>`;
+document.getElementById('recep1').innerHTML = fiche('A') + fiche('B');
+document.getElementById('recep2').innerHTML = fiche('C') + fiche('D');
+</script>
+</body>
+</html>

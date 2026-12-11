@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Votre phrase d'adaptation · Module 03</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 03 · Conclusion « Votre phrase d'adaptation »
+  10 cartes au format carte de visite (85 × 55 mm) par feuille A4.
+  À compléter, puis à garder dans son portefeuille.
+-->
+<style>
+  .biz { display: grid; grid-template-columns: repeat(2, 85mm); grid-template-rows: repeat(5, 55mm); justify-content: center; align-content: center; height: 100%; }
+  .biz > article { border: .3mm dashed var(--muted); margin: -.15mm; padding: 4mm 5mm; display: flex; flex-direction: column; gap: 2mm; position: relative; }
+  .biz > article::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2mm; background: var(--hl); }
+  .biz .kicker { font-size: 6pt; margin-top: 1mm; }
+  .biz .phrase { font-size: 10.5pt; line-height: 2; margin: 0; }
+  .biz .phrase span { display: inline-block; border-bottom: .3mm solid var(--ink); }
+  .biz .who { width: 50mm; }
+  .biz .what { width: 72mm; }
+  .biz .memo { margin-top: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5mm; font-size: 6.2pt; color: var(--muted); line-height: 1.25; }
+  .biz .memo b { display: block; color: var(--ink); font-size: 6.5pt; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Votre phrase d'adaptation · 10 cartes de visite par feuille</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="biz" id="p"></div></section>
+<script>
+const carte = `
+  <article>
+    <span class="kicker">Ma phrase d’adaptation</span>
+    <p class="phrase">Avec <span class="who">&nbsp;</span>,<br>je commence toujours par<br><span class="what">&nbsp;</span></p>
+    <div class="memo">
+      <div><b>Hiérarchie</b>la conclusion</div>
+      <div><b>Client</b>ce qu’il y gagne</div>
+      <div><b>Pair</b>le problème à résoudre</div>
+    </div>
+  </article>`;
+document.getElementById('p').innerHTML = carte.repeat(10);
+</script>
+</body>
+</html>

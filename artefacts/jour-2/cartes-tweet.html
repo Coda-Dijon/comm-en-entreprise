@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cartes tweet · Jour 2</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Jour 2 · « 1-2-Tweet : qu'est-ce que la veille a changé ? »
+  et module 06 · « 1-2-Tweet : résumez tout le voyage ».
+  4 cartes par feuille A4 (format A6), une par personne, à afficher au mur ensuite.
+  280 cases : une par caractère, pour sentir la contrainte.
+-->
+<style>
+  .tw { padding: 7mm 8mm; display: flex; flex-direction: column; gap: 3mm; }
+  .tw header { display: flex; align-items: center; gap: 3mm; }
+  .tw .av { width: 12mm; height: 12mm; border-radius: 50%; border: .4mm solid var(--ink); flex: none; }
+  .tw .id { flex: 1; }
+  .tw .id .write { height: 6mm; }
+  .tw .id small { color: var(--muted); font-size: 7.5pt; }
+  .tw .logo { font: 800 9pt var(--title); color: var(--ink); letter-spacing: .06em; }
+  .tw .logo b { color: #000; background: var(--hl); padding: 0 1mm; }
+  .tw .q { font-weight: 700; font-size: 10pt; margin: 0; }
+  .tw .lines { flex: 1; display: grid; grid-template-rows: repeat(6, 1fr); }
+  .tw .lines div { border-bottom: .3mm solid var(--line); }
+  .tw .tag { display: flex; align-items: flex-end; gap: 2mm; font-weight: 700; font-size: 12pt; }
+  .tw .tag span { flex: 1; border-bottom: .3mm solid var(--line); height: 6mm; }
+  .tw footer { display: flex; justify-content: space-between; color: var(--muted); font-size: 8pt; border-top: .3mm solid var(--line); padding-top: 2mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Cartes tweet · 4 cartes A6 par feuille</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x2" id="p"></div></section>
+<script>
+const carte = `
+  <article class="tw">
+    <header>
+      <span class="av"></span>
+      <div class="id"><div class="write"></div><small>@votre_nom · base rebelle</small></div>
+      <span class="logo">COM<b>LINK</b></span>
+    </header>
+    <p class="q">Qu'est-ce qui a changé pour moi ?</p>
+    <div class="lines"><div></div><div></div><div></div><div></div><div></div><div></div></div>
+    <div class="tag">#<span></span></div>
+    <footer><span>280 caractères maximum</span><span>♡ &nbsp; ↻ &nbsp; ✎</span></footer>
+  </article>`;
+document.getElementById('p').innerHTML = carte.repeat(4);
+</script>
+</body>
+</html>

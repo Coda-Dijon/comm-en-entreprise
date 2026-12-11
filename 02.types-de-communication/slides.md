@@ -29,6 +29,8 @@ Une fois de plus, personne n'a prévenu Lando. Quel canal aurait permis de prév
 
 <span class="kicker">Connexion · par 6 · 15'</span>
 
+<Artefacts :items="[['02-types-de-communication/carnet-specifier-artist.html', 'Carnet'], ['02-types-de-communication/mots-de-depart.html', 'Mots de départ']]" />
+
 # Specifier and Artist
 
 <span class="scene">Un message doit traverser la galaxie, de main en main</span>
@@ -178,6 +180,8 @@ La réponse arrive plus tard. **Pas de boucle de retour** immédiate.
 
 <span class="kicker">Pratique · en escouades · 20'</span>
 
+<Artefacts :items="[['02-types-de-communication/hangar-nord.html', 'Kit Hangar Nord']]" />
+
 # Opération Hangar Nord
 
 <span class="scene">Une patrouille impériale bloque la route : il faut changer de point de rendez-vous</span>
@@ -202,6 +206,8 @@ Contraintes à faire respecter strictement, c'est ce qui rend le jeu drôle : le
 ---
 
 <span class="kicker">Pratique · déroulé et score</span>
+
+<Artefacts :items="[['02-types-de-communication/hangar-nord.html', 'Kit Hangar Nord']]" />
 
 # Comment on joue
 
@@ -238,6 +244,8 @@ Faire noter les observations : elles servent à remplir la grille « quel canal 
 ---
 
 <span class="kicker">Conclusion · 10'</span>
+
+<Artefacts :items="[['02-types-de-communication/grille-canal.html', 'Grille à compléter']]" />
 
 # Quel canal pour quel message ?
 

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fiche CNV : sentiments et besoins · Modules 08 et 09</title>
+<link rel="stylesheet" href="print.css">
+<!--
+  Modules 08 (Feedback) et 09 (Freins et inconfort).
+  A4 recto, une par binôme au module 08, une par trio au module 09.
+  D'après Marshall B. Rosenberg et les listes du Center for Nonviolent Communication. Listes simplifiées.
+-->
+<style>
+  .osbd td:first-child { width: 26mm; font-weight: 700; }
+  .osbd td:last-child { font-style: italic; }
+  .osbd td { padding: 1.6mm 3mm; font-size: 9.4pt; }
+  h2 { font: 800 11pt var(--title); margin: 4.5mm 0 2mm; letter-spacing: .04em; }
+  .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3.5mm; }
+  .three .box h3 { margin: 0 0 1.5mm; font-size: 9.5pt; }
+  .words { font-size: 9.2pt; line-height: 1.5; margin: 0; }
+  .ok { border-left: 2mm solid var(--saber-green); }
+  .ko { border-left: 2mm solid var(--saber-purple); }
+  .fake { border-left: 2mm solid var(--sith); }
+  .fake .words { text-decoration: line-through; text-decoration-color: var(--sith); }
+  .needs td:first-child { width: 32mm; font-weight: 700; }
+  .needs td { padding: 1.6mm 3mm; font-size: 9.4pt; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Fiche CNV · A4 recto, une par binôme ou par trio</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet sheet--pad">
+  <span class="kicker">Modules 08 et 09 · Boîte à outils CNV</span>
+  <h1 class="title">Les mots des sentiments et des besoins</h1>
+
+  <table class="grid osbd">
+    <thead><tr><th>Étape</th><th>La question</th><th>Lando parle à Leia</th></tr></thead>
+    <tbody>
+      <tr><td>Observation</td><td>Qu'est-ce que j'ai vu ou entendu, sans jugement ?</td><td>« Quand je lis "sans Lando" dans chaque ordre depuis trois jours… »</td></tr>
+      <tr><td>Sentiment</td><td>Qu'est-ce que je ressens ?</td><td>« … je suis inquiet et un peu seul… »</td></tr>
+      <tr><td>Besoin</td><td>Qu'est-ce qui est important pour moi ?</td><td>« … parce que j'ai besoin de confiance et d'être informé. »</td></tr>
+      <tr><td>Demande</td><td>Quelle action concrète et négociable je propose ?</td><td>« Est-ce que tu peux me dire ce soir pourquoi tu m'écartes ? »</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Sentiments</h2>
+  <div class="three">
+    <div class="box ok"><h3>Quand mes besoins sont nourris</h3>
+      <p class="words">apaisé · calme · confiant · content · curieux · détendu · ému · enthousiaste · fier · joyeux · plein d'énergie · reconnaissant · rassuré · serein · soulagé · stimulé · touché</p></div>
+    <div class="box ko"><h3>Quand ils ne le sont pas</h3>
+      <p class="words">agacé · anxieux · déçu · découragé · démuni · en colère · ennuyé · épuisé · frustré · gêné · impatient · inquiet · irrité · las · mal à l'aise · nerveux · perdu · préoccupé · seul · submergé · tendu · triste</p></div>
+    <div class="box fake"><h3>Attention : des jugements déguisés</h3>
+      <p class="words">abandonné · attaqué · exclu · humilié · ignoré · incompris · manipulé · méprisé · rejeté · trahi · utilisé</p>
+      <p class="small" style="margin:2mm 0 0">Ils disent ce que l'autre m'aurait fait. « Je me sens ignoré » veut dire « tu m'ignores ». Derrière : seul ? triste ? inquiet ? en colère ?</p></div>
+  </div>
+
+  <h2>Besoins</h2>
+  <p class="small" style="margin:0 0 2mm">Un besoin est universel : il ne dépend ni d'une personne ni d'une action précise. « J'ai besoin que Leia me prévienne » est déjà une demande ; le besoin derrière, c'est « être informé », « confiance ».</p>
+  <table class="grid needs">
+    <tbody>
+      <tr><td>Relation</td><td>appartenance · confiance · considération · coopération · écoute · inclusion · reconnaissance · respect · soutien</td></tr>
+      <tr><td>Compréhension</td><td>clarté · comprendre · être informé · cohérence · transparence · honnêteté</td></tr>
+      <tr><td>Autonomie</td><td>choisir · décider · liberté · espace · initiative</td></tr>
+      <tr><td>Sécurité</td><td>sécurité · stabilité · prévisibilité · repos · protection</td></tr>
+      <tr><td>Sens</td><td>contribuer · efficacité · sens · progresser · compétence</td></tr>
+      <tr><td>Célébration</td><td>plaisir · humour · légèreté · fêter les réussites</td></tr>
+    </tbody>
+  </table>
+
+  <span class="foot">D'après Marshall B. Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs), et les listes du Center for Nonviolent Communication · listes simplifiées</span>
+</section>
+</body>
+</html>

@@ -21,13 +21,13 @@ Un équipage rebelle doit apporter des informations décisives à une base cach�
 | 0 | *(pas de texte déroulant)* | Embarquement | L'équipage se forme. Chacun prend son personnage et fait une promesse. | Les règles, les rôles |
 | I | **Le conseil de guerre** | 01 · Fondamentaux | L'ordre de départ passe de bouche à oreille et arrive déformé. Il dit « sans Lando ». Luke sent l'inquiétude de Leia mais se tait. | Émetteur-récepteur, quatre oreilles, niveaux d'écoute |
 | II | **Le hangar nord** | 02 · Types de communication | Une patrouille bloque la route. Le rendez-vous change, chaque canal en donne une version différente. Lando n'est pas prévenu. | Les canaux, synchrone et asynchrone, le 7-38-55 |
-| III | **Le plan change** | 03 · Adapter sa communication | Mon Mothma veut changer d'itinéraire la veille du départ. Le négociant menace de se retirer. Leia doit convaincre. | Hiérarchie, client, pair : adapter l'entrée en matière |
+| III | **Le plan change** | 03 · Adapter sa communication | La veille du départ, une patrouille bloque la route. Les éclaireurs (Luke parmi eux) ont repéré un passage par la ceinture. Leia doit faire accepter ce changement à Mon Mothma, alors que le négociant menace de se retirer. | Hiérarchie, client, pair : adapter l'entrée en matière |
 | IV | **Six pilotes, six langues** | 04 · Process Com | Nuit en hyperespace. L'équipage se dispute pour un rien : six personnalités, six façons d'entendre. | Les six types, les quatre canaux, le stress |
 | | **Épisode II · La base cachée** | Jour 2 | L'équipage arrive. Il faut décider de l'opération finale. Mon Mothma engage Boba Fett comme escorte. | |
 | V | **La carte de la galaxie** | 05 · Visual management | La décision « départ à 6h » est perdue dans 40 messages. Lando ne l'a jamais vue. Leia décide : tout sera visible. | Rendre visible, la carte de mission |
-| VI | **Devant le conseil** | 06 · Prendre la parole | Luke a trouvé une route sûre par la ceinture d'astéroïdes depuis le conseil de guerre. Il doit le dire au conseil, en deux minutes. | Structurer, la voix, oser intervenir |
+| VI | **Devant le conseil** | 06 · Prendre la parole | Pour le convoi final, Luke veut reprendre la ceinture, la route qu'il avait repérée au chapitre III. Il n'a jamais osé le dire. Il doit le présenter au conseil, en deux minutes. | Structurer, la voix, oser intervenir |
 | VII | **Deux routes** | 07 · Facilitation | Le conseil hésite entre deux routes. Le briefing de l'escadron tourne au désastre. Yoda conseille à Leia de guider au lieu de trancher. | Le daily, la posture de facilitateur |
-| VIII | **Après le combat** | 08 · Feedback | Le convoi d'essai frôle la catastrophe. Han accuse Luke devant tout le hangar. Il faut se dire les choses sans se blesser. | SCI, observer sans juger, introduction à la CNV |
+| VIII | **Après le combat** | 08 · Feedback | Le convoi d'essai frôle la catastrophe. Han accuse Luke devant tout le hangar. Il faut se dire les choses sans se blesser. | Méthode DESC, observer sans juger, introduction à la CNV |
 | IX | **L'équipage se fissure** | 09 · Freins et inconfort | Boba Fett impose ses décisions. Lando découvre qu'il est écarté depuis le début et accuse Leia. Elle voulait le protéger. | Les freins, le triangle de Karpman, la CNV en pratique |
 | X | **Le grand départ** | 10 · Clôture | À l'aube, le convoi part. Tout le monde connaît le plan, Lando l'a confirmé. | Le bilan, les promesses, l'évaluation |
 
@@ -37,7 +37,7 @@ Chaque personnage commence avec un défaut de communication et en sort transform
 
 | Personnage | Type Process Com | Au départ | Moments clés | À l'arrivée |
 |---|---|---|---|---|
-| **Luke** | Imagineur | Perçoit tout, ne dit rien | I : sent l'inquiétude de Leia, se tait. VI : présente sa route au conseil. VIII : accusé par Han. | Il prend la parole |
+| **Luke** | Imagineur | Perçoit tout, ne dit rien | I : sent l'inquiétude de Leia, se tait. III : repère le passage par la ceinture avec les éclaireurs, sans le revendiquer. VI : propose la ceinture pour le convoi final, devant le conseil. VIII : accusé par Han. | Il prend la parole |
 | **Han** | Énergiseur | Fonce, plaisante, accuse | I : entend 8h au lieu de 6h. V : parle encore de 8h. VIII : « Tu nous as encore fait perdre du temps ! » | Il dit ce qu'il ressent, sans accuser (exemple CNV du module 08) |
 | **Leia** | Persévérant | Décide seule, protège sans expliquer | III : doit convaincre Mon Mothma. VII : Yoda lui apprend à faciliter. IX : Sauveur du triangle, avoue pourquoi elle écartait Lando. | Elle laisse le groupe choisir sa route |
 | **Lando** | Promoteur | Toujours tenu à l'écart | I : « sans Lando ». II : pas prévenu. V : n'a jamais vu la décision. IX : Victime, puis Persécuteur ; pose enfin sa question en CNV. | Il confirme lui-même le départ |
@@ -49,7 +49,7 @@ Chaque personnage commence avec un défaut de communication et en sort transform
 
 | Personnage | Représente | Apparitions |
 |---|---|---|
-| **Mon Mothma** | La hiérarchie | 01 (les quatre oreilles), 03 (le changement d'itinéraire), Épisode II (engage Boba Fett) |
+| **Mon Mothma** | La hiérarchie | 01 (les quatre oreilles), 03 (Leia doit lui faire accepter le changement d'itinéraire), Épisode II (engage Boba Fett) |
 | **Le négociant de Mos Eisley** | Le client | 03. C'est son contact surveillé qui explique pourquoi Leia écartait Lando |
 | **R2-D2** | L'écrit différé | 02 (Hangar Nord), 10 (le message ambigu de l'évaluation) |
 | **Boba Fett** | L'inconfort | 09 : Persécuteur du triangle, jeu de rôle « Boba Fett vous coupe la parole » |

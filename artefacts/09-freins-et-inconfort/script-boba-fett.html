@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Script de Boba Fett · Module 09</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 09 · Pratique « Boba Fett vous coupe la parole »
+  Pour la personne qui joue Boba Fett (un volontaire ou le formateur). A4 recto.
+  Trois niveaux d'intensité : on choisit selon l'aisance du participant, on ne dépasse jamais ce qu'il accepte.
+-->
+<style>
+  .setup { display: grid; grid-template-columns: 1.2fr 1fr; gap: 5mm; margin-bottom: 5mm; font-size: 10pt; }
+  .setup ol, .setup ul { margin: 1mm 0 0; padding-left: 5mm; }
+  .lvl { display: grid; grid-template-columns: 30mm 1fr 1fr; gap: 4mm; border: .4mm solid var(--line); border-left: 2.5mm solid var(--c); border-radius: 2mm; padding: 4mm 4mm; margin-bottom: 4mm; font-size: 10pt; }
+  .lvl h2 { font: 800 11pt var(--title); margin: 0; }
+  .lvl h2 small { display: block; font: 600 7pt var(--title); color: var(--muted); letter-spacing: .1em; text-transform: uppercase; margin-top: 1mm; }
+  .lvl h3 { font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 1mm; }
+  .lvl ul { margin: 0; padding-left: 4mm; }
+  .lvl .lines li { font-style: italic; }
+  .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; font-size: 9.8pt; }
+  .three div { border-top: .8mm solid var(--accent); padding-top: 1.5mm; }
+  .three b { display: block; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Script de Boba Fett · pour la personne qui joue Boba Fett</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet sheet--pad">
+  <span class="kicker">Module 09 · Freins et inconfort · Jeu de rôle</span>
+  <h1 class="title">Script de Boba Fett</h1>
+
+  <div class="setup">
+    <div class="box">
+      <strong>La scène.</strong> Le participant présente un point au briefing : la route, le planning des gardes, sa carte de mission.
+      Il a <strong>une minute</strong>. Au bout de 10 à 15 secondes, Boba Fett lui coupe la parole.
+      <ol>
+        <li>Demandez au participant <strong>quel niveau</strong> il veut affronter</li>
+        <li>Jouez 1 à 2 minutes, puis on change de participant</li>
+      </ol>
+    </div>
+    <div class="box box--hl">
+      <strong>Les règles du jeu</strong>
+      <ul>
+        <li>On attaque le <strong>point</strong>, jamais la personne</li>
+        <li>Le mot <strong>« Pause »</strong> arrête la scène, tout de suite</li>
+        <li>Dès que le participant fait bien les trois temps, <strong>Boba accepte</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="lvl" style="--c:var(--saber-green)">
+    <h2>Niveau 1<small>Impatient</small></h2>
+    <div><h3>Comment jouer</h3><ul><li>Soupirs, regard sur la montre</li><li>Une interruption, puis vous laissez finir</li><li>Ton sec, mais poli</li></ul></div>
+    <div><h3>Répliques</h3><ul class="lines"><li>« On peut accélérer ? »</li><li>« Va à l'essentiel. »</li><li>« Et donc ? Qu'est-ce que tu proposes ? »</li></ul></div>
+  </div>
+  <div class="lvl" style="--c:var(--saber-blue)">
+    <h2>Niveau 2<small>Coupe la parole</small></h2>
+    <div><h3>Comment jouer</h3><ul><li>Interrompez au milieu d'une phrase</li><li>Parlez un peu plus fort</li><li>Revenez à la charge une fois</li></ul></div>
+    <div><h3>Répliques</h3><ul class="lines"><li>« On n'a pas le temps pour ça. On fonce, maintenant ! »</li><li>« J'ai déjà entendu ça, c'est non. »</li><li>« Laisse, je m'en occupe. »</li></ul></div>
+  </div>
+  <div class="lvl" style="--c:var(--saber-red)">
+    <h2>Niveau 3<small>Persécuteur</small></h2>
+    <div><h3>Comment jouer</h3><ul><li>Contestez chaque phrase</li><li>Prenez le groupe à témoin</li><li>Menacez de partir sans vous (sans jamais viser la personne)</li></ul></div>
+    <div><h3>Répliques</h3><ul class="lines"><li>« Encore un plan qui va nous faire tuer. »</li><li>« Vous en pensez quoi, vous ? Personne n'y croit. »</li><li>« On part à 4h, avec ou sans vous. »</li></ul></div>
+  </div>
+
+  <div class="box box--accent" style="margin-bottom:3mm">
+    <strong>Ce que le participant doit faire</strong> (ce qui fait céder Boba) :
+    <div class="three" style="margin-top:2mm">
+      <div><b>Ce que je vois</b>« Je vois qu'on est pressés… » : l'observation, sans jugement</div>
+      <div><b>Ce que j'entends</b>« … j'entends que tu veux une décision tout de suite… » : il reconnaît le besoin</div>
+      <div><b>Ce que je propose</b>« … je propose de finir mon point en une minute, puis on décide. »</div>
+    </div>
+  </div>
+  <p class="small muted" style="margin:0">Pour céder : « Une minute. Pas plus. » Puis laissez vraiment finir. Au débrief, demandez au participant ce qui l'a aidé, puis au groupe ce qu'il a vu changer dans la voix et la posture.</p>
+</section>
+</body>
+</html>

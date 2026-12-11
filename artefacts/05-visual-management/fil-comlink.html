@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le fil du comlink · Module 05</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 05 · Connexion « Où est la décision ? »
+  Écran : le fil de 40 messages à projeter, avec un chronomètre.
+          Le bouton « Révéler » surligne la décision (n° 27) et le message de Han (n° 31).
+  Impression : le fil sur 2 pages (un exemplaire par équipe), puis la page du formateur.
+  Règles de l'histoire : la décision « départ à 6h » est au message 27,
+  Han parle encore de 8h au message 31, Lando n'est jamais mentionné.
+-->
+<style>
+  /* ---------- Projection ---------- */
+  body.screen { background: #05070B; color: #F1F1EE; }
+  body.screen .sheet { display: none; }
+  body.paper .projection { display: none; }
+
+  .projection { max-width: 980px; margin: 0 auto; padding: 0 24px 80px; }
+  .chan {
+    position: sticky; top: 46px; z-index: 5; background: #05070B;
+    display: flex; align-items: center; gap: 18px; padding: 16px 0 12px;
+    border-bottom: 1px solid #262A33;
+  }
+  .chan h1 { font: 800 22px var(--title); margin: 0; color: var(--hl); letter-spacing: .04em; }
+  .chan .members { color: #9AA0AA; font-size: 15px; }
+  .chan .spacer { flex: 1; }
+  .chrono {
+    font: 800 30px var(--title); color: var(--accent); min-width: 120px; text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .chan button, .toolbar button.ghost {
+    font: 600 14px var(--font); background: transparent; color: #F1F1EE;
+    border: 1px solid #4A505C; border-radius: 4px; padding: 6px 12px; cursor: pointer;
+  }
+  .chan button.go { background: var(--hl); color: #000; border-color: var(--hl); }
+
+  .thread { list-style: none; margin: 0; padding: 0; }
+  .msg { display: grid; grid-template-columns: 30px 52px 1fr; gap: 14px; padding: 12px 8px; border-radius: 6px; }
+  .msg .n { color: #5B616B; font-size: 13px; text-align: right; padding-top: 4px; }
+  .msg .av {
+    width: 52px; height: 52px; border-radius: 50%; overflow: hidden; background: #fff;
+    display: grid; place-items: center; font: 800 16px var(--title); color: #111317;
+  }
+  .msg .av img { width: 100%; height: 100%; object-fit: cover; }
+  .msg .av img[hidden] { display: none; }
+  .msg .who { font-weight: 700; font-size: 18px; }
+  .msg .who time { font-weight: 400; color: #7C828C; font-size: 14px; margin-left: 8px; }
+  .msg .txt { font-size: 21px; line-height: 1.4; }
+  .msg .day {
+    grid-column: 1 / -1; text-align: center; color: #7C828C; font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+  }
+
+  .revealed .msg--key { background: rgba(255, 232, 31, .14); box-shadow: inset 4px 0 0 var(--hl); }
+  .revealed .msg--trap { background: rgba(255, 43, 43, .14); box-shadow: inset 4px 0 0 var(--sith); }
+  .note { display: none; margin-top: 6px; font-size: 15px; font-weight: 600; }
+  .revealed .note { display: block; }
+  .msg--key .note { color: var(--hl); }
+  .msg--trap .note { color: #FF6B6B; }
+  .verdict {
+    display: none; margin: 30px 0 0; padding: 18px 22px; border: 1px solid #262A33; border-left: 4px solid var(--accent);
+    border-radius: 6px; font-size: 19px;
+  }
+  .revealed .verdict { display: block; }
+
+  /* ---------- Impression ---------- */
+  .paper-thread { columns: 2; column-gap: 8mm; margin-top: 3mm; }
+  .p-msg { break-inside: avoid; display: grid; grid-template-columns: 6mm 9mm 1fr; gap: 2mm; padding: 1.6mm 0; border-bottom: .2mm solid var(--soft); }
+  .p-msg .n { color: var(--muted); font-size: 7pt; text-align: right; padding-top: .6mm; }
+  .p-msg .av {
+    width: 9mm; height: 9mm; border-radius: 50%; overflow: hidden; border: .2mm solid var(--line);
+    display: grid; place-items: center; font: 800 7pt var(--title);
+  }
+  .p-msg .av img { width: 100%; height: 100%; object-fit: cover; }
+  .p-msg .av img[hidden] { display: none; }
+  .p-msg .who { font-weight: 700; font-size: 9pt; }
+  .p-msg .who time { font-weight: 400; color: var(--muted); font-size: 7.5pt; margin-left: 1.5mm; }
+  .p-msg .txt { font-size: 9.2pt; line-height: 1.35; }
+
+  @media print {
+    body.screen, body { background: none; color: var(--ink); }
+    .projection { display: none !important; }
+    body.screen .sheet { display: block; }
+  }
+
+  .key td:first-child { width: 14mm; text-align: center; font-weight: 700; }
+</style>
+</head>
+<body class="screen">
+<div class="toolbar">
+  <span>Le fil du comlink · 40 messages</span>
+  <button class="ghost" id="mode">Version imprimable</button>
+  <button onclick="print()">Imprimer</button>
+</div>
+
+<!-- Vue projection -->
+<main class="projection" id="proj">
+  <header class="chan">
+    <h1># convoi-endor</h1>
+    <span class="members" id="members"></span>
+    <span class="spacer"></span>
+    <span class="chrono" id="chrono">00:00</span>
+    <button class="go" id="start">Démarrer</button>
+    <button id="reset">Remettre à zéro</button>
+    <button id="reveal">Révéler</button>
+  </header>
+  <ol class="thread" id="thread"></ol>
+  <div class="verdict">
+    <strong>La décision tient en une ligne : départ à 6h, hangar nord.</strong><br>
+    Elle est au message 27, entre deux bips de R2 et le point 3 de C-3PO. Quatre messages plus tard, Han parle encore de 8h, et personne ne corrige.
+    Et un membre de l'équipage n'apparaît nulle part dans ce fil…
+  </div>
+</main>
+
+<!-- Vue impression : le fil -->
+<section class="sheet sheet--pad">
+  <span class="kicker">Module 05 · Visual management · Où est la décision ?</span>
+  <h1 class="title"># convoi-endor</h1>
+  <p class="small muted" style="margin:0">Le fil du comlink, cette nuit. Membres : <span class="members"></span></p>
+  <div class="paper-thread" id="p1"></div>
+  <span class="foot">1 / 2</span>
+</section>
+<section class="sheet sheet--pad">
+  <span class="kicker">Module 05 · Visual management · Où est la décision ?</span>
+  <div class="paper-thread" id="p2"></div>
+  <span class="foot">2 / 2</span>
+</section>
+
+<!-- Vue impression : le formateur -->
+<section class="sheet sheet--pad">
+  <span class="kicker">Module 05 · Visual management · Page du formateur</span>
+  <h1 class="title">Où est la décision ? Les réponses</h1>
+
+  <div class="box box--hl">
+    <strong>Consigne aux équipes.</strong> « Une décision a été prise cette nuit. Trouvez-la : quelle heure, quel lieu, qui est au courant ? »
+    Lancez le chronomètre. On l'arrête quand une équipe donne les trois réponses.
+  </div>
+
+  <table class="grid key" style="margin-top:5mm">
+    <thead><tr><th>N°</th><th>Ce qu'il faut voir</th></tr></thead>
+    <tbody>
+      <tr><td>10</td><td>Han annonce 8h « comme prévu ». Rien n'était prévu : c'est le 8h entendu au chapitre I.</td></tr>
+      <tr><td>16</td><td>Cassian pose la contrainte : partir avant la patrouille, donc 6h au plus tard.</td></tr>
+      <tr><td>24–26</td><td>L'option 9h est proposée, puis écartée par les éclaireurs.</td></tr>
+      <tr><td><mark>27</mark></td><td><strong>La décision : départ à 6h, hangar nord.</strong> Une ligne, à minuit passé, coincée entre deux discussions.</td></tr>
+      <tr><td>28–30</td><td>Personne ne confirme : C-3PO enchaîne sur les rations, R2 et Chewbacca réagissent sans qu'on sache à quoi.</td></tr>
+      <tr><td><mark>31</mark></td><td><strong>Le piège : Han écrit « Ok pour 8h ».</strong> Personne ne le corrige.</td></tr>
+      <tr><td>34</td><td>Le seul indice indirect : les caisses au hangar à 5h30.</td></tr>
+      <tr><td>—</td><td><strong>Lando n'est ni membre du canal, ni mentionné.</strong> Il ne peut pas avoir vu la décision (fil « sans Lando », chapitres I, II, V et IX).</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box--accent" style="margin-top:5mm">
+    <strong>Pour le débrief</strong>
+    <ul style="margin:2mm 0 0; padding-left:5mm">
+      <li>Combien de temps pour trouver ? Et combien d'équipes ont vu le message 31 ?</li>
+      <li>Si Han, qui était dans le fil, croit encore à 8h, que croit quelqu'un qui n'y était pas ?</li>
+      <li>Qui manque dans ce fil ? (Laisser chercher. Si personne ne trouve, ne pas insister : Lando reviendra au chapitre IX.)</li>
+      <li>Où cette décision aurait-elle dû vivre pour être vue de tous ? → transition vers « Rendre visible ».</li>
+    </ul>
+  </div>
+
+  <p class="small muted" style="margin-top:5mm">
+    Projection : ouvrir cette page en plein écran (F11) et faire défiler. Le bouton « Révéler » surligne les messages 27 et 31 pour le débrief.
+    Impression : pages 1 et 2 en un exemplaire par équipe, page 3 pour le formateur seulement.
+  </p>
+  <span class="foot">Formateur</span>
+</section>
+
+<script>
+  const IMG = '../00-embarquement/images/';
+  const GENS = {
+    leia: 'Leia', han: 'Han', c3po: 'C-3PO', luke: 'Luke',
+    chewbacca: 'Chewbacca', cassian: 'Cassian', r2d2: 'R2-D2',
+  };
+
+  // [heure, auteur, texte, repère]  repère : 'key' (décision) ou 'trap' (Han et 8h)
+  const FIL = [
+    ['22:04', 'c3po', "Bonsoir à tous. Je me permets d'ouvrir ce canal pour coordonner le départ du convoi. J'ai préparé une liste de quatorze points à traiter, par ordre d'importance décroissante."],
+    ['22:05', 'han', "Quatorze points. Génial."],
+    ['22:05', 'chewbacca', "Rrrwaaagh."],
+    ['22:06', 'han', "Chewie dit que le Faucon est prêt. Enfin, presque."],
+    ['22:09', 'luke', "Quelqu'un sait si la cantine est encore ouverte ?"],
+    ['22:10', 'c3po', "Point 1 : le nombre de caisses de vivres. Le manifeste en indique deux, mais je crains qu'il n'ait pas été mis à jour depuis Endor."],
+    ['22:12', 'cassian', "Deux caisses. J'ai vérifié."],
+    ['22:12', 'c3po', "Point 2 : l'état des compensateurs d'inertie. Je rappelle que la dernière révision date de…"],
+    ['22:15', 'leia', "On garde la technique pour demain. Ce soir, il faut juste fixer l'heure du départ."],
+    ['22:16', 'han', "8h. Comme prévu."],
+    ['22:16', 'leia', "Rien n'était prévu, justement."],
+    ['22:18', 'luke', "Les éclaireurs disent que la patrouille repasse par la ceinture vers 7h."],
+    ['22:19', 'r2d2', "Bip bip-bwiiip."],
+    ['22:19', 'c3po', "R2 précise que la patrouille est passée à 7h04 hier et à 6h58 avant-hier. La moyenne est donc de 7h01, avec un écart de…"],
+    ['22:20', 'han', "On a compris, 3PO."],
+    ['22:31', 'cassian', "Si on veut passer avant la patrouille, c'est 6h au plus tard."],
+    ['22:33', 'han', "6h ?! Personne n'est réveillé à 6h."],
+    ['22:33', 'chewbacca', "Hrrrnnn."],
+    ['22:34', 'han', "Chewie est d'accord avec moi."],
+    ['22:40', 'luke', "Autre sujet : qui a emprunté mon casque de pilote ?"],
+    ['22:41', 'han', "Pas moi."],
+    ['22:52', 'c3po', "Puis-je rappeler qu'il reste douze points à traiter ?"],
+    ['23:15', 'leia', "Je sors de chez Mon Mothma. Elle veut l'heure ce soir."],
+    ['23:17', 'cassian', "Soit 6h, soit on attend que la patrouille soit passée : 9h."],
+    ['23:20', 'han', "9h, ça me va très bien."],
+    ['23:48', 'luke', "À 9h, on traverse la ceinture en plein jour. Les éclaireurs déconseillent."],
+    ['00:12', 'leia', "Ok. Départ à 6h, hangar nord. Je préviens Mon Mothma.", 'key'],
+    ['00:12', 'c3po', "Très bien. Je passe au point 3 : les rations des droïdes."],
+    ['00:13', 'r2d2', "Bwiiip !"],
+    ['00:20', 'chewbacca', "Rrraaarrgh !"],
+    ['00:24', 'han', "Ok pour 8h alors. Bonne nuit tout le monde.", 'trap'],
+    ['00:25', 'luke', "Bonne nuit !"],
+    ['00:31', 'c3po', "Point 4 : faut-il emporter un traducteur supplémentaire ? Je me porte volontaire."],
+    ['00:40', 'cassian', "Les deux caisses seront au hangar à 5h30."],
+    ['00:58', 'luke', "Retrouvé le casque. Il était dans le Faucon. Han ?"],
+    ['01:02', 'han', "Il était sur mon siège."],
+    ['01:15', 'c3po', "Point 5 : la météo sur la route. Les prévisions annoncent…"],
+    ['01:16', 'r2d2', "Bwoop."],
+    ['01:20', 'leia', "Mon Mothma valide. Tout le monde au lit."],
+    ['01:34', 'c3po', "Points 6 à 14 reportés à demain. Je les renverrai depuis le début, pour ceux qui n'auraient pas suivi."],
+  ];
+
+  const NOTES = {
+    key: 'La décision : départ à 6h, hangar nord.',
+    trap: 'Quatre messages plus tard, Han croit encore à 8h. Personne ne corrige.',
+  };
+
+  function initiales(id) { return GENS[id].replace(/[^A-Z0-9]/g, '').slice(0, 2) || GENS[id][0]; }
+
+  function essaieSuivante(img) {
+    const ext = ['png', 'jpg', 'webp'];
+    const i = Number(img.dataset.i || 0) + 1;
+    if (i < ext.length) { img.dataset.i = i; img.src = IMG + img.dataset.id + '.' + ext[i]; }
+    else { img.hidden = true; }
+  }
+
+  function avatar(id) {
+    return `<span class="av">${initiales(id)}<img data-id="${id}" src="${IMG}${id}.png" alt="" onload="this.parentNode.firstChild.remove()" onerror="essaieSuivante(this)"></span>`;
+  }
+
+  const ligne = ([h, id, txt, rep], i, cls, extra = '') =>
+    `<div class="${cls}${rep ? ' ' + cls + '--' + rep : ''}"><span class="n">${i + 1}</span>${avatar(id)}` +
+    `<div><div class="who">${GENS[id]}<time>${h}</time></div><div class="txt">${txt}</div>${extra}</div></div>`;
+
+  // Projection
+  const membres = Object.values(GENS).join(', ');
+  document.querySelectorAll('.members').forEach(el => { el.textContent = membres; });
+  document.getElementById('members').textContent = Object.keys(GENS).length + ' membres';
+
+  document.getElementById('thread').innerHTML = FIL.map((m, i) => {
+    const jour = i > 0 && m[0] < FIL[i - 1][0] ? '<li class="msg"><span class="day">Après minuit</span></li>' : '';
+    return jour + '<li>' + ligne(m, i, 'msg', m[3] ? `<div class="note">${NOTES[m[3]]}</div>` : '') + '</li>';
+  }).join('');
+
+  // Impression : 22 messages en page 1, 18 en page 2 (sans repère visible)
+  const papier = (from, to) => FIL.slice(from, to).map((m, k) => ligne(m.slice(0, 3), from + k, 'p-msg')).join('');
+  document.getElementById('p1').innerHTML = papier(0, 22);
+  document.getElementById('p2').innerHTML = papier(22, 40);
+
+  // Chronomètre
+  let t0 = null, acc = 0, tick = null;
+  const chrono = document.getElementById('chrono'), start = document.getElementById('start');
+  const fmt = ms => { const s = Math.floor(ms / 1000); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+  start.onclick = () => {
+    if (tick) { acc += Date.now() - t0; clearInterval(tick); tick = null; start.textContent = 'Reprendre'; }
+    else { t0 = Date.now(); tick = setInterval(() => { chrono.textContent = fmt(acc + Date.now() - t0); }, 250); start.textContent = 'Arrêter'; }
+  };
+  document.getElementById('reset').onclick = () => {
+    clearInterval(tick); tick = null; acc = 0; chrono.textContent = '00:00'; start.textContent = 'Démarrer';
+  };
+  document.getElementById('reveal').onclick = e => {
+    const on = document.getElementById('proj').classList.toggle('revealed');
+    e.target.textContent = on ? 'Masquer' : 'Révéler';
+  };
+
+  // Bascule écran / papier (l'impression sort toujours la version papier, voir @media print)
+  const mode = document.getElementById('mode');
+  mode.onclick = () => {
+    const papierOn = document.body.classList.toggle('paper');
+    document.body.classList.toggle('screen', !papierOn);
+    mode.textContent = papierOn ? 'Version projection' : 'Version imprimable';
+  };
+</script>
+</body>
+</html>

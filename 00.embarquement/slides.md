@@ -151,6 +151,8 @@ Un sujet hors du cadre ? On le note sur le paperboard. On y revient plus tard.
 
 <span class="kicker">Pratique · tour de table · 7'</span>
 
+<Artefacts :items="[['00-embarquement/fiches-personnage.html', 'Fiches personnage']]" />
+
 # Prenez votre personnage
 
 <p class="lead">Tirez votre personnage, puis dites en <mark>une phrase</mark> ce qu'il apporte à l'équipe.</p>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fiche de l'observateur · À chaud, puis en CNV · Module 09</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 09 · Pratique « À chaud, puis en CNV »
+  2 fiches par feuille A4 (A5 paysage), une par trio : l'observateur change à chaque tour,
+  la fiche passe de main en main. Une ligne par tour.
+-->
+<style>
+  .half { padding: 8mm 12mm 6mm; display: flex; flex-direction: column; gap: 2.2mm; }
+  .half .title { font-size: 14pt; margin: 0; }
+  .obs th { font-size: 7pt; }
+  .obs td { height: 21mm; font-size: 8pt; vertical-align: top; }
+  .obs td.sc { width: 27mm; }
+  .obs .opts { display: flex; flex-direction: column; gap: 1.3mm; color: var(--muted); }
+  .obs .opts span { white-space: nowrap; }
+  .obs .opts .check { width: 3.2mm; height: 3.2mm; }
+  .key { font-size: 8pt; color: var(--muted); }
+  .key b { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Fiche de l'observateur · 2 par feuille, une par trio</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet"><div class="cards cards--2x1" id="p"></div></section>
+<script>
+const opts = list => `<div class="opts">${list.map(o => `<span><i class="check"></i>${o}</span>`).join('')}</div>`;
+const ligne = `<tr>
+  <td class="sc"></td>
+  <td>${opts(['Persécuteur', 'Sauveur', 'Victime'])}</td>
+  <td>${opts(['Persécuteur', 'Sauveur', 'Victime'])}</td>
+  <td>${opts(['oui', 'en partie', 'non'])}<div style="margin-top:1.5mm">Quoi :</div></td>
+  <td>Le mot : <div style="margin:4mm 0 1.5mm"></div>${opts(['vrai sentiment', 'jugement déguisé'])}</td>
+</tr>`;
+const fiche = `
+  <div class="half">
+    <span class="kicker">Module 09 · Freins et inconfort · À chaud, puis en CNV</span>
+    <h1 class="title">Fiche de l'observateur</h1>
+    <table class="grid obs">
+      <thead><tr><th>Tension</th><th>À chaud : rôle de A</th><th>À chaud : rôle de B</th><th>En CNV : B a changé ?</th><th>Le sentiment de A</th></tr></thead>
+      <tbody>${ligne.repeat(3)}</tbody>
+    </table>
+    <div class="key"><b>Repères :</b> le Persécuteur accuse, impose · le Sauveur aide sans qu'on demande, décide à la place · la Victime subit, se plaint.
+      Un <b>jugement déguisé</b> dit ce que l'autre m'aurait fait : ignoré, trahi, rejeté…</div>
+  </div>`;
+document.getElementById('p').innerHTML = fiche + fiche;
+</script>
+</body>
+</html>

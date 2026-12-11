@@ -64,7 +64,7 @@ Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant de
 - **Rendre visible** une information avec le visual management
 - **Prendre la parole** de manière structurée et oser intervenir en réunion
 - **Faciliter** une courte réunion
-- **Donner et recevoir** un feedback factuel (SCI, introduction à la CNV)
+- **Donner et recevoir** un feedback factuel (méthode DESC, introduction à la CNV)
 - **Identifier** vos freins et réagir à une situation d'inconfort
 
 ---
@@ -165,7 +165,43 @@ L'équipage a appris à s'écouter et à se comprendre. Saura-t-il parler, déci
 
 ---
 
-<span class="kicker">Retour sur le Jour 1 · 15'</span>
+<span class="kicker">Énergiseur · en groupe · 5'</span>
+
+# Count to 33
+
+<span class="scene">Avant le briefing, l'équipage calibre l'hyperdrive : tout le monde doit être synchrone</span>
+
+<div class="cols">
+<div>
+
+1. **Debout, en cercle.** On compte de **1 à 33**, un nombre chacun, dans le sens du cercle
+2. Un **multiple de 3** ou un nombre **qui contient un 3** ? On ne le dit pas : on **rugit comme Chewbacca**
+3. Une erreur, une hésitation ? **Tout le monde repart à 1**
+4. **Le 33** : tout l'équipage rugit ensemble
+
+</div>
+<div class="box">
+
+### Entre deux essais
+
+- **30 secondes** pour se mettre d'accord sur une stratégie
+- Trop facile ? Chaque rugissement **inverse le sens** du cercle
+
+</div>
+</div>
+
+<!--
+Nombres à rugir : 3, 6, 9, 12, 13, 15, 18, 21, 23, 24, 27, 30, 31, 32, 33.
+Pas de matériel. Si le groupe dépasse dix personnes, faire deux cercles qui se lancent un défi.
+Laisser échouer deux ou trois fois avant de proposer les 30 secondes de stratégie : c'est là que le groupe se met à communiquer.
+Débrief en une question : qu'est-ce qui vous a aidés à réussir ? (se regarder, garder le rythme, s'écouter, avoir une règle claire visible de tous). Faire le lien avec le Jour 1 (l'écoute) et avec le module qui commence (rendre visible).
+-->
+
+---
+
+<span class="kicker">Retour sur le Jour 1 · 10'</span>
+
+<Artefacts :items="[['jour-2/cartes-tweet.html', 'Cartes tweet']]" />
 
 # 1-2-Tweet : qu'est-ce que la veille a changé ?
 

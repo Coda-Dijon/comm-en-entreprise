@@ -1,12 +1,29 @@
 ---
 layout: section
-number: 5
+number: 6
 part: Prendre la parole
 ---
 
 # Prendre <mark>la parole</mark>
 
 Scène du compte rendu au conseil de la Rébellion · 60 minutes.
+
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre VI" title="Devant le conseil">
+
+La carte est prête. Le conseil de la Rébellion attend un compte rendu de deux minutes, pas une de plus.
+
+Luke a trouvé une route plus sûre par la ceinture d'astéroïdes. Il le sait depuis le conseil de guerre, mais il n'a jamais osé le dire.
+
+Cassian le pousse vers l'estrade. Aujourd'hui, Luke doit trouver sa première phrase.
+
+</OpeningCrawl>
 
 ---
 

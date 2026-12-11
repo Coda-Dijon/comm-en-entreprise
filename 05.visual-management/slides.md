@@ -1,6 +1,6 @@
 ---
 layout: section
-number: 4
+number: 5
 part: Visual management
 ---
 
@@ -8,18 +8,38 @@ part: Visual management
 
 Scène de la carte de la galaxie · 60 minutes.
 
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre V" title="La carte de la galaxie">
+
+Premier matin sur la base. Une décision a été prise cette nuit : le convoi part à 6h. Elle se cache quelque part dans un fil de quarante messages.
+
+Lando ne l'a jamais vue. Han jure qu'on avait dit 8h. C-3PO propose de relire les quarante messages, dans l'ordre, à voix haute.
+
+Leia tranche : désormais, tout ce qui compte sera visible, sur une carte, aux yeux de tous.
+
+</OpeningCrawl>
+
 ---
 
 <span class="kicker">Connexion · en groupe · 10'</span>
 
 # Où est la décision ?
 
+<span class="scene">Le départ à 6h a été décidé cette nuit, quelque part dans le fil du comlink</span>
+
 <p class="lead">Combien de temps faut-il pour retrouver <mark>une décision</mark> dans un fil de <mark>40 messages</mark> ?</p>
 
 Chronométrez-vous sur le fil affiché.
 
 <!--
-Préparer un vrai fil de 40 messages, fictif ou anonymisé, avec une décision noyée au milieu.
+Préparer un vrai fil de 40 messages, fictif ou anonymisé, avec une décision noyée au milieu (artefact à créer : voir ARTEFACTS.md).
+Dans l'histoire : la décision « départ à 6h » est au message 27, Lando n'y est pas mentionné, et Han parle encore de 8h au message 31.
 -->
 
 ---

@@ -1,12 +1,29 @@
 ---
 layout: section
-number: 7
+number: 8
 part: Feedback
 ---
 
 # Donner et recevoir <mark>du feedback</mark>
 
 Scène du débriefing après un combat · 50 minutes.
+
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre VIII" title="Après le combat">
+
+Le convoi d'essai est tombé sur une patrouille. Tout le monde est rentré, mais de justesse.
+
+Dans le hangar, Han explose : « Luke, tu nous as encore fait perdre du temps ! » Luke baisse les yeux. C-3PO compte les impacts sur la coque.
+
+Avant le départ définitif, l'équipage doit se dire les choses, sans se blesser.
+
+</OpeningCrawl>
 
 ---
 

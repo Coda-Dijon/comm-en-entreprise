@@ -60,6 +60,7 @@ Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant de
 - **Expliquer** ce qui se joue dans un échange : émetteur, récepteur, quatre oreilles, niveaux d'écoute
 - **Choisir** le canal adapté à un message selon l'urgence, la complexité et le besoin de trace
 - **Adapter** votre message à votre interlocuteur : hiérarchie, client, collègue
+- **Reconnaître** les six types de la Process Com et parler à chacun sur son canal
 - **Rendre visible** une information avec le visual management
 - **Prendre la parole** de manière structurée et oser intervenir en réunion
 - **Faciliter** une courte réunion
@@ -83,6 +84,7 @@ Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant de
 | 01 | Fondamentaux de la communication | 9h50–10h45 |
 | 02 | Types de communication          | 11h00–12h00 |
 | 03 | Adapter sa communication        | 13h30–15h00 |
+| 04 | Process Com                     | 15h15–16h30 |
 
 </div>
 <div>
@@ -91,12 +93,12 @@ Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant de
 
 | #  | Module                          | Horaire     |
 |----|---------------------------------|-------------|
-| 04 | Visual management               | 9h45–10h45  |
-| 05 | Prendre la parole               | 11h00–12h00 |
-| 06 | Facilitation                    | 13h30–14h20 |
-| 07 | Feedback                        | 14h20–15h10 |
-| 08 | Freins et situations d'inconfort | 15h25–16h15 |
-| 09 | Clôture et évaluation           | 16h15–17h00 |
+| 05 | Visual management               | 9h45–10h45  |
+| 06 | Prendre la parole               | 11h00–12h00 |
+| 07 | Facilitation                    | 13h30–14h20 |
+| 08 | Feedback                        | 14h20–15h10 |
+| 09 | Freins et situations d'inconfort | 15h25–16h15 |
+| 10 | Clôture et évaluation           | 16h15–17h00 |
 
 </div>
 </div>
@@ -132,6 +134,10 @@ src: ./03.adapter-sa-communication/slides.md
 ---
 
 ---
+src: ./04.process-com/slides.md
+---
+
+---
 layout: statement
 eyebrow: Jour 2
 part: Retour sur le Jour 1
@@ -140,6 +146,22 @@ part: Retour sur le Jour 1
 # Parler, décider, <mark>donner et recevoir</mark>
 
 L'équipe arrive à la base.
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Épisode II" title="La base cachée">
+
+Après une nuit en hyperespace, l'équipage atteint enfin la base cachée. Les informations sont arrivées intactes. Il faut maintenant décider de l'opération finale.
+
+Sur la base, tout s'accélère : les messages s'empilent, le conseil attend un compte rendu, et Mon Mothma a engagé une escorte au caractère difficile, Boba Fett.
+
+L'équipage a appris à s'écouter et à se comprendre. Saura-t-il parler, décider et traverser les tensions ensemble ?
+
+</OpeningCrawl>
 
 ---
 
@@ -173,25 +195,25 @@ Garder les tweets affichés : on les relit à la clôture.
 -->
 
 ---
-src: ./04.visual-management/slides.md
+src: ./05.visual-management/slides.md
 ---
 
 ---
-src: ./05.prendre-la-parole/slides.md
+src: ./06.prendre-la-parole/slides.md
 ---
 
 ---
-src: ./06.facilitation/slides.md
+src: ./07.facilitation/slides.md
 ---
 
 ---
-src: ./07.feedback/slides.md
+src: ./08.feedback/slides.md
 ---
 
 ---
-src: ./08.freins-et-inconfort/slides.md
+src: ./09.freins-et-inconfort/slides.md
 ---
 
 ---
-src: ./09.cloture-et-evaluation/slides.md
+src: ./10.cloture-et-evaluation/slides.md
 ---

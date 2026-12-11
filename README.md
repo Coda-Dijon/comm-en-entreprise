@@ -2,16 +2,19 @@
 
 ![Couverture du deck : « La mission rebelle », titre jaune façon logo de film et deux sabres lasers croisés](docs/cover.png)
 
-Formation de deux jours (10h) sur la communication en entreprise, avec un fil rouge dans l'univers Star Wars.
+Formation de deux jours (11h15) sur la communication en entreprise, avec un fil rouge dans l'univers Star Wars.
 
 ## Contenu du dépôt
 
 | Fichier ou dossier          | Contenu                                                    |
 |-----------------------------|------------------------------------------------------------|
-| `plan-cours-star-wars.md`   | Plan détaillé du cours, avec les points à creuser          |
 | `concepts.md`               | Glossaire des concepts et des formats d'animation          |
 | `slides.md`                 | Deck Slidev : couverture, programme, puis import des parties |
-| `00.embarquement/` … `09.cloture-et-evaluation/` | Slides de chaque module (`slides.md`) |
+| `00.embarquement/` … `10.cloture-et-evaluation/` | Slides de chaque module (`slides.md`), dont `04.process-com/` |
+| `HISTOIRE.md`               | L'histoire globale : chapitres, arcs des personnages, points à valider |
+| `ARTEFACTS.md`              | Check-list du matériel à préparer pour les activités |
+| `artefacts/`                | Matériel prêt à imprimer (fiche sentiments et besoins) |
+| `process-comm/`             | Support Process Com d'origine et fiches à imprimer |
 | `components/`               | Illustrations, logo, texte déroulant et sabres lasers (composants Vue en SVG et CSS) |
 | `theme/`, `setup/`          | Thème Signal, repris du cours 50 nuances de T.D.D          |
 | `styles/`                   | Habillage galaxie et compléments de style propres à ce cours |
@@ -45,13 +48,13 @@ Chaque push sur `main` (ou un lancement manuel depuis l'onglet Actions) construi
 
 À faire une fois dans le dépôt : *Settings → Pages → Build and deployment → Source : GitHub Actions*.
 
-La musique d'ouverture n'est pas publiée, puisque le fichier audio n'est pas versionné.
+La musique d'ouverture (`public/audio/opening.mp3`) est versionnée, donc publiée avec le site : vérifiez que vous avez le droit de la diffuser publiquement.
 
 ## Musique d'ouverture
 
-Les trois premières slides (couverture, « Il y a bien longtemps… », texte déroulant) peuvent jouer une musique. Elle s'arrête en fondu dès qu'on passe à la slide suivante.
+La couverture, « Il y a bien longtemps… » et chaque texte déroulant (l'ouverture, puis l'intro de chaque chapitre) jouent une musique. Elle s'arrête en fondu dès qu'on passe à une autre slide, et repart du début au chapitre suivant.
 
-Le fichier n'est pas fourni, pour des raisons de droits d'auteur. Déposez votre propre piste sous `public/audio/opening.mp3`, par exemple un morceau acheté ou une musique libre de droits. Ce fichier est ignoré par git.
+La piste est `public/audio/opening.mp3`. Pour en changer, remplacez ce fichier. Sans fichier, rien ne se passe.
 
 - Le navigateur bloque le son tant qu'on n'a pas interagi avec la page : la musique démarre au premier clic ou à la première touche.
 - Pour la jouer dès la couverture, cliquez une fois sur la slide avant de commencer.

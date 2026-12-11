@@ -1,6 +1,6 @@
 # Communication en entreprise : concepts abordés
 
-Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le plan (`plan-cours-star-wars.md`).
+Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le deck.
 
 ## Concepts
 
@@ -20,6 +20,10 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le plan 
 | Règle des 7-38-55 (Mehrabian) | M2 · Types de communication | Dans l'expression d'un sentiment, quand les mots et l'attitude se contredisent, l'impression viendrait à 7 % des mots, 38 % de la voix et 55 % du visage. Elle est souvent généralisée à tort à toute communication. |
 | Profil de l'interlocuteur | M3 · Adapter sa communication | Ce qu'attend la personne en face : une décision claire (hiérarchie), la valeur et les risques (client), une construction commune (pair). |
 | Adaptation de la communication | M3 · Adapter sa communication | Choisir son entrée en matière, son niveau de détail et sa structure selon l'interlocuteur, sans changer le fond du message. |
+| Process Com (Process Communication Model) | Process Com | Modèle de Taibi Kahler : chacun a six types de personnalité, empilés comme les étages d'un immeuble. La base ne change pas ; la phase est l'étage qu'on vit en ce moment. À utiliser comme grille de lecture, jamais comme étiquette. |
+| Les six types | Process Com | Analyseur (pensées), Persévérant (opinions), Empathique (émotions), Imagineur (imagination), Énergiseur (réactions), Promoteur (action). Chacun a sa façon de percevoir le monde et ses besoins psychologiques. |
+| Les quatre canaux de la Process Com | Process Com | Nourricier, interrogatif, ludique, directif. Il y a communication quand l'offre et l'acceptation se font sur le même canal. Dans le doute, l'interrogatif fonctionne avec tous. |
+| Comportement sous stress | Process Com | Quand ses besoins ne sont pas nourris, chacun montre d'abord un signal (1er degré), puis un masque (2e degré) : surcontrôle, croisade, erreurs, retrait, reproches, manipulation. |
 | Visual management | Visual management | Rendre l'information visible et partagée (cartes, tableaux, post-its) pour que l'équipe comprenne d'un coup d'œil l'état d'un travail et les décisions prises. |
 | Grammaire visuelle | Visual management | Opérations de base pour structurer une idée visuellement : utiliser une métaphore, ordonner, délimiter, relier, grouper, cartographier. |
 | Règle « une idée par post-it » | Visual management | Écrire une seule idée par post-it, en capitales et lisible de loin, pour pouvoir trier, déplacer et regrouper les idées facilement. |
@@ -41,6 +45,9 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le plan 
 | Recevoir un feedback | Feedback | Ne pas réagir tout de suite, reformuler pour vérifier qu'on a compris, poser des questions pour obtenir des exemples. |
 | Freins à la communication | Freins et inconfort | Obstacles qui empêchent de bien communiquer : internes (peur, doute, émotions), externes (temps, environnement, outils) ou relationnels (tensions, hiérarchie, confiance). |
 | Situations difficiles | Freins et inconfort | Quatre cas typiques, avec un geste de réponse pour chacun : émotions fortes, monopolisation de la parole, conflit, manque de confiance. |
+| Triangle dramatique (Karpman) | Freins et inconfort | Trois rôles qu'on prend sans s'en rendre compte dans un conflit : Persécuteur, Sauveur, Victime. Les rôles tournent, et le conflit s'entretient. |
+| Triangle des gagnants (Choy) | Freins et inconfort | La sortie du triangle dramatique : le Persécuteur devient assertif, le Sauveur attentionné, la Victime vulnérable, c'est-à-dire capable de dire ce qu'elle ressent et ce dont elle a besoin. |
+| Sentiments et besoins | Feedback, Freins et inconfort | Le vocabulaire de la CNV. Un vrai sentiment décrit ce que je vis ; « ignoré » ou « trahi » sont des jugements déguisés. Un besoin est universel et ne dépend d'aucune personne précise. |
 | « Je vois, j'entends, je propose » | Freins et inconfort | Formule pour reprendre la main dans un échange tendu : décrire ce qu'on observe, reformuler ce qu'on entend, puis proposer une suite. |
 | Échelle de progression | Clôture | Question d'échelle issue de l'approche orientée solutions : se situer de 1 à 10, puis chercher le petit pas concret qui ferait gagner un point. |
 
@@ -54,6 +61,9 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le plan 
 | Message du vent | M1 · Fondamentaux | Variante du téléphone sans fil : un message murmuré de personne en personne qui se déforme en chemin. |
 | Specifier and Artist | M2 · Types de communication | Chaîne alternant dessin et mot écrit en temps limité. Chacun ne voit que l'étape précédente, et on compare à la fin le mot de départ et le mot d'arrivée. |
 | Jeu de rôle avec observateur | M3 · Adapter sa communication | Deux personnes jouent une situation pendant qu'une troisième observe avec une grille, puis les rôles tournent. |
+| Parle-moi de ton rêve | Process Com | Interview en binôme : l'un raconte son rêve et comment il compte s'y mettre, l'autre note ses mots exacts. Après les concepts, on relit les notes pour faire une hypothèse sur le type prédominant. |
+| La maison des autres | Process Com | En sous-groupe de personnes qui se connaissent, chacun dessine l'immeuble Process Com des autres à partir d'indices observés dans la vraie vie, puis chacun réagit à ce que le groupe voit de lui. |
 | 1-2-Tweet | Retour J1 et M4 | Résumer une idée en un message très court, au format d'un tweet. |
 | Daily Stand-up from hell | Facilitation | Jeu où chaque participant joue en secret un comportement dysfonctionnel pendant un point d'équipe. Les observateurs doivent deviner les comportements. |
 | Troïka (Troika Consulting) | Freins et inconfort | Format des Liberating Structures : une personne expose un problème, deux autres la conseillent pendant qu'elle les écoute dos tourné, puis on échange. |
+| À chaud, puis en CNV | Freins et inconfort | Une même scène de tension jouée deux fois : d'abord spontanément, puis en Observation · Sentiment · Besoin · Demande. L'observateur compare les deux réponses. |

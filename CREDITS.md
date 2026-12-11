@@ -13,11 +13,21 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 | `IllusWerber.vue` | Citation (module 01) | Bernard Werber, *L'Encyclopédie du savoir relatif et absolu* (1993) |
 | `IllusShannon.vue` | Le modèle émetteur-récepteur (01) | Claude Shannon et Warren Weaver, *The Mathematical Theory of Communication* (1948-1949). La boucle de feedback est un ajout |
 | `IllusFourSides.vue` | Le carré de la communication (01) | Friedemann Schulz von Thun, *Miteinander reden* (1981) |
-| `IllusKanban.vue` | Rendre visible (04) | Tableau kanban, pratique courante |
-| `IllusPostIts.vue` | Une idée par post-it (04) | Pratique courante d'atelier |
-| `IllusSpeakUp.vue` | Oser intervenir (05) | Illustration originale |
-| `IllusDaily.vue` | Un daily, normalement (06) | Ken Schwaber et Jeff Sutherland, *The Scrum Guide* (2020) |
-| `IllusOsbd.vue` | La Communication Non Violente (07) | Marshall B. Rosenberg, *Les mots sont des fenêtres (ou bien ce sont des murs)* : le « bonhomme OSBD » |
+| `IllusKanban.vue` | Rendre visible (05) | Tableau kanban, pratique courante |
+| `IllusPostIts.vue` | Une idée par post-it (05) | Pratique courante d'atelier |
+| `IllusSpeakUp.vue` | Oser intervenir (06) | Illustration originale |
+| `IllusDaily.vue` | Un daily, normalement (07) | Ken Schwaber et Jeff Sutherland, *The Scrum Guide* (2020) |
+| `IllusOsbd.vue` | La Communication Non Violente (08) | Marshall B. Rosenberg, *Les mots sont des fenêtres (ou bien ce sont des murs)* : le « bonhomme OSBD » |
+| `IllusCondo.vue` | Un immeuble à six étages (04) | Taibi Kahler, Process Communication Model : l'immeuble de personnalité |
+| `IllusQuadrant.vue` | Les six pilotes sur deux axes (04) | Quadrant Process Com de `process-comm/print/quadrant-pcm.pdf`, avec l'équipage à la place des photos |
+| `IllusKarpman.vue` | Le triangle dramatique (09) | Stephen B. Karpman, « Fairy Tales and Script Drama Analysis », *Transactional Analysis Bulletin* (1968) |
+
+## Modèles et contenus
+
+- **Process Com** : Taibi Kahler, Process Communication Model (Kahler Communications). Contenu du module 04 adapté du support `process-comm/process-comm.pptx` et des fiches `process-comm/print/` (modèle, six types, quadrant). Les photos de personnes réelles de ces supports ne sont pas reprises dans le deck publié. Process Communication Model est une marque déposée.
+- **Triangle des gagnants** : Acey Choy, « The Winner's Triangle », *Transactional Analysis Journal* (1990).
+- **Sentiments et besoins** : d'après Marshall B. Rosenberg et les listes du Center for Nonviolent Communication (`artefacts/sentiments-besoins.md`).
+- **Test en ligne** : <https://owlnext-fr.github.io/process-gomme/>, lien externe proposé en conclusion du module 04.
 
 ## Habillage
 

@@ -8,6 +8,23 @@ part: Fondamentaux
 
 Scène du conseil de guerre · 55 minutes.
 
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre I" title="Le conseil de guerre">
+
+Avant le départ, Leia réunit l'équipage dans un avant-poste oublié. Les espions de l'Empire écoutent les ondes : l'ordre de départ passera de bouche à oreille.
+
+Mais l'ordre arrive déformé. Han a entendu 8h, C-3PO s'est perdu dans les détails, et Lando se demande pourquoi le message dit « sans Lando ».
+
+Luke, lui, a senti l'inquiétude de Leia. Il n'a rien dit… Avant de partir, l'équipage doit apprendre à s'écouter.
+
+</OpeningCrawl>
+
 ---
 
 <span class="kicker">Connexion · en ligne · 5'</span>

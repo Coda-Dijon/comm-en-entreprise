@@ -1,7 +1,7 @@
 <!--
   Musique d'ouverture : joue sur les slides dont le frontmatter porte `music: true`,
-  puis s'éteint en fondu dès qu'on en sort. Le fichier n'est pas fourni (droits d'auteur) :
-  déposez-le dans public/audio/opening.mp3. Sans fichier, rien ne se passe.
+  puis s'éteint en fondu dès qu'on en sort. Piste : public/audio/opening.mp3.
+  Sans fichier, rien ne se passe.
   Ni à l'export, ni dans la vue présentateur (pour ne pas jouer deux fois).
 -->
 <script setup lang="ts">

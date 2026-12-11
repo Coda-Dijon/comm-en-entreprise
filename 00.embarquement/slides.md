@@ -45,6 +45,7 @@ L'équipe arrive, cartographie la mission, rend compte au conseil, décide de la
 | **La Pragmatique**     | Cassian Andor     | Va à l'essentiel, refuse le flou                  |
 | **Le Voyageur discret** | Luke Skywalker   | Réfléchit, doute, n'ose pas trancher en public    |
 | **Le Messager**        | Lando Calrissian  | Sociable, négocie, fait le lien avec l'extérieur  |
+| **Le Cœur**            | Chewbacca         | Veille sur chacun, sent quand l'ambiance se tend  |
 
 ---
 
@@ -158,7 +159,8 @@ Un sujet hors du cadre ? On le note sur le paperboard. On y revient plus tard.
 
 <!--
 Mode d'attribution : tirage au sort, choix libre ou contre-emploi.
-Au-delà de 6 participants, doubler les personnages ou ajouter des seconds rôles (Chewbacca, Jyn Erso, K-2SO).
+Au-delà de 7 participants, doubler les personnages ou ajouter des seconds rôles (Jyn Erso, K-2SO).
+Chaque personnage a un arc sur les deux jours : voir HISTOIRE.md.
 -->
 
 ---

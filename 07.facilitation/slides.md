@@ -1,12 +1,29 @@
 ---
 layout: section
-number: 6
+number: 7
 part: Facilitation
 ---
 
 # <mark>Facilitation</mark>
 
 Scène du conseil divisé entre deux routes · 50 minutes.
+
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre VII" title="Deux routes">
+
+Grâce à Luke, le conseil hésite maintenant entre deux routes. Le premier briefing de l'escadron tourne au désastre : personne n'écoute, tout le monde décide.
+
+Maître Yoda, de passage sur la base, observe en silence. Puis il glisse à Leia : « Le chemin, tu ne choisis pas. Le chemin, ils trouvent. »
+
+Leia, qui décide toujours vite, va devoir guider le groupe au lieu de trancher pour lui.
+
+</OpeningCrawl>
 
 ---
 

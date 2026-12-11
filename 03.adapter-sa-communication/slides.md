@@ -8,6 +8,23 @@ part: Adapter sa communication
 
 Scène de Mon Mothma qui change le plan la veille du départ · 90 minutes.
 
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre III" title="Le plan change">
+
+Au hangar nord, un hologramme s'allume : Mon Mothma veut changer d'itinéraire, la veille du départ. Le négociant de Mos Eisley, qui finance la cargaison, menace de se retirer.
+
+Leia connaît ses principes par cœur. Mais face à la hiérarchie et au client, ils ne suffisent plus.
+
+Pour convaincre, elle devra commencer par ce que l'autre a besoin d'entendre.
+
+</OpeningCrawl>
+
 ---
 
 <span class="kicker">Connexion · tour de table · 10'</span>

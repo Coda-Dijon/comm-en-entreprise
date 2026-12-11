@@ -8,6 +8,23 @@ part: Types de communication
 
 Scène des messages à transmettre · 60 minutes.
 
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre II" title="Le hangar nord">
+
+Le voyage commence. À mi-chemin, une patrouille impériale bloque la route : le point de rendez-vous doit changer, et vite.
+
+R2-D2 envoie ses messages, Cassian court de vaisseau en vaisseau, Han allume les signaux… et chacun reçoit une version différente du nouveau plan.
+
+Une fois de plus, personne n'a prévenu Lando. Quel canal aurait permis de prévenir tout l'équipage ?
+
+</OpeningCrawl>
+
 ---
 
 <span class="kicker">Connexion · par 6 · 15'</span>
@@ -159,33 +176,64 @@ La réponse arrive plus tard. **Pas de boucle de retour** immédiate.
 
 ---
 
-<span class="kicker">Pratique · en équipes · 20'</span>
+<span class="kicker">Pratique · en escouades · 20'</span>
 
-# Une demande, quatre canaux
+# Opération Hangar Nord
 
 <span class="scene">Une patrouille impériale bloque la route : il faut changer de point de rendez-vous</span>
+
+> « Le rendez-vous de demain est déplacé au **hangar nord**, à **6h** au lieu de 8h. Prévenez **toute l'équipe** et **confirmez**. »
+
+<div class="grid-4 channels">
+<div class="card" data-saber="green"><h3>R2-D2 · écrit</h3><p>Un post-it, <strong>15 mots maximum</strong>. Il est déposé sans un mot&nbsp;: aucune question possible.</p></div>
+<div class="card"><h3>Le messager · oral</h3><p>Lu <strong>une fois</strong> pendant 30&nbsp;s, puis rangé. Répété de bouche à oreille par <strong>2 relais</strong>.</p></div>
+<div class="card" data-saber="red"><h3>Signal lumineux</h3><p><strong>Aucun mot</strong>, ni écrit ni oral&nbsp;: gestes, sons, lampe de téléphone. 30 secondes.</p></div>
+<div class="card" data-saber="purple"><h3>Holo-message</h3><p>Un dessin sur une feuille A4. <strong>Lettres et chiffres interdits.</strong></p></div>
+</div>
+
+<p class="lead">Chaque escouade tire <mark>une carte canal</mark> : elle envoie le message avec ce canal, et en reçoit un autre.</p>
+
+<!--
+Préparer 4 cartes canal (une par escouade) et le message imprimé, à ne donner qu'aux émetteurs.
+Le message contient 4 informations à faire passer : le lieu, l'heure, les destinataires, l'action attendue (confirmer). C'est ce qu'on comptera au score.
+Contraintes à faire respecter strictement, c'est ce qui rend le jeu drôle : le messager n'a pas le droit de relire, le holo-message ne contient aucun chiffre (il faut inventer comment dessiner « 6h »).
+-->
+
+---
+
+<span class="kicker">Pratique · déroulé et score</span>
+
+# Comment on joue
 
 <div class="cols">
 <div>
 
-> « Le rendez-vous de demain est déplacé au hangar nord, à 6h au lieu de 8h. Prévenez toute l'équipe et confirmez. »
-
-1. Chaque équipe reçoit **un canal** et transmet la demande
-2. Les autres équipes reçoivent et exécutent
-3. Le groupe évalue la **clarté** de chaque canal
+1. **Briefing (2')** : chaque escouade tire sa carte canal
+2. **Préparation (3')** : elle prépare son message en secret
+3. **Transmission (3')** : A envoie à B, B à C, C à D, D à A
+4. **Réception (2')** : chaque escouade remplit sa **fiche** : Où ? Quand ? Qui ? Que faire ?
+5. **Révélation (4')** : on lit le vrai message, on compte les points
+6. **Débrief (6')** : quel canal a le mieux tenu, et pourquoi ?
 
 </div>
 <div class="box">
 
-### Critères d'évaluation
+### Le score de l'escouade émettrice
 
-- Le message est-il **arrivé entier** ?
-- Est-il **compris** sans question ?
-- Laisse-t-il une **trace** ?
-- A-t-il été **rapide** ?
+- **+1** par information bien reçue (4 au maximum)
+- **+1** si la confirmation lui revient, **par le même canal**
+- **+1** pour le message arrivé le plus vite
+- **−1** par information inventée par les receveurs
 
 </div>
 </div>
+
+<!--
+Débrief à partir des critères : le message est-il arrivé entier ? compris sans question ? laisse-t-il une trace ? a-t-il été rapide ?
+Points à faire émerger : R2-D2 laisse une trace mais perd la nuance ; le messager déforme à chaque relais ; le signal est rapide mais ne porte pas d'heure précise ; le holo-message montre le lieu mais l'heure reste à interpréter.
+La confirmation « par le même canal » rend visible la boucle de retour absente du schéma de Shannon (module 1).
+Faire noter les observations : elles servent à remplir la grille « quel canal pour quel message » de la slide suivante.
+-->
 
 ---
 

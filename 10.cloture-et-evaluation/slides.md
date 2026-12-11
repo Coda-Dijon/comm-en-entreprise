@@ -1,12 +1,46 @@
 ---
 layout: section
-number: 9
+number: 10
 part: Clôture
 ---
 
-# Arrivée <mark>à la base</mark>
+# Le grand <mark>départ</mark>
 
 Clôture et évaluation · 45 minutes.
+
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre X" title="Le grand départ">
+
+À l'aube, le convoi quitte la base. Tout le monde connaît le plan : il est sur la carte, et Lando l'a confirmé lui-même.
+
+Luke a parlé devant le conseil. Han a dit ce qu'il ressentait sans accuser. Leia a laissé le groupe choisir sa route. Même C-3PO a tout résumé en trois points.
+
+La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans votre propre équipe ?
+
+</OpeningCrawl>
+
+---
+
+<span class="kicker">Le fil rouge</span>
+
+# L'équipage, deux jours plus tard
+
+<div class="grid-4 arcs">
+<div class="card" data-pcm="imagineur"><h3>Luke</h3><p>Il se taisait au conseil de guerre. Il a présenté sa route au conseil de la Rébellion.</p></div>
+<div class="card" data-pcm="energiseur"><h3>Han</h3><p>Il accusait Luke. Il lui a dit ce qu'il ressentait, et ce dont il avait besoin.</p></div>
+<div class="card" data-pcm="perseverant"><h3>Leia</h3><p>Elle décidait seule, et protégeait sans le dire. Elle a laissé le groupe choisir sa route.</p></div>
+<div class="card" data-pcm="promoteur"><h3>Lando</h3><p>Toujours tenu à l'écart. Il a posé sa question en CNV, et il a confirmé le départ.</p></div>
+<div class="card" data-pcm="analyseur"><h3>C-3PO</h3><p>Ses briefings duraient vingt minutes. Il résume désormais en trois points.</p></div>
+<div class="card" data-pcm="empathique"><h3>Chewbacca</h3><p>Il sentait les tensions sans pouvoir les dire. Il a appris à les nommer.</p></div>
+<div class="card"><h3>Cassian</h3><p>Il refusait le flou. Il a rendu la mission visible sur une carte.</p></div>
+<div class="card is-key"><h3>Et vous ?</h3><p>Quel personnage avez-vous vu évoluer… chez vous ?</p></div>
+</div>
 
 ---
 

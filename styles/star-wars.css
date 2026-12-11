@@ -21,6 +21,13 @@ html:root .gc-dark {
   --saber-purple: #B455FF;
   --saber-red: #FF2B2B;
   --saber-yellow: #FFE81F;
+  /* Les six types de la Process Com, couleurs d'usage du modèle */
+  --pcm-analyseur: #2FB8FF;
+  --pcm-perseverant: #B455FF;
+  --pcm-empathique: #FF8A2B;
+  --pcm-imagineur: #C9A27E;
+  --pcm-energiseur: #FFE81F;
+  --pcm-promoteur: #FF2B2B;
   --font: 'Exo 2 Variable', sans-serif;
   --title: 'Orbitron Variable', sans-serif;
 }
@@ -425,3 +432,68 @@ html:root .gc-dark {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* Process Com : une carte par type, colorée comme son étage */
+.card[data-pcm] {
+  border-top: 4px solid var(--pcm);
+  box-shadow: 0 -4px 14px -4px var(--pcm);
+}
+.card[data-pcm] h3 { color: var(--pcm); }
+[data-pcm='analyseur'] { --pcm: var(--pcm-analyseur); }
+[data-pcm='perseverant'] { --pcm: var(--pcm-perseverant); }
+[data-pcm='empathique'] { --pcm: var(--pcm-empathique); }
+[data-pcm='imagineur'] { --pcm: var(--pcm-imagineur); }
+[data-pcm='energiseur'] { --pcm: var(--pcm-energiseur); }
+[data-pcm='promoteur'] { --pcm: var(--pcm-promoteur); }
+.pcm-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--pcm);
+  box-shadow: 0 0 8px var(--pcm);
+}
+.card .pcm-meta {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.pcm-table td, .pcm-table th { font-size: 16px; }
+.pcm-table td:first-child { white-space: nowrap; }
+.box--accent .test-link a { color: var(--onhl); }
+
+/* Lien vers un test en ligne */
+.test-link {
+  font-family: var(--mono);
+  font-size: 20px;
+  color: var(--accent);
+  word-break: break-all;
+}
+
+/* Cartes sentiments et besoins (CNV) */
+.words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 4px 0 0;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.words span::after { content: ' ·'; color: var(--muted); }
+.words span:last-child::after { content: ''; }
+.words--false span { text-decoration: line-through; text-decoration-color: var(--sith); }
+
+/* Process Com : une slide par type */
+.pcm-word { color: var(--pcm); text-shadow: 0 0 14px var(--pcm); }
+.pcm-type { grid-template-columns: 1.6fr 1fr; align-items: start; }
+.slidev-layout .pcm-quote {
+  margin-top: 22px;
+  color: var(--pcm);
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+.pcm-pilot { gap: 10px; }

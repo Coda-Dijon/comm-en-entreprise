@@ -1,0 +1,427 @@
+---
+layout: section
+number: 4
+part: Process Com
+---
+
+# Process <mark>Com</mark>
+
+Scène de la nuit en hyperespace · 75 minutes.
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Chapitre IV" title="Six pilotes, six langues">
+
+Le plan est enfin validé. Le cargo file vers la base cachée, mais la nuit en hyperespace est longue, et l'équipage se dispute pour un rien.
+
+Han plaisante, C-3PO calcule des probabilités, Luke rêve devant le hublot. Lando promet que tout ira bien, Leia rappelle les principes de la Rébellion, Chewbacca s'inquiète pour tout le monde.
+
+Ils disent les mêmes mots, mais ils n'entendent pas la même chose. Pour arriver ensemble, chacun devra apprendre la langue des autres…
+
+</OpeningCrawl>
+
+---
+
+<span class="kicker">Connexion · en binômes · 10'</span>
+
+# Parle-moi de ton rêve
+
+<span class="scene">Nuit en hyperespace : chacun raconte ce qu'il fera quand la guerre sera finie</span>
+
+<div class="cols">
+<div>
+
+1. **A raconte (4')** : « Quel est ton rêve ? Comment comptes-tu te mettre **en action** pour l'atteindre ? »
+2. **B écoute et note les mots exacts** : pas un résumé, ses expressions à lui
+3. **On inverse (4')**
+4. **Gardez vos notes** : elles serviront juste après les concepts
+
+</div>
+<div class="box">
+
+### Ce que B note
+
+- Les mots qui **reviennent**
+- Comment il parle de l'action : un **plan**, des **valeurs**, une **envie**, un **défi**, **les autres**, une **image**
+- Ce qui semble lui **donner de l'énergie**
+
+</div>
+</div>
+
+<!--
+Ne pas annoncer tout de suite à quoi serviront les notes : on veut un vocabulaire spontané.
+Le rêve peut être professionnel ou personnel, grand ou petit. Chacun garde la main sur ce qu'il raconte.
+Le formateur peut lancer l'exemple : « Mon rêve, c'est d'ouvrir une école de pilotage sur Tatooine. Premièrement… »
+-->
+
+---
+
+<span class="kicker">Concepts · Taibi Kahler</span>
+
+# Un immeuble à six étages
+
+<div class="cols cols--wide-right">
+<div>
+
+- **Six types** en chacun de nous, tous avec de la valeur
+- **La base** : présente dès la naissance, elle ne change pas
+- **L'ordre des étages** se fixe vers 7 ans
+- **La phase** : l'étage qu'on vit en ce moment, avec ses besoins
+- Plus c'est **haut**, plus c'est **difficile à solliciter**
+- Sous stress, on **descend** : driver, puis 2e et 3e degré
+
+</div>
+<IllusCondo />
+</div>
+
+<p class="source">D'après Taibi Kahler, Process Communication Model (années 1970)</p>
+
+<!--
+Une grille de lecture, pas une étiquette : comme pour les personnages, on parle de comportements.
+Prudence : la Process Com est un modèle commercial, utile pour se parler, mais peu étudié scientifiquement. On s'en sert pour adapter sa communication, jamais pour classer quelqu'un.
+Le schéma montre un exemple : Leia, base Persévérant, phase Analyseur (l'ascenseur). La longueur des barres est l'énergie disponible à chaque étage.
+La phase peut changer au cours de la vie, la base jamais. Le driver est un signal fugace ; le 2e degré apparaît quand les besoins de la phase restent sans réponse ; le 3e degré relève du soin, pas de l'équipe.
+-->
+
+---
+
+<span class="kicker">Concepts</span>
+
+# Les six pilotes sur deux axes
+
+<IllusQuadrant />
+
+<p class="source">Pourcentages : répartition des bases selon Taibi Kahler</p>
+
+<!--
+Lire le quadrant par axe : à gauche, l'énergie vient de la relation ; à droite, de la tâche. En haut, la motivation est interne ; en bas, elle vient de l'extérieur.
+Les côtés disent comment chacun préfère travailler : en groupe, en marge du groupe, seul ou à deux, seul.
+Version imprimable avec photos : process-comm/print/quadrant-pcm.pdf (usage en salle uniquement).
+Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pas de bonne réponse, seulement des indices.
+-->
+
+---
+
+<span class="kicker">Concepts · les six types</span>
+
+# Le type <span class="pcm-word" data-pcm="promoteur">promoteur</span> (5 %)
+
+<div class="cols pcm-type">
+<div>
+
+- Adaptable, charmeur, plein de ressources
+- En anglais, le *doer* : un fonceur. Donnez-lui un défi, il l'accepte dans la seconde, même sans savoir comment il va le relever
+- Perception : **l'action**
+- Motivé par **les défis**
+
+<p class="pcm-quote" data-pcm="promoteur">« Allons-y ! » « … fais-le » « … mets le paquet » « Faisons en sorte que ça arrive ! »</p>
+
+</div>
+<div class="card pcm-pilot" data-pcm="promoteur">
+<span class="card__key">Dans l'équipage · Le Messager</span>
+<h3>Lando Calrissian</h3>
+<p><em>« Allons-y ! Mets le paquet, je m'occupe du reste. »</em></p>
+<p><strong>Canal préféré :</strong> directif</p>
+<p><strong>Sous stress :</strong> manipule, contourne les règles</p>
+</div>
+</div>
+
+---
+
+<span class="kicker">Concepts · les six types</span>
+
+# Le type <span class="pcm-word" data-pcm="empathique">empathique</span> (30 %)
+
+<div class="cols pcm-type">
+<div>
+
+- Chaleureux, sensible et compatissant
+- En anglais, l'*harmonizer* : il prend soin des autres et de l'ambiance du groupe
+- Perception : **les émotions (compassion)**
+- Motivé par **le bien-être collectif**
+
+<p class="pcm-quote" data-pcm="empathique">« Je sens que… » « Je ressens… » « Je comprends ce que tu ressens… » « … bien-être » « Je me sens proche »</p>
+
+</div>
+<div class="card pcm-pilot" data-pcm="empathique">
+<span class="card__key">Dans l'équipage · Le Cœur</span>
+<h3>Chewbacca</h3>
+<p><em>Traduit par C-3PO : « Il dit qu'il sent que Luke ne va pas bien. »</em></p>
+<p><strong>Canal préféré :</strong> nourricier</p>
+<p><strong>Sous stress :</strong> se suradapte, fait des erreurs bêtes</p>
+</div>
+</div>
+
+---
+
+<span class="kicker">Concepts · les six types</span>
+
+# Le type <span class="pcm-word" data-pcm="energiseur">énergiseur</span> (20 %)
+
+<div class="cols pcm-type">
+<div>
+
+- Ludique, créatif, spontané
+- En anglais, le *funster* : il cherche l'amusement partout et réagit spontanément, sans filtre
+- Perception : **les réactions (humour)**
+- Motivé par **les échanges ludiques**
+
+<p class="pcm-quote" data-pcm="energiseur">Des mots familiers et des onomatopées : « Waouh ! » « J'adore… » « J'ai envie… »</p>
+
+</div>
+<div class="card pcm-pilot" data-pcm="energiseur">
+<span class="card__key">Dans l'équipage · Le Guerrier loyal</span>
+<h3>Han Solo</h3>
+<p><em>« Waouh, j'adore ce tas de ferraille ! J'ai envie de le piloter. »</em></p>
+<p><strong>Canal préféré :</strong> ludique</p>
+<p><strong>Sous stress :</strong> blâme, se plaint, « oui, mais… »</p>
+</div>
+</div>
+
+---
+
+<span class="kicker">Concepts · les six types</span>
+
+# Le type <span class="pcm-word" data-pcm="analyseur">analyseur</span> (25 %)
+
+<div class="cols pcm-type">
+<div>
+
+- Responsable, organisé, logique
+- En anglais, le *thinker* : un véritable analyste. Il comprend finement les systèmes et brille par son efficacité
+- Perception : **la pensée logique**
+- Motivé par **la reconnaissance de son travail**
+
+<p class="pcm-quote" data-pcm="analyseur">« Quelles options… » « Je pense… » « Que signifie… » « … les faits » « Premièrement, deuxièmement… » « Optimiser… »</p>
+
+</div>
+<div class="card pcm-pilot" data-pcm="analyseur">
+<span class="card__key">Dans l'équipage · L'Érudit</span>
+<h3>C-3PO</h3>
+<p><em>« Premièrement, le moteur. Deuxièmement, le bouclier. Quelles options nous reste-t-il ? »</em></p>
+<p><strong>Canal préféré :</strong> interrogatif</p>
+<p><strong>Sous stress :</strong> surcontrôle, reproche aux autres de ne pas réfléchir</p>
+</div>
+</div>
+
+---
+
+<span class="kicker">Concepts · les six types</span>
+
+# Le type <span class="pcm-word" data-pcm="perseverant">persévérant</span> (10 %)
+
+<div class="cols pcm-type">
+<div>
+
+- Dévoué, consciencieux, observateur
+- En anglais, le *persister* : une personne de principes, pour qui les valeurs et les opinions comptent beaucoup
+- Perception : **les opinions (valeurs)**
+- Motivé par **la reconnaissance de sa contribution**
+
+<p class="pcm-quote" data-pcm="perseverant">« À mon avis… » « Nous devrions… » « Je crois que… » « … respect » « … valeurs » « … engagement » « … point de vue »</p>
+
+</div>
+<div class="card pcm-pilot" data-pcm="perseverant">
+<span class="card__key">Dans l'équipage · Le Capitaine</span>
+<h3>Leia Organa</h3>
+<p><em>« À mon avis, nous devrions tenir notre engagement envers le conseil. »</em></p>
+<p><strong>Canal préféré :</strong> interrogatif</p>
+<p><strong>Sous stress :</strong> part en croisade, sermonne</p>
+</div>
+</div>
+
+---
+
+<span class="kicker">Concepts · les six types</span>
+
+# Le type <span class="pcm-word" data-pcm="imagineur">imagineur</span> (10 %)
+
+<div class="cols pcm-type">
+<div>
+
+- Calme, réfléchi, imaginatif
+- En anglais, l'*imaginer* : un penseur profond. Son recul et son imagination modélisent des idées complexes… et lui valent d'être dit « dans la lune »
+- Perception : **l'imagination**
+- Motivé par **le fait qu'on lui demande de contribuer**
+
+<p class="pcm-quote" data-pcm="imagineur">« Je vais voir… » « Prendre du recul… » « Et si… » « … perspective » « … projeter » « Prendre le temps de réfléchir »</p>
+
+</div>
+<div class="card pcm-pilot" data-pcm="imagineur">
+<span class="card__key">Dans l'équipage · Le Voyageur discret</span>
+<h3>Luke Skywalker</h3>
+<p><em>« Et si on passait par la ceinture ? Laissez-moi y réfléchir. »</em></p>
+<p><strong>Canal préféré :</strong> directif ou interrogatif</p>
+<p><strong>Sous stress :</strong> se met en retrait, attend passivement</p>
+</div>
+</div>
+
+---
+
+<span class="kicker">Connexion · retour en binômes · 5'</span>
+
+# Relisez vos notes
+
+<div class="cols">
+<div>
+
+1. **Seul (2')** : soulignez dans vos notes les mots qui ressemblent à un type
+2. **Une hypothèse** : quel type semble **prédominant** chez votre binôme ?
+3. **À deux (3')** : partagez vos indices. Votre binôme dit ce qui lui parle
+
+</div>
+<div class="box box--accent">
+
+« Tu as dit trois fois *je pense* et *premièrement* : je dirais **Analyseur**. »
+
+</div>
+</div>
+
+<p class="lead">Le vocabulaire montre surtout <mark>la phase</mark> : l'étage qu'on vit en ce moment.</p>
+
+<!--
+Rappeler que c'est une hypothèse : un récit de quatre minutes donne des indices, pas un diagnostic.
+Les types qui reviennent souvent dans un récit de rêve : Imagineur (« et si… »), Promoteur (« je vais foncer »), Persévérant (« ça a du sens pour moi »), Empathique (« pour les gens que j'aime »).
+-->
+
+---
+
+<span class="kicker">Concepts</span>
+
+# Quatre canaux pour se parler
+
+<p class="lead">Il y a communication quand l'offre et l'acceptation se font <mark>sur le même canal</mark>.</p>
+
+<div class="grid-4">
+<div class="card" data-pcm="empathique"><span class="card__key">Nourricier</span><p>Chaleureux, il vise le bien-être de l'autre.</p><p><em>« Je suis là, je vais t'aider. »</em></p><p class="pcm-meta">Empathique</p></div>
+<div class="card" data-pcm="analyseur"><span class="card__key">Interrogatif</span><p>On échange des informations, comme un ordinateur.</p><p><em>« Quand aurez-vous fini ? » « Ce soir, 17h. »</em></p><p class="pcm-meta">Analyseur · Persévérant · Imagineur</p></div>
+<div class="card" data-pcm="energiseur"><span class="card__key">Ludique</span><p>On exprime ses réactions, sur un mode joueur.</p><p><em>« Ce client ? J'adore, il est imprévisible ! »</em></p><p class="pcm-meta">Énergiseur</p></div>
+<div class="card" data-pcm="promoteur"><span class="card__key">Directif</span><p>Efficace, à l'impératif, sans nuance affective.</p><p><em>« Chargez-vous du compte rendu. »</em></p><p class="pcm-meta">Promoteur · Imagineur</p></div>
+</div>
+
+<div class="box box--accent" style="margin-top: 16px">
+
+**Dans le doute**, prenez le canal **interrogatif** : il fonctionne avec tous les types.
+
+</div>
+
+<!--
+Revenir au binôme de la connexion : sur quel canal votre binôme vous a-t-il parlé de son rêve ? Sur lequel aurait-il aimé être relancé ?
+-->
+
+---
+
+<span class="kicker">Concepts</span>
+
+# Quand un pilote décroche
+
+<span class="scene">Sous stress, chacun descend d'un étage… et joue un rôle qu'on connaît bien</span>
+
+<div class="pcm-table">
+
+| Type | 1er degré : le signal | 2e degré : le masque | Le besoin à nourrir |
+|------|-----------------------|----------------------|---------------------|
+| <span class="pcm-dot" data-pcm="analyseur"></span>**Analyseur** | « Sois parfait » : en fait trop, ne délègue pas | Surcontrôle, reproche aux autres de ne pas réfléchir | Reconnaissance du travail, structure du temps |
+| <span class="pcm-dot" data-pcm="perseverant"></span>**Persévérant** | « Sois parfait » pour les autres : ne voit que ce qui ne va pas | Part en croisade, sermonne | Reconnaissance du travail et des convictions |
+| <span class="pcm-dot" data-pcm="empathique"></span>**Empathique** | « Fais plaisir » : se suradapte, n'ose pas demander | Fait des erreurs bêtes, s'expose aux critiques | Reconnaissance de la personne, confort |
+| <span class="pcm-dot" data-pcm="imagineur"></span>**Imagineur** | « Sois fort » : se met en retrait | Attend passivement, laisse les projets en plan | Solitude : du temps et de l'espace |
+| <span class="pcm-dot" data-pcm="energiseur"></span>**Énergiseur** | « Fais des efforts » : demande aux autres de penser pour lui | Blâme, se plaint, « oui, mais… » | Contacts ludiques |
+| <span class="pcm-dot" data-pcm="promoteur"></span>**Promoteur** | « Sois fort » pour les autres : les laisse se débrouiller | Manipule, contourne les règles | Excitation, défis |
+
+</div>
+
+<!--
+Faire le lien avec les cartes du Daily Stand-up from hell (Jour 2) : C-3PO qui surcontrôle par le détail, Luke en retrait, Han qui blâme.
+Le stress vient d'un besoin non nourri : on ne « répare » pas la personne, on nourrit le besoin et on lui parle sur son canal.
+-->
+
+---
+
+<span class="kicker">Concepts</span>
+
+# Remettre un pilote en vol
+
+<div class="pcm-table">
+
+| Type | Pour le motiver | À éviter |
+|------|-----------------|----------|
+| <span class="pcm-dot" data-pcm="analyseur"></span>**Analyseur** | Un problème difficile, des échéances, reconnaître la valeur de son travail | La familiarité, annuler un projet sans raison logique |
+| <span class="pcm-dot" data-pcm="perseverant"></span>**Persévérant** | Demander son avis, reconnaître son engagement, l'associer aux décisions | Le management autoritaire, changer les règles en cours de route |
+| <span class="pcm-dot" data-pcm="empathique"></span>**Empathique** | Lui montrer que sa présence compte, un moment personnel, un cadre chaleureux | Les ordres secs, souligner ses erreurs, l'isoler |
+| <span class="pcm-dot" data-pcm="imagineur"></span>**Imagineur** | Des consignes claires et complètes, puis le laisser travailler seul | Le flou, l'agitation, le « fais comme tu le sens » |
+| <span class="pcm-dot" data-pcm="energiseur"></span>**Énergiseur** | L'humour, des tâches créatives, de la spontanéité | Les sermons, les horaires rigides, le suivi quotidien pesant |
+| <span class="pcm-dot" data-pcm="promoteur"></span>**Promoteur** | Un défi clair, le résultat attendu, une récompense rapide | Le flou, fuir la confrontation, trop de secondes chances |
+
+</div>
+
+---
+
+<span class="kicker">Pratique · par 4 ou 5 · 25'</span>
+
+# La maison des autres
+
+<span class="scene">Avant d'arriver à la base, chacun dessine l'immeuble de ses coéquipiers… dans la vraie vie</span>
+
+<div class="cols">
+<div>
+
+1. **Seul (8')** : une fiche immeuble vierge **par autre membre** du groupe. Placez sa base, l'ordre des étages, et notez **un indice** pour la base : un mot, un comportement vu en vrai
+2. **Tour de table (12')** : chacun à son tour, les autres lui présentent l'immeuble qu'ils ont dessiné pour lui. Il écoute, puis dit **ce qui lui parle**
+3. **Débrief (5')** : avec chacun, quel canal allez-vous essayer **dès lundi** ?
+
+</div>
+<div class="box">
+
+### Les règles
+
+- Une **hypothèse**, pas un verdict
+- Des **indices observés**, pas des jugements
+- La personne concernée a **le dernier mot**
+- On peut **passer son tour**
+
+</div>
+</div>
+
+<!--
+Matériel : des fiches immeuble vierges (six étages, une case « base », une case « indice »), assez pour que chacun en remplisse une par autre membre du groupe.
+Former les sous-groupes avec des personnes qui se connaissent dans la vraie vie (même équipe, même promo) : sinon, s'appuyer sur ce qu'on a vu pendant la journée.
+Ce que les autres voient de nous et que nous ne voyons pas : c'est la zone aveugle de la fenêtre de Johari, qu'on retrouve au module Feedback.
+Si une personne est mal à l'aise, elle peut écouter sans commenter, ou passer son tour.
+-->
+
+---
+
+<span class="kicker">Conclusion · 10'</span>
+
+# Votre immeuble
+
+<div class="cols">
+<div>
+
+1. **Dessinez** votre propre immeuble : quelle base, quelle phase ?
+2. **Comparez** avec les immeubles que le groupe a dessinés pour vous : qu'est-ce qui vous **surprend** ?
+
+<p class="lead">Et Cassian ? <mark>Quelle est sa base</mark>, d'après vous ?</p>
+
+</div>
+<div class="box box--accent">
+
+### Pour aller plus loin : faites le test
+
+Un questionnaire en ligne pour estimer votre immeuble, à faire au calme.
+
+<p class="test-link"><a href="https://owlnext-fr.github.io/process-gomme/" target="_blank">owlnext-fr.github.io/process-gomme</a></p>
+
+Le résultat est une piste de réflexion, pas un verdict.
+
+</div>
+</div>
+
+<!--
+Le test peut se faire en fin de journée ou à la maison. On en reparle le matin du Jour 2, au 1-2-Tweet, pour ceux qui le souhaitent.
+Fin du Jour 1 : l'équipage arrive à la base demain matin.
+-->

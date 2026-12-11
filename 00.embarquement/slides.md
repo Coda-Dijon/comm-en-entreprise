@@ -159,7 +159,7 @@ Un sujet hors du cadre ? On le note sur le paperboard. On y revient plus tard.
 
 <!--
 Mode d'attribution : tirage au sort, choix libre ou contre-emploi.
-Au-delà de 7 participants, doubler les personnages ou ajouter des seconds rôles (Jyn Erso, K-2SO).
+Travailler en petits groupes de 7 au plus : chaque personnage est joué une seule fois. Dans un groupe plus petit, les personnages non attribués restent des personnages de l'histoire.
 Chaque personnage a un arc sur les deux jours : voir HISTOIRE.md.
 -->
 

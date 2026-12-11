@@ -15,8 +15,9 @@ Légende : `[x]` existe déjà dans le dépôt · `[ ]` à créer.
 ## 00 · Embarquement
 
 - [ ] **Cartes talisman** (« Votre carte talisman ») : 30 à 40 images de l'univers (planètes, vaisseaux, objets) ou cartes de type Dixit
-- [ ] **Cartes personnage** (« Prenez votre personnage ») : 7 cartes (Leia, Han, C-3PO, Cassian, Luke, Lando, Chewbacca), plus 2 seconds rôles (Jyn Erso, K-2SO)
-  - [ ] Une **fiche personnage** d'une demi-page par rôle : posture, phrases typiques, point fort, angle mort, et l'arc du personnage sur les deux jours (voir `HISTOIRE.md`)
+- [ ] **Cartes personnage** (« Prenez votre personnage ») : 7 cartes (Leia, Han, C-3PO, Cassian, Luke, Lando, Chewbacca), un jeu par petit groupe
+  - [x] Une **fiche personnage** d'une demi-page par rôle : posture, phrases typiques, point fort, angle mort, et l'arc du personnage sur les deux jours (voir `HISTOIRE.md`) : `artefacts/00-embarquement/fiches-personnage.html`
+    - [ ] Les **portraits** : un fichier par personnage dans `artefacts/00-embarquement/images/` (`leia`, `han`, `c3po`, `cassian`, `luke`, `lando`, `chewbacca`), en PNG détouré sur fond transparent (`.jpg` et `.webp` acceptés)
 - [ ] **Enveloppe des promesses** (« Votre promesse ») : on y range les post-its jusqu'à la clôture
 
 ## 01 · Fondamentaux

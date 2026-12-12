@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Liste des sentiments et des besoins (CNV) · Modules 08 et 09</title>
+<link rel="stylesheet" href="print.css">
+<!--
+  Modules 08 (Feedback) et 09 (Freins et inconfort) : ressource complémentaire à la fiche simplifiée
+  sentiments-besoins.html. Les listes complètes utilisées en Communication NonViolente.
+  Page 1 : les sentiments (besoins nourris / besoins non nourris), page 2 : les besoins.
+  A4 recto verso, une par participant, à garder après la formation.
+  D'après le Feelings Inventory et le Needs Inventory du Center for Nonviolent Communication (cnvc.org),
+  qui en autorise la libre reproduction, traduction française adaptée.
+-->
+<style>
+  .lead-small { font-size: 9pt; color: var(--muted); margin: -1mm 0 3mm; }
+  h2 { font: 800 12pt var(--title); margin: 3mm 0 2mm; letter-spacing: .04em; display: flex; align-items: center; gap: 2.5mm; }
+  h2::before { content: ''; width: 4mm; height: 4mm; border-radius: 1mm; background: var(--c); }
+  .ok { --c: var(--saber-green); }
+  .ko { --c: var(--saber-purple); }
+  .nd { --c: var(--accent); }
+  .fams { columns: 3; column-gap: 4mm; }
+  .fam { break-inside: avoid; margin: 0 0 2.8mm; padding: 2mm 3mm; border-left: 1.4mm solid var(--c); background: var(--soft); border-radius: 1mm; }
+  .fam b { display: block; font: 700 9.2pt var(--title); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .6mm; }
+  .fam p { margin: 0; font-size: 10pt; line-height: 1.42; }
+  .needs .fams { columns: 2; column-gap: 5mm; }
+  .needs .fam p { font-size: 11pt; line-height: 1.55; }
+  .needs .fam b { font-size: 10pt; }
+  .tip { margin-top: 3mm; font-size: 10pt; }
+  .tip strong { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Liste des sentiments et des besoins · A4 recto verso, une par participant</span><button onclick="print()">Imprimer</button></div>
+
+<section class="sheet sheet--pad">
+  <span class="kicker">Modules 08 et 09 · Ressource CNV</span>
+  <h1 class="title">La liste des sentiments</h1>
+  <p class="lead-small">Un sentiment dit ce qui se passe en moi. Il est le signal d'un besoin : nourri, ou pas.</p>
+
+  <h2 class="ok">Quand mes besoins sont nourris</h2>
+  <div class="fams ok">
+    <div class="fam"><b>Affectueux</b><p>aimant · amical · bienveillant · chaleureux · compatissant · ouvert · tendre</p></div>
+    <div class="fam"><b>Engagé</b><p>absorbé · alerte · captivé · curieux · fasciné · impliqué · intéressé · intrigué · stimulé</p></div>
+    <div class="fam"><b>Plein d'espoir</b><p>encouragé · optimiste · confiant en l'avenir</p></div>
+    <div class="fam"><b>Confiant</b><p>assuré · fort · fier · en sécurité · ouvert</p></div>
+    <div class="fam"><b>Enthousiaste</b><p>animé · ardent · énergique · passionné · plein d'entrain · surpris · vivant</p></div>
+    <div class="fam"><b>Reconnaissant</b><p>ému · touché · plein de gratitude · apprécié</p></div>
+    <div class="fam"><b>Inspiré</b><p>admiratif · émerveillé · ébloui</p></div>
+    <div class="fam"><b>Joyeux</b><p>amusé · content · gai · heureux · ravi · réjoui</p></div>
+    <div class="fam"><b>Exalté</b><p>euphorique · exubérant · radieux · transporté</p></div>
+    <div class="fam"><b>Paisible</b><p>apaisé · à l'aise · calme · centré · comblé · détendu · satisfait · serein · soulagé · tranquille</p></div>
+    <div class="fam"><b>Ressourcé</b><p>rafraîchi · reposé · revigoré · revitalisé</p></div>
+  </div>
+
+  <h2 class="ko">Quand mes besoins ne sont pas nourris</h2>
+  <div class="fams ko">
+    <div class="fam"><b>Effrayé</b><p>apeuré · craintif · inquiet · méfiant · paniqué · pétrifié · soupçonneux · terrifié</p></div>
+    <div class="fam"><b>Agacé</b><p>contrarié · énervé · exaspéré · frustré · impatient · irrité · mécontent</p></div>
+    <div class="fam"><b>En colère</b><p>furieux · indigné · outré · plein de rancœur · révolté</p></div>
+    <div class="fam"><b>Aversion</b><p>dégoûté · écœuré · horrifié · hostile · réticent</p></div>
+    <div class="fam"><b>Confus</b><p>ambivalent · déconcerté · désorienté · hésitant · perdu · perplexe · tiraillé</p></div>
+    <div class="fam"><b>Déconnecté</b><p>absent · apathique · blasé · détaché · distant · distrait · engourdi · indifférent · las</p></div>
+    <div class="fam"><b>Troublé</b><p>agité · alarmé · bouleversé · choqué · déstabilisé · mal à l'aise · perturbé · secoué</p></div>
+    <div class="fam"><b>Gêné</b><p>confus · coupable · embarrassé · honteux · intimidé</p></div>
+    <div class="fam"><b>Fatigué</b><p>à plat · épuisé · éreinté · las · somnolent · vidé</p></div>
+    <div class="fam"><b>Peiné</b><p>blessé · chagriné · désemparé · dévasté · malheureux · plein de regrets · seul</p></div>
+    <div class="fam"><b>Tendu</b><p>anxieux · crispé · débordé · irritable · nerveux · stressé · submergé · sur les nerfs</p></div>
+    <div class="fam"><b>Vulnérable</b><p>fragile · impuissant · insécurisé · réservé · sensible · sur ses gardes</p></div>
+    <div class="fam"><b>Nostalgique</b><p>envieux · jaloux · mélancolique · plein de manque</p></div>
+    <div class="fam"><b>Triste</b><p>abattu · découragé · déçu · déprimé · désespéré · morose · sans espoir</p></div>
+  </div>
+
+  <p class="tip"><strong>Attention aux jugements déguisés :</strong> abandonné, attaqué, exclu, ignoré, incompris, manipulé, rejeté, trahi… disent ce que l'autre m'aurait fait. Cherchez le sentiment derrière : seul ? triste ? inquiet ? en colère ?</p>
+
+  <span class="foot">D'après le Feelings Inventory du Center for Nonviolent Communication (cnvc.org) · traduction adaptée</span>
+</section>
+
+<section class="sheet sheet--pad needs">
+  <span class="kicker">Modules 08 et 09 · Ressource CNV</span>
+  <h1 class="title">La liste des besoins</h1>
+  <p class="lead-small">Un besoin est universel : il ne dépend ni d'une personne ni d'une action précise. « J'ai besoin que tu me préviennes » est une demande ; le besoin derrière, c'est « être informé ».</p>
+
+  <h2 class="nd">Les besoins universels</h2>
+  <div class="fams nd">
+    <div class="fam"><b>Lien</b><p>acceptation · affection · appartenance · appréciation · chaleur · communauté · compagnie · compassion · considération · coopération · empathie · inclusion · intimité · proximité · réciprocité · respect · soutien · confiance · comprendre et être compris · voir et être vu · connaître et être connu · compter pour l'autre</p></div>
+    <div class="fam"><b>Bien-être physique</b><p>air · eau · nourriture · mouvement · repos · sommeil · abri · sécurité · toucher · santé</p></div>
+    <div class="fam"><b>Sécurité</b><p>protection · stabilité · prévisibilité · cohérence · confiance · ordre</p></div>
+    <div class="fam"><b>Honnêteté</b><p>authenticité · intégrité · présence · sincérité · transparence</p></div>
+    <div class="fam"><b>Autonomie</b><p>choix · indépendance · liberté · espace · spontanéité · initiative</p></div>
+    <div class="fam"><b>Jeu</b><p>joie · humour · légèreté · plaisir · détente</p></div>
+    <div class="fam"><b>Paix</b><p>beauté · calme · égalité · facilité · harmonie · inspiration · ordre · sérénité</p></div>
+    <div class="fam"><b>Sens</b><p>apprentissage · célébration · clarté · compétence · conscience · contribution · créativité · croissance · découverte · défi · efficacité · espoir · expression de soi · participation · stimulation · but · deuil</p></div>
+  </div>
+
+  <h2 class="ok">Pour s'en servir</h2>
+  <table class="grid">
+    <tbody>
+      <tr><td style="width:34mm"><b>Pour moi</b></td><td>« Quand j'observe… je me sens… <em>(page 1)</em> parce que j'ai besoin de… <em>(cette page)</em>. Est-ce que tu serais d'accord pour… ? »</td></tr>
+      <tr><td><b>Pour l'autre</b></td><td>Deviner plutôt qu'interpréter : « Est-ce que tu te sens… parce que tu as besoin de… ? » La personne confirme ou corrige.</td></tr>
+      <tr><td><b>En équipe</b></td><td>Derrière un conflit sur une solution (« partir à 6h » ou « à 9h »), chercher les besoins de chacun (sécurité, repos) : on trouve souvent une troisième option.</td></tr>
+    </tbody>
+  </table>
+
+  <span class="foot">D'après le Needs Inventory du Center for Nonviolent Communication (cnvc.org) et Marshall B. Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs) · traduction adaptée</span>
+</section>
+</body>
+</html>

@@ -5,79 +5,60 @@
 <title>Cartes tension · Module 09</title>
 <link rel="stylesheet" href="../print.css">
 <!--
-  Module 09 · Pratique « À chaud, puis en CNV »
-  Page 1 : les 4 cartes tension (A6), une feuille par trio.
-           Le haut est pour A (l'émetteur). Le bas, plié, est pour B seulement.
-  Page 2 : la carte secrète de Leia, 4 exemplaires : la donner à la personne qui joue Leia face à Lando.
-  IMPRIMER EN RECTO SEUL : la page 2 ne doit pas se retrouver au dos des cartes.
+  Module 09 · Pratique « Troïka »
+  Les 4 situations fictives (A6), une feuille par trio.
+  Le client qui ne veut pas parler d'une situation vécue en pioche une et la joue à la première personne.
 -->
 <style>
-  .tn { display: grid; grid-template-rows: 1fr auto; }
-  .tn .a { padding: 6mm 7mm 3mm 9mm; display: flex; flex-direction: column; gap: 2mm; position: relative; }
-  .tn .a::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2.5mm; background: var(--c, var(--line)); }
-  .tn h2 { font: 800 14pt var(--title); margin: 0; }
+  .tn { padding: 7mm 8mm 6mm 11mm; display: flex; flex-direction: column; gap: 3.5mm; position: relative; }
+  .tn::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2.5mm; background: var(--c, var(--line)); }
+  .tn h2 { font: 800 16pt var(--title); margin: 0; }
   .tn h2 small { font: 600 7pt var(--title); color: var(--muted); letter-spacing: .1em; text-transform: uppercase; display: block; margin-bottom: 1mm; }
-  .tn p { margin: 0; font-size: 10.8pt; }
-  .tn .hot { margin-top: 2mm; padding: 3mm 4mm; background: var(--night); color: #F1F1EE; border-radius: 1.5mm; font-size: 13pt; font-weight: 700; }
+  .tn p { margin: 0; font-size: 12.5pt; line-height: 1.4; }
+  .tn .hot { padding: 3mm 4mm; background: var(--night); color: #F1F1EE; border-radius: 1.5mm; font-size: 14.5pt; font-weight: 700; }
   .tn .hot small { display: block; font-size: 7pt; font-weight: 600; color: var(--hl); letter-spacing: .1em; text-transform: uppercase; margin-bottom: .8mm; }
-  .tn .b { border-top: .3mm dashed var(--muted); padding: 4mm 7mm 5mm 9mm; font-size: 9.8pt; position: relative; background: var(--soft); min-height: 38mm; }
-  .tn .b::after { content: 'plier ici · partie de B'; position: absolute; top: -2.2mm; right: 5mm; background: #fff; padding: 0 1.5mm; font-size: 6.5pt; color: var(--muted); }
-  .tn .b b { display: block; font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 1mm; }
-
-  .sc { padding: 8mm 9mm; display: flex; flex-direction: column; gap: 2.6mm; position: relative; }
-  .sc .stamp { align-self: flex-start; font: 800 8pt var(--title); letter-spacing: .14em; color: var(--sith); border: .5mm solid var(--sith); padding: 1mm 2.5mm; transform: rotate(-3deg); }
-  .sc h2 { font: 800 15pt var(--title); margin: 0; }
-  .sc p { margin: 0; font-size: 11pt; }
-  .sc .role { margin-top: auto; }
+  .tn .cnv { margin-top: auto; background: var(--soft); border-radius: 1.5mm; padding: 3mm 4mm; font-size: 11pt; line-height: 1.5; }
+  .tn .cnv b { display: block; font-size: 7.5pt; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .8mm; }
+  .tn .help { font-size: 9.5pt; color: var(--muted); border-top: .3mm dashed var(--line); padding-top: 2mm; }
+  .tn .cnv ul { margin: 0; padding-left: 4mm; }
 </style>
 </head>
 <body>
-<div class="toolbar"><span>Cartes tension · page 1 : 4 cartes par trio · page 2 : carte secrète de Leia · RECTO SEUL</span><button onclick="print()">Imprimer</button></div>
+<div class="toolbar"><span>Cartes tension · 4 situations fictives, une feuille par trio</span><button onclick="print()">Imprimer</button></div>
 
 <section class="sheet"><div class="cards cards--2x2" id="p1"></div></section>
-<section class="sheet"><div class="cards cards--2x2" id="p2"></div></section>
 
 <script>
 const TENSIONS = [
   { a: 'Lando', b: 'Leia', c: 'var(--pcm-promoteur)',
-    sit: 'Depuis le premier jour, chaque ordre dit « sans Lando ». Ce soir, vous l\'avez découvert. Personne ne vous a jamais rien expliqué.',
-    hot: '« Tu me prends pour un traître ? »',
-    bside: 'Prenez la <strong>carte secrète de Leia</strong>. À chaud, défendez-vous sans révéler votre raison. En CNV, si Lando vous parle autrement, vous pouvez enfin dire pourquoi.' },
+    sit: 'Depuis le premier jour, chaque ordre dit «&nbsp;sans Lando&nbsp;». Ce soir, vous l\'avez découvert. Personne ne vous a jamais rien expliqué.',
+    hot: '«&nbsp;Tu me prends pour un traître&nbsp;?&nbsp;»' },
   { a: 'Luke', b: 'Han', c: 'var(--pcm-imagineur)',
     sit: 'Après le convoi d\'essai, Han vous a accusé devant tout le hangar de faire perdre du temps. Vous aviez repéré le danger, vous avez hésité à le dire.',
-    hot: '« De toute façon, tu ne m\'écoutes jamais. »',
-    bside: 'Vous avez eu peur pendant l\'attaque. Vous pensez que Luke hésite trop et met le convoi en danger. À chaud, vous plaisantez ou vous accusez. Vous ne savez pas qu\'il avait repéré la patrouille.' },
+    hot: '«&nbsp;De toute façon, tu ne m\'écoutes jamais.&nbsp;»' },
   { a: 'Cassian', b: 'C-3PO', c: 'var(--line)',
     sit: 'Au briefing, C-3PO a parlé vingt minutes de détails techniques. La fenêtre de saut est ratée, il faudra attendre six heures.',
-    hot: '« Tu ne sais pas faire court ? »',
-    bside: 'Vous vouliez que chacun ait toutes les informations, pour sa sécurité. Vous êtes vexé : votre travail était exact. À chaud, vous vous justifiez avec encore plus de détails.' },
+    hot: '«&nbsp;Tu ne sais pas faire court&nbsp;?&nbsp;»' },
   { a: 'Leia', b: 'Boba Fett', c: 'var(--pcm-perseverant)',
     sit: 'Boba Fett a avancé le départ à 4h sans consulter personne. La moitié de l\'équipage ne le sait pas encore.',
-    hot: '« Ici, ce n\'est pas toi qui décides. »',
-    bside: 'Un contact vous a signalé une patrouille à 5h. Vous avez décidé seul, parce que vous pensez que personne ici n\'agit assez vite. À chaud, vous imposez : « On part à 4h, avec ou sans vous. »' },
+    hot: '«&nbsp;Ici, ce n\'est pas toi qui décides.&nbsp;»' },
 ];
 
 document.getElementById('p1').innerHTML = TENSIONS.map(t => `
-  <article class="tn">
-    <div class="a" style="--c:${t.c}">
-      <h2><small>Carte tension · A joue ${t.a}</small>${t.a} → ${t.b}</h2>
-      <p>${t.sit}</p>
-      <div class="hot"><small>La réplique à chaud</small>${t.hot}</div>
-      <p class="small muted" style="margin-top:auto">Ensuite, avec la fiche sentiments et besoins : écrivez votre message O · S · B · D.</p>
+  <article class="tn" style="--c:${t.c}">
+    <h2><small>Carte tension · le client joue ${t.a}</small>${t.a} face à ${t.b}</h2>
+    <p>${t.sit}</p>
+    <div class="hot"><small>Ce que vous avez dit à chaud</small>${t.hot}</div>
+    <div class="cnv"><b>Au temps 1, racontez-le en CNV</b>
+      <ul>
+        <li><strong>O</strong> · Quand j'ai vu / entendu…</li>
+        <li><strong>S</strong> · je me suis senti·e…</li>
+        <li><strong>B</strong> · parce que j'ai besoin de…</li>
+        <li><strong>D</strong> · et j'aimerais demander à ${t.b}…</li>
+      </ul>
     </div>
-    <div class="b"><b>B joue ${t.b} · ne pas lire si vous êtes A</b>${t.bside}</div>
+    <p class="help"><strong>Consultants :</strong> quel rôle du triangle à chaud&nbsp;? Quel besoin chez ${t.b}&nbsp;?</p>
   </article>`).join('');
-
-const secret = `
-  <article class="sc">
-    <span class="stamp">Carte secrète · Leia</span>
-    <h2>Pourquoi vous avez écarté Lando</h2>
-    <p>Le contact de Lando à Mos Eisley est <strong>surveillé par l'Empire</strong>. Si Lando connaissait le plan, l'Empire pouvait l'apprendre par lui, et Lando devenait une cible.</p>
-    <p>Vous avez voulu <strong>le protéger</strong>, et protéger le convoi. Vous ne lui avez rien dit, pour ne pas l'inquiéter.</p>
-    <p class="role box box--hl"><strong>Votre rôle à chaud : le Sauveur.</strong> Vous avez décidé à sa place. Défendez-vous sans révéler votre raison.<br>
-    <strong>En CNV :</strong> si Lando vous parle de ce qu'il ressent, vous pouvez enfin lui dire pourquoi, et lui demander ce dont il a besoin.</p>
-  </article>`;
-document.getElementById('p2').innerHTML = secret.repeat(4);
 </script>
 </body>
 </html>

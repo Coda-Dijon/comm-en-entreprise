@@ -236,8 +236,14 @@ Contraintes à faire respecter strictement, c'est ce qui rend le jeu drôle : le
 
 <!--
 Débrief à partir des critères : le message est-il arrivé entier ? compris sans question ? laisse-t-il une trace ? a-t-il été rapide ?
-Points à faire émerger : R2-D2 laisse une trace mais perd la nuance ; le messager déforme à chaque relais ; le signal est rapide mais ne porte pas d'heure précise ; le holo-message montre le lieu mais l'heure reste à interpréter.
+Points à faire émerger : 
+- R2-D2 laisse une trace mais perd la nuance
+- le messager déforme à chaque relais
+- le signal est rapide mais ne porte pas d'heure précise
+- le holo-message montre le lieu mais l'heure reste à interpréter.
+
 La confirmation « par le même canal » rend visible la boucle de retour absente du schéma de Shannon (module 1).
+
 Faire noter les observations : elles servent à remplir la grille « quel canal pour quel message » de la slide suivante.
 -->
 

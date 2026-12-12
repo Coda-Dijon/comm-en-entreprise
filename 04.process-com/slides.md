@@ -465,6 +465,6 @@ Le résultat est une piste de réflexion, pas un verdict.
 </div>
 
 <!--
-Le test peut se faire en fin de journée ou à la maison. On en reparle le matin du Jour 2, au 1-2-Tweet, pour ceux qui le souhaitent.
+Le test peut se faire en fin de journée ou à la maison. On en reparle le matin du Jour 2, au tirage de cartes du Jour 1, pour ceux qui le souhaitent.
 Fin du Jour 1 : l'équipage arrive à la base demain matin.
 -->

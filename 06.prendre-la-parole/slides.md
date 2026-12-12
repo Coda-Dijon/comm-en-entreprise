@@ -27,17 +27,6 @@ Cassian le pousse vers l'estrade. Aujourd'hui, Luke doit trouver sa première ph
 
 ---
 
-<span class="kicker">Connexion · seul · 5'</span>
-
-<Artefacts :items="[['jour-2/cartes-tweet.html', 'Cartes tweet']]" />
-
-# 1-2-Tweet
-
-<p class="lead">Résumez <mark>tout le voyage</mark> en un tweet.</p>
-
-280 caractères. Quelques volontaires le lisent à voix haute.
-
----
 
 <span class="kicker">Concepts</span>
 
@@ -144,19 +133,24 @@ Luke a souvent la bonne idée. Il lui manque **la première phrase**.
 
 # Le compte rendu au conseil
 
+<span class="scene">Le conseil de la Rébellion veut savoir en deux minutes si le convoi peut partir</span>
+
 <div class="cols">
 <div>
 
-1. Chaque binôme présente **sa carte de la mission**
-2. **Deux minutes**, minuteur visible
-3. Le groupe fait un retour sur **trois critères**
-
-> Luke et Cassian peuvent passer l'un après l'autre : deux styles, une même carte.
+1. **Préparez (8')** : par deux, devant la carte de votre équipe, écrivez votre **message clé**, vos **trois points** et **un exemple**
+2. **Présentez (2' par binôme)** : debout, devant la carte. Le reste du groupe joue **le conseil**
+3. **Le conseil répond (1')** : chacun remplit sa fiche, puis deux personnes donnent **une force** et **une piste**
+4. **On enchaîne** : binôme suivant, nouvelle carte ou même carte
 
 </div>
 <div class="box">
 
-### Les trois critères
+### Exemple de message clé
+
+« **Le convoi peut partir à 6h**, à condition de prévenir Lando ce soir. »
+
+### Ce que le conseil observe
 
 - **Clarté** du message clé
 - **Structure** : trois points, un exemple
@@ -166,9 +160,12 @@ Luke a souvent la bonne idée. Il lui manque **la première phrase**.
 </div>
 
 <!--
-Avec 6 binômes : 12 minutes de présentations plus les retours, c'est juste dans les 30 minutes. Limiter chaque retour à une force et une piste.
+Concrètement : former des binômes à l'intérieur de chaque équipe du module 05. Chaque binôme présente la carte de son équipe (deux binômes d'une même équipe peuvent présenter la même carte : deux styles, un même contenu, comme Luke et Cassian).
+Préparation : 8 minutes, une feuille ou un post-it par binôme pour le message clé, les trois points et l'exemple. Un seul parle ou les deux se partagent : au choix, mais le message clé arrive en premier.
+Passage : 2 minutes au minuteur visible, on coupe à 2 minutes. Le conseil (tout le reste du groupe) remplit la fiche de retour : une ligne par binôme, une coche par critère.
+Retour : 1 minute, deux personnes seulement, une force puis une piste. Pas de débat.
+Avec 6 binômes : 8' de préparation + 6 × 3' = 26', il reste 4' pour un mot de clôture : qu'est-ce qui rend un compte rendu facile à suivre ?
 -->
-
 ---
 
 <span class="kicker">Conclusion · 10'</span>

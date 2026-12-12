@@ -31,12 +31,13 @@ Leia connaît ses principes par cœur. Mais face à la hiérarchie et au client,
 
 # Un premier mot
 
-<p class="lead">Quel est le premier mot qui vous vient pour décrire votre <mark>dernier échange avec votre N+2</mark> ?</p>
+<p class="lead">Quel est le premier mot qui vous vient pour décrire votre <mark>dernier échange avec un formateur ou l'équipe de l'école</mark> ?</p>
 
 Un mot par personne. Pas de justification.
 
 <!--
-Prévoir un plan B si le sujet réveille une situation sensible : proposer « un échange avec un client » à la place.
+Les participants sont à l'école : leur « hiérarchie », ce sont les formateurs et l'équipe pédagogique.
+Prévoir un plan B si le sujet réveille une situation sensible : proposer « un échange avec un camarade sur un projet de groupe » à la place.
 -->
 
 ---

@@ -192,7 +192,7 @@ Il le rend utile : les désaccords disent ce qui compte.
 
 # Préparer sa réunion
 
-<div class="cols">
+<div class="cols cols--wide-right" style="align-items: start">
 <div>
 
 ### Une question ouverte
@@ -205,16 +205,26 @@ Elle ne se répond pas par oui ou non. Elle invite à explorer.
 </div>
 <div>
 
-### Une invitation
+### Une boîte à outils
 
-- **Appréciative** : elle part de ce qui fonctionne
-- **Attractive** : elle donne envie de venir
-- **Ouverte** : la réponse n'est pas déjà écrite
+<div class="grid-2 tools">
+<div class="card is-key tools__wide"><h3>Individuel, puis collectif</h3><p>Un temps seul et en silence pour écrire ses idées, puis un tour où chacun les partage : tout le monde s'exprime, pas seulement les plus rapides.</p></div>
+<div class="card"><h3>1-2-4-Tous</h3><p>Seul, à deux, à quatre, puis tous : chacun a réfléchi avant de parler.</p></div>
+<div class="card"><h3>Bâton de parole</h3><p>Un tour où chacun parle, sans être coupé.</p></div>
+<div class="card"><h3>Time-box</h3><p>Une durée par sujet, un gardien du temps visible.</p></div>
+<div class="card"><h3>Parking lot</h3><p>Le hors-sujet est noté, on y revient à la fin.</p></div>
+<div class="card"><h3>Vote par points</h3><p>Trois gommettes chacun pour faire émerger les priorités.</p></div>
+<div class="card"><h3>Poing à cinq</h3><p>De 0 à 5 doigts : mesurer l'adhésion avant de trancher.</p></div>
+</div>
 
 </div>
 </div>
 
-> « Nous avons deux bonnes routes. Venez nous aider à choisir celle qui ramène tout l'équipage. »
+<!--
+Préparer, c'est choisir une question ouverte et une ou deux techniques adaptées au but de la réunion. Le réflexe de base : un round individuel (chacun écrit seul, en silence) avant le round collectif, pour que chacun puisse s'exprimer, y compris les plus discrets. Ensuite : explorer (1-2-4-Tous), entendre tout le monde (bâton de parole), tenir le temps (time-box, parking lot), prioriser (vote par points), décider (poing à cinq).
+Le bâton de parole et le parking lot ont été vus à l'embarquement : les rappeler.
+1-2-4-Tous vient des Liberating Structures (Henri Lipmanowicz et Keith McCandless).
+-->
 
 ---
 

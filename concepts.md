@@ -34,7 +34,11 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le deck.
 | Facilitation | Facilitation | Rôle qui consiste à guider un groupe vers son objectif (comprendre, décider, produire) en s'occupant du processus plutôt que du contenu. |
 | Posture du facilitateur | Facilitation | Le facilitateur n'a pas besoin d'être expert du sujet ni d'avoir un plan parfait, et il n'évite pas le conflit : il le rend utile. |
 | Question ouverte | Facilitation | Question qui ne se répond pas par oui ou non et qui invite à explorer (« Comment… ? », « Qu'est-ce qui… ? »). |
-| Invitation appréciative | Facilitation | Formulation de l'objectif d'une réunion qui donne envie de participer : elle est appréciative (elle part de ce qui fonctionne), attractive et ouverte. |
+| Individuel, puis collectif | Facilitation | Un temps seul et en silence pour écrire ses idées avant un tour collectif, pour que chacun puisse s'exprimer, pas seulement les plus rapides. |
+| 1-2-4-Tous (1-2-4-All) | Facilitation | Format des Liberating Structures : chacun réfléchit seul, puis à deux, puis à quatre, avant la mise en commun. Tout le monde contribue avant que les plus rapides ne parlent. |
+| Time-box | Facilitation | Durée fixée à l'avance pour un sujet, tenue par un gardien du temps. |
+| Vote par points (dot voting) | Facilitation | Chacun répartit quelques points (gommettes) entre les options pour faire émerger les priorités. |
+| Poing à cinq (fist of five) | Facilitation | Chacun montre de 0 à 5 doigts pour indiquer son adhésion à une proposition avant de décider. |
 | Responsabilité partagée de la facilitation | Facilitation | Chaque participant contribue au bon déroulement d'une réunion, pas seulement l'animateur. |
 | Feedback | Feedback | Retour donné à quelqu'un sur son comportement et ses effets, pour qu'il puisse s'ajuster ou continuer. |
 | Méthode DESC (Décrire, Exprimer, Spécifier, Conséquences) | Feedback | Préparer un feedback en quatre temps : décrire les faits, exprimer son émotion en « je », spécifier la solution envisagée, puis les conséquences positives. Méthode de Sharon et Gordon Bower (Asserting Yourself, 1976). Autres méthodes citées : OSCAR et la CNV (OSBD). |
@@ -63,8 +67,7 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le deck.
 | Jeu de rôle avec observateur | M3 · Adapter sa communication | Deux personnes jouent une situation pendant qu'une troisième observe avec une grille, puis les rôles tournent. |
 | Parle-moi de ton rêve | Process Com | Interview en binôme : l'un raconte son rêve et comment il compte s'y mettre, l'autre note ses mots exacts. Après les concepts, on relit les notes pour faire une hypothèse sur le type prédominant. |
 | Le vaisseau des autres | Process Com | En sous-groupe de personnes qui se connaissent, chacun trace le plan de vaisseau Process Com des autres à partir d'indices observés dans la vraie vie, puis chacun réagit à ce que le groupe voit de lui. |
-| Count to 33 | Ouverture du Jour 2 | Énergiseur en cercle : on compte de 1 à 33, un nombre chacun, en remplaçant les multiples de 3 et les nombres contenant un 3 par un geste (ici, un rugissement de Chewbacca). À la moindre erreur, on repart à 1. |
-| 1-2-Tweet | Retour J1 et M4 | Résumer une idée en un message très court, au format d'un tweet. |
+| Count to 33 | Ouverture du Jour 1 (Embarquement) | Énergiseur en cercle : on compte de 1 à 33, un nombre chacun, en remplaçant les multiples de 3 et les nombres contenant un 3 par un geste (ici, un rugissement de Chewbacca). À la moindre erreur, on repart à 1. |
+| Photolangage | Ouverture du Jour 2 | Méthode de groupe où l'on choisit une image (photo, carte de type Dixit) pour s'exprimer à partir d'elle : l'image sert de médiation, protège la personne et libère la parole. Utilisée pour résumer le Jour 1 en une carte. |
 | Daily Stand-up from hell | Facilitation | Jeu où chaque participant joue en secret un comportement dysfonctionnel pendant un point d'équipe. Les observateurs doivent deviner les comportements. |
-| Troïka (Troika Consulting) | Freins et inconfort | Format des Liberating Structures : une personne expose un problème, deux autres la conseillent pendant qu'elle les écoute dos tourné, puis on échange. |
-| À chaud, puis en CNV | Freins et inconfort | Une même scène de tension jouée deux fois : d'abord spontanément, puis en Observation · Sentiment · Besoin · Demande. L'observateur compare les deux réponses. |
+| Troïka (Troika Consulting) | Freins et inconfort | Format des Liberating Structures : une personne expose un problème (ici en CNV, situation vécue ou carte tension), deux autres la conseillent pendant qu'elle les écoute dos tourné, puis on échange. |

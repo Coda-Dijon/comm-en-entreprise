@@ -31,9 +31,10 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 
 - **Méthode DESC** : Sharon Anthony Bower et Gordon H. Bower, *Asserting Yourself* (1976).
 
+- **Photolangage** : méthode née à Lyon en 1965 ; Claire Bélisle et Alain Baptiste, *Photolangage, une méthode pour communiquer en groupe par la photo* (1991). Photolangage est une marque déposée. Les cartes de type Dixit (Libellud) ne sont pas fournies.
 - **Process Com** : Taibi Kahler, Process Communication Model (Kahler Communications). Contenu du module 04 adapté du support `process-comm/process-comm.pptx` et des fiches `process-comm/print/` (modèle, six types, quadrant). Les photos de personnes réelles de ces supports ne sont pas reprises dans le deck publié. Process Communication Model est une marque déposée.
 - **Triangle des gagnants** : Acey Choy, « The Winner's Triangle », *Transactional Analysis Journal* (1990).
-- **Sentiments et besoins** : d'après Marshall B. Rosenberg et les listes du Center for Nonviolent Communication (`artefacts/sentiments-besoins.html`).
+- **Sentiments et besoins** : d'après Marshall B. Rosenberg et les listes du Center for Nonviolent Communication (`artefacts/sentiments-besoins.html`, fiche simplifiée). Listes complètes : Feelings Inventory et Needs Inventory du Center for Nonviolent Communication (cnvc.org), reproduction libre, traduction adaptée (`artefacts/liste-sentiments-besoins.html`).
 - **Test en ligne** : <https://owlnext-fr.github.io/process-gomme/>, lien externe proposé en conclusion du module 04.
 
 ## Habillage

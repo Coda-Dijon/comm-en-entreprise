@@ -33,7 +33,7 @@ La tension monte dans le hangar. La mission ne survivra pas à une nouvelle disp
 
 # Une minute d'écriture
 
-<p class="lead">Écrivez une <mark>situation professionnelle inconfortable</mark> que vous avez vécue.</p>
+<p class="lead">Écrivez une <mark>situation inconfortable</mark> que vous avez vécue.</p>
 
 Personne ne la lira sans votre accord. Ce qui est dit ici reste ici.
 
@@ -151,7 +151,7 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 
 <span class="kicker">Boîte à outils · CNV</span>
 
-<Artefacts :items="[['sentiments-besoins.html', 'Fiche à imprimer']]" />
+<Artefacts :items="[['sentiments-besoins.html', 'Fiche à imprimer'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
 
 # Les mots des sentiments
 
@@ -177,6 +177,8 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 
 <span class="kicker">Boîte à outils · CNV</span>
 
+<Artefacts :items="[['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
+
 # Les mots des besoins
 
 <div class="grid-3">
@@ -192,78 +194,41 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 
 ---
 
-<span class="kicker">Pratique · par trois · 17'</span>
+<span class="kicker">Pratique · par trois · 30'</span>
 
-<Artefacts :items="[['09-freins-et-inconfort/cartes-tension.html', 'Cartes tension'], ['09-freins-et-inconfort/fiche-observateur-cnv.html', 'Fiche observateur'], ['sentiments-besoins.html', 'Sentiments et besoins']]" />
+<Artefacts :items="[['09-freins-et-inconfort/fiche-troika.html', 'Fiche Troïka'], ['09-freins-et-inconfort/cartes-tension.html', 'Cartes tension'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
 
-# À chaud, puis en CNV
+# Troika Consulting
 
-<span class="scene">Quatre tensions dans le hangar, la veille du départ</span>
+<IllusTroika />
 
-<div class="grid-4">
-<div class="card" data-saber="red"><span class="card__key">Lando → Leia</span><p>Depuis le premier jour, chaque ordre dit « sans Lando ».</p><p><em>« Tu me prends pour un traître ? »</em></p></div>
-<div class="card"><span class="card__key">Luke → Han</span><p>Han l'a accusé devant tout le hangar de faire perdre du temps.</p><p><em>« De toute façon, tu ne m'écoutes jamais. »</em></p></div>
-<div class="card"><span class="card__key">Cassian → C-3PO</span><p>Vingt minutes de détails au briefing : la fenêtre de saut est ratée.</p><p><em>« Tu ne sais pas faire court ? »</em></p></div>
-<div class="card"><span class="card__key">Leia → Boba Fett</span><p>Il a avancé le départ à 4h sans consulter personne.</p><p><em>« Ici, ce n'est pas toi qui décides. »</em></p></div>
-</div>
-
-<div class="cols" style="margin-top: 16px">
+<div class="cols" style="margin-top: 6px; align-items: center; grid-template-columns: 1.7fr 1fr">
 <div>
 
-1. **À chaud (2')** : A lance la réplique, B répond comme son personnage
-2. **Préparation (3')** : avec les listes, A écrit son message **O · S · B · D**
-3. **En CNV (2')** : A rejoue la scène, B répond
-4. **On tourne** : chacun passe une fois émetteur
-
-</div>
-<div class="box">
-
-### L'observateur note
-
-- À chaud : **quel rôle** du triangle chacun a-t-il pris ?
-- En CNV : la réponse de B **a-t-elle changé** ?
-- Le sentiment est-il **un vrai sentiment** ?
-
-</div>
-</div>
-
-<!--
-Distribuer la fiche sentiments et besoins à chaque trio, les cartes tension (une feuille par trio, la carte secrète de Leia à part) et une fiche observateur. Liens en haut à droite.
-Carte Leia (secret, pour la personne qui joue Leia face à Lando) : elle a écarté Lando parce que son contact à Mos Eisley était surveillé. Elle voulait le protéger. C'est le Sauveur du triangle : en CNV, elle peut enfin dire pourquoi.
-Exemple pour Lando : « Quand je lis "sans Lando" dans chaque ordre depuis trois jours (O), je suis inquiet et un peu seul (S), parce que j'ai besoin de confiance et d'être informé (B). Est-ce que tu peux me dire ce soir pourquoi tu m'écartes ? (D) »
-Débrief (3') : qu'est-ce qui a changé dans la réponse de B ? Qu'est-ce qui était difficile à écrire ?
--->
-
----
-
-<span class="kicker">Variante · par trois · 12'</span>
-
-<Artefacts :items="[['09-freins-et-inconfort/fiche-troika.html', 'Fiche Troïka']]" />
-
-# Troïka
-
-<div class="cols">
-<div>
-
-1. **Le client (2')** expose son frein réel
-2. **Les consultants (1')** posent des questions de clarification
-3. **Le client se retourne (5')** : les consultants en parlent entre eux, il écoute sans intervenir
-4. **Le client revient (2')** : ce qu'il retient
-
-On tourne si le temps le permet.
+- **Le client choisit** : sa situation du début de module, ou une carte tension
+- **Il la raconte en CNV** : observation, sentiment, besoin, demande
+- **Les consultants** : triangle, sentiments et besoins
+- **3 tours de 10'** : chacun est client une fois
 
 </div>
 <div class="box box--accent">
 
-On peut **passer son tour**. Ce qui est partagé reste dans la salle.
+On peut **passer son tour**. Ce qui est partagé **reste dans le trio**.
 
 </div>
 </div>
 
-<p class="source">Troika Consulting · Liberating Structures</p>
+<p class="source">Troika Consulting · Liberating Structures (Henri Lipmanowicz et Keith McCandless)</p>
 
 <!--
-Variante optionnelle, si le temps le permet et si le groupe préfère travailler sur ses freins réels.
+Former des trios. Distribuer par trio une fiche Troïka, une feuille de cartes tension et la liste CNV complète (liens en haut à droite).
+Le client choisit sa situation : celle de la minute d'écriture (connexion), ou une situation fictive tirée des cartes tension (Lando face à Leia, Luke face à Han, Cassian face à C-3PO, Leia face à Boba Fett). Avec une carte, il joue le personnage à la première personne. Personne n'a à dire pourquoi il choisit la fiction.
+Temps 1 (2') : le client raconte ce qu'il a vécu en CNV : « Quand j'ai vu… je me suis senti… parce que j'ai besoin de… j'aimerais… ». Les consultants écoutent sans couper. S'il bloque, ils l'aident avec la liste des sentiments et besoins.
+Temps 2 (1') : questions de clarification uniquement, pas de conseils.
+Temps 3 (5') : le client tourne sa chaise et écoute sans intervenir. Les consultants parlent entre eux de ce qu'ils entendent : quel rôle du triangle ? quel sentiment, quel besoin ? quelle demande possible ? quelle première phrase ?
+Temps 4 (2') : le client se retourne et dit ce qu'il garde. Il ne justifie rien et ne répond pas aux idées.
+Annoncer chaque temps à voix haute, minuteur visible. Si le temps manque : deux tours seulement.
+Débrief collectif sur le format, pas sur les histoires : qu'est-ce que ça fait d'écouter les autres parler de soi, dos tourné ?
 -->
 
 ---

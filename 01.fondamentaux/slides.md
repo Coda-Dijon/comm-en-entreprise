@@ -266,7 +266,7 @@ Comprendre avant de répondre.
 5. **Debrief (5')** : qu'avez-vous ressenti dans chaque cas ?
 
 </div>
-<div class="box">
+<div class="box" v-click>
 
 ### Signes d'une écoute de niveau 3
 

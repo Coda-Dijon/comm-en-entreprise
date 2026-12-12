@@ -80,8 +80,8 @@ Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant de
 
 | #  | Module                          | Horaire     |
 |----|---------------------------------|-------------|
-| 00 | Embarquement                    | 9h30–9h50   |
-| 01 | Fondamentaux de la communication | 9h50–10h45 |
+| 00 | Embarquement                    | 9h30–9h55   |
+| 01 | Fondamentaux de la communication | 9h55–10h45 |
 | 02 | Types de communication          | 11h00–12h00 |
 | 03 | Adapter sa communication        | 13h30–15h00 |
 | 04 | Process Com                     | 15h15–16h30 |
@@ -165,57 +165,27 @@ L'équipage a appris à s'écouter et à se comprendre. Saura-t-il parler, déci
 
 ---
 
-<span class="kicker">Énergiseur · en groupe · 5'</span>
+<span class="kicker">Retour sur le Jour 1 · seul, puis en groupe · 10'</span>
 
-# Count to 33
+# Le Jour 1 en une carte
 
-<span class="scene">Avant le briefing, l'équipage calibre l'hyperdrive : tout le monde doit être synchrone</span>
-
-<div class="cols">
-<div>
-
-1. **Debout, en cercle.** On compte de **1 à 33**, un nombre chacun, dans le sens du cercle
-2. Un **multiple de 3** ou un nombre **qui contient un 3** ? On ne le dit pas : on **rugit comme Chewbacca**
-3. Une erreur, une hésitation ? **Tout le monde repart à 1**
-4. **Le 33** : tout l'équipage rugit ensemble
-
-</div>
-<div class="box">
-
-### Entre deux essais
-
-- **30 secondes** pour se mettre d'accord sur une stratégie
-- Trop facile ? Chaque rugissement **inverse le sens** du cercle
-
-</div>
-</div>
-
-<!--
-Nombres à rugir : 3, 6, 9, 12, 13, 15, 18, 21, 23, 24, 27, 30, 31, 32, 33.
-Pas de matériel. Si le groupe dépasse dix personnes, faire deux cercles qui se lancent un défi.
-Laisser échouer deux ou trois fois avant de proposer les 30 secondes de stratégie : c'est là que le groupe se met à communiquer.
-Débrief en une question : qu'est-ce qui vous a aidés à réussir ? (se regarder, garder le rythme, s'écouter, avoir une règle claire visible de tous). Faire le lien avec le Jour 1 (l'écoute) et avec le module qui commence (rendre visible).
--->
-
----
-
-<span class="kicker">Retour sur le Jour 1 · 10'</span>
-
-<Artefacts :items="[['jour-2/cartes-tweet.html', 'Cartes tweet']]" />
-
-# 1-2-Tweet : qu'est-ce que la veille a changé ?
+<span class="scene">Au réveil sur la base, chacun raconte le voyage de la veille</span>
 
 <div class="cols">
 <div>
 
-1. **Seul (1')** : écrivez un tweet sur ce que la veille a changé pour vous
-2. **À deux (2')** : lisez vos tweets, gardez le plus parlant
-3. **Au mur (5')** : on affiche, on lit à voix haute
-
-> 280 caractères maximum. Un mot-dièse est autorisé.
+1. **Seul (2')** : piochez une carte parmi celles étalées sur la table, celle qui résume le mieux **votre Jour 1**
+2. **Le tour (6')** : chacun montre sa carte et dit en une phrase pourquoi
+3. **Ensemble (2')** : quels mots reviennent ? On les note au paperboard
 
 </div>
 <div>
+
+<div class="box box--accent">
+
+« J'ai pris cette carte parce que, hier… »
+
+</div>
 
 ### Rappel des règles de la mission
 
@@ -227,7 +197,47 @@ Débrief en une question : qu'est-ce qui vous a aidés à réussir ? (se regarde
 </div>
 
 <!--
-Garder les tweets affichés : on les relit à la clôture.
+Cartes : images de type Dixit, étalées face visible. Les mêmes que la carte talisman du Jour 1, ou un autre jeu pour changer.
+On choisit d'abord seul et en silence (round individuel), puis on partage (round collectif) : tout le monde parle.
+Pas de bonne ou de mauvaise carte : on écoute ce que la personne y voit, on ne l'interprète pas à sa place.
+Garder les mots notés au paperboard : on les relit à la clôture.
+-->
+
+---
+
+<span class="kicker">Concepts · 5'</span>
+
+# Le photolangage
+
+<div class="cols cols--wide-left">
+<div>
+
+<p class="lead">Une <mark>image</mark> sert de support pour dire ce qu'on a du mal à mettre en mots.</p>
+
+- **On parle de l'image**, pas directement de soi : c'est plus facile, et plus sûr
+- **Elle ouvre** : chacun y voit autre chose, et chaque lecture est juste
+- **Tout le monde parle** : le choix se fait seul, en silence, avant le tour
+
+</div>
+<div class="box">
+
+### Quand l'utiliser ?
+
+- Ouvrir ou clore une journée
+- Faire un bilan, une rétrospective
+- Parler d'un ressenti, d'une ambiance d'équipe
+
+Vous l'avez déjà fait hier, avec **la carte talisman**.
+
+</div>
+</div>
+
+<p class="source">Photolangage · méthode née à Lyon en 1965 · Claire Bélisle et Alain Baptiste, <em>Photolangage, une méthode pour communiquer en groupe par la photo</em> (1991)</p>
+
+<!--
+Le photolangage est une méthode de groupe : on choisit une photo en réponse à une question, puis on s'exprime à partir d'elle. L'image sert de médiation : elle protège la personne et libère la parole.
+Les cartes Dixit sont un bon support grand public. N'importe quel jeu d'images variées et ouvertes convient.
+Règle d'animation : on ne commente pas le choix des autres, on écoute.
 -->
 
 ---

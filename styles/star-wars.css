@@ -614,3 +614,11 @@ html:root .gc-dark {
   font-weight: 700;
   color: var(--hl);
 }
+
+/* ---------- Boîte à outils de facilitation (module 07) ---------- */
+.tools { gap: 10px; margin-top: 8px; }
+.tools .card { padding: 10px 14px; }
+.tools .card h3 { margin: 0 0 4px; font-size: 17px; color: var(--accent); }
+.tools .card p { margin: 0; font-size: 14px; line-height: 1.35; }
+.tools .tools__wide { grid-column: 1 / -1; }
+.tools .card.is-key h3 { color: inherit; }

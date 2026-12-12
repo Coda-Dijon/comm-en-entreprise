@@ -122,35 +122,42 @@ Ce qui compte ressort. Le reste passe au second plan.
 
 <span class="kicker">Pratique · en équipes · 25'</span>
 
-<Artefacts :items="[['05-visual-management/exemple-carte-mission.html', 'Exemple de carte']]" />
+<Artefacts :items="[['05-visual-management/fil-comlink.html', 'Le fil (imprimé)'], ['05-visual-management/exemple-carte-mission.html', 'Exemple de carte']]" />
 
 # La carte de la mission
 
-<span class="scene">Le conseil veut voir la mission d'un seul coup d'œil</span>
+<span class="scene">Leia : « Demain matin, je veux que n'importe qui comprenne le plan du départ en 30 secondes. Lando compris. »</span>
 
 <div class="cols">
 <div>
 
-Sur un paperboard, dessinez la carte de votre mission :
+**Votre mission :** transformer le fil de 40 messages en **une carte du départ du convoi**, sur un paperboard.
 
-- Les **étapes** du voyage
-- Les **obstacles** rencontrés
-- Les **points de repos**
-- Les **décisions** prises
+1. **Fouillez le fil (8')** : surlignez ce qui compte vraiment
+2. **Une idée par post-it (7')** : une couleur par type
+3. **Assemblez la carte (10')** : le trajet, de la base jusqu'à la sortie de la ceinture
 
 </div>
-<div class="box box--accent">
+<div class="box">
 
-Cette carte vous suit toute la journée : elle sert pour la prise de parole et pour le feedback.
+### La carte doit répondre à
+
+- **Quand, où ?** l'heure et le lieu du départ
+- **Les étapes** : du chargement à la ceinture
+- **Les obstacles** : la patrouille, ses horaires
+- **Qui fait quoi ?** les caisses, Mon Mothma…
+- **Ce qui reste flou** : qui n'est pas au courant ?
 
 </div>
 </div>
 
 <!--
-Matériel : paperboards, feutres épais, post-its de trois couleurs, gommettes.
-Montrer l'exemple de carte (lien en haut à droite) : une autre mission, la réparation du Faucon, faite main et pas trop belle pour ne pas intimider. Les équipes ne doivent pas la recopier.
+But de l'activité : passer d'une information noyée dans un fil (la connexion) à une information visible, que tout le monde comprend d'un coup d'œil. Le test, c'est la conclusion : une autre équipe doit lire la carte sans explication.
+Distribuer le fil imprimé (un exemplaire par équipe, lien en haut à droite), des post-its de trois couleurs (étapes, obstacles, décisions), feutres épais, gommettes, un paperboard par équipe.
+Ce qu'il y a dans le fil : caisses au hangar à 5h30 (Cassian), départ 6h hangar nord (Leia, msg 27), patrouille dans la ceinture vers 7h, ceinture en plein jour déconseillée, Mon Mothma valide. Les pièges : Han croit encore 8h (msg 31), Lando n'est pas prévenu, les 12 points de C-3PO ne sont pas tranchés. Une bonne carte les montre (zone « à clarifier »).
+Montrer l'exemple (la réparation du Faucon, faite main, pas trop belle) pour la forme, pas pour le contenu : les équipes ne doivent pas la recopier.
+La carte sert ensuite au compte rendu au conseil (module suivant).
 -->
-
 ---
 
 <span class="kicker">Conclusion · 10'</span>

@@ -52,7 +52,7 @@ Chaque personnage commence avec un défaut de communication et en sort transform
 | **Mon Mothma** | La hiérarchie | 01 (les quatre oreilles), 03 (Leia doit lui faire accepter le changement d'itinéraire), Épisode II (engage Boba Fett) |
 | **Le négociant de Mos Eisley** | Le client | 03. C'est son contact surveillé qui explique pourquoi Leia écartait Lando |
 | **R2-D2** | L'écrit différé | 02 (Hangar Nord) |
-| **Boba Fett** | L'inconfort | 09 : Persécuteur du triangle, carte tension « Leia → Boba Fett » |
+| **Boba Fett** | L'inconfort | 09 : Persécuteur du triangle |
 | **Yoda** | Le facilitateur | VII : conseille Leia. Carte du Daily Stand-up from hell |
 | **Obi-Wan Kenobi, l'Empereur, l'Ewok** | Des comportements de réunion | Cartes du Daily Stand-up from hell (07) |
 
@@ -63,13 +63,13 @@ C'est l'intrigue qui traverse les deux jours, et qui donne une raison de suivre 
 1. **I · Le conseil de guerre** : le message du vent dit « sans Lando ». Personne ne relève.
 2. **II · Le hangar nord** : le changement de rendez-vous ne lui parvient pas.
 3. **V · La carte de la galaxie** : il n'est jamais mentionné dans le fil de 40 messages.
-4. **IX · L'équipage se fissure** : il découvre la vérité et accuse Leia. C'est la carte tension « Lando → Leia » : à chaud, puis en CNV. La carte secrète de Leia révèle qu'elle voulait le protéger, parce que son contact à Mos Eisley était surveillé.
+4. **IX · L'équipage se fissure** : il découvre la vérité et accuse Leia. C'est l'exemple CNV « Lando → Leia » de la fiche sentiments et besoins, et le triangle dramatique des slides. Leia révèle qu'elle voulait le protéger, parce que son contact à Mos Eisley était surveillé.
 5. **X · Le grand départ** : Lando confirme lui-même le départ.
 
 ## Points à valider
 
 - **Process Com en fin de Jour 1** (15h15–16h30) : la journée passe de 4h à 5h15, et le cours de 10h à 11h15. Autre option : la placer à la place d'une partie du jeu de rôle du module 03, qui dure 50 minutes.
-- **Module 09 chargé** : Karpman et l'activité CNV entrent dans les 50 minutes parce que le Troïka devient une variante optionnelle. Autre option : allonger le module de 15 minutes et raccourcir la clôture.
-- **Chewbacca** a peu de scènes : il pourrait porter une carte tension en IX, ou nommer l'ambiance au débrief du VIII.
+- **Module 09** : la pratique est le Troïka (30') : le jeu de rôle Boba Fett et l'activité « À chaud, puis en CNV » ont été retirés. Le client raconte en CNV sa situation réelle ou une carte tension (Lando face à Leia, etc.). Autre option : allonger le module de 15 minutes et raccourcir la clôture.
+- **Chewbacca** a peu de scènes : il pourrait nommer l'ambiance au débrief du VIII.
 - **L'Empereur** n'existe que dans les cartes du daily. On peut l'évoquer en Épisode II comme la menace qui presse le départ.
 - **Ordre VII puis VIII** : le combat (VIII) arrive après le choix de la route (VII). Si on préfère, le combat peut avoir lieu entre VI et VII, ce qui expliquerait pourquoi le conseil hésite.

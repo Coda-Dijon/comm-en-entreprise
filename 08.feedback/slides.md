@@ -237,7 +237,7 @@ Une action concrète et négociable.
 
 <span class="kicker">Concepts · CNV en action</span>
 
-<Artefacts :items="[['sentiments-besoins.html', 'Fiche sentiments et besoins']]" />
+<Artefacts :items="[['sentiments-besoins.html', 'Fiche sentiments et besoins'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
 
 # Han parle à Luke
 
@@ -335,7 +335,7 @@ Le feedback **réduit la zone aveugle**.
 
 <span class="kicker">Pratique · en binômes · 20'</span>
 
-<Artefacts :items="[['08-feedback/memo-desc-cnv.html', 'Mémo DESC et CNV'], ['sentiments-besoins.html', 'Sentiments et besoins']]" />
+<Artefacts :items="[['08-feedback/memo-desc-cnv.html', 'Mémo DESC et CNV'], ['sentiments-besoins.html', 'Sentiments et besoins'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
 
 # Le débriefing après le combat
 

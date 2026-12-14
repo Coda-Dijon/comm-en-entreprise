@@ -59,7 +59,7 @@ music: true
 | 00 | Embarquement                    | 9h30–9h55   |
 | 01 | Fondamentaux de la communication | 9h55–10h45 |
 | 02 | Types de communication          | 11h00–12h00 |
-| 03 | Adapter sa communication        | 13h30–15h00 |
+| 03 | Adapter sa communication        | 13h30–14h50 |
 | 04 | Process Com                     | 15h15–16h30 |
 
 </div>

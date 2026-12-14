@@ -1,6 +1,6 @@
 <!-- Présentation d'un chapitre : le texte posé à l'écran, qui apparaît en fondu.
      Le passage au slide suivant se fait en fondu au noir (transition « film », voir star-wars.css).
-     Seul l'Épisode I garde le texte déroulant (OpeningCrawl) et la musique. -->
+     Seuls les Épisodes I et II (début de chaque jour) gardent le texte déroulant (OpeningCrawl) et la musique. -->
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useNav, useSlideContext } from '@slidev/client'

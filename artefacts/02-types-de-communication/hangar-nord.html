@@ -127,20 +127,30 @@
     </tbody>
   </table>
   <div class="box box--accent" style="margin-top:4mm; font-size:9.5pt">
-    <strong>Réponses attendues</strong> · Où : le hangar nord · Quand : demain, 6h (et non plus 8h) · Qui : toute l'équipe · Que faire : prévenir tout le monde et confirmer.
+    <strong>Réponses attendues</strong> (pour l'escouade émettrice)<br>
+    <b>A</b> · hangar nord · demain 6h (et non 8h) · toute l'équipe · prévenir tout le monde<br>
+    <b>B</b> · quai 3 · 5h30 · Cassian et Chewie · apporter le chariot<br>
+    <b>C</b> · ceinture d'astéroïdes · vers 7h · les pilotes · rester au sol<br>
+    <b>D</b> · plateforme est · avant 5h · Lando · ne pas faire le plein sans lui
   </div>
   <span class="foot">La mission rebelle · Chapitre II · Le hangar nord</span>
 </section>
 
 <script>
-const MESSAGE = 'Le rendez-vous de demain est déplacé au <strong>hangar nord</strong>, à <strong>6h</strong> au lieu de 8h. Prévenez <strong>toute l’équipe</strong> et <strong>confirmez</strong>.';
+const ORDRES = {
+  A: { msg: 'Le départ est avancé : <strong>toute l’équipe</strong> au <strong>hangar nord</strong> demain à <strong>6h</strong> au lieu de 8h. <strong>Prévenez tout le monde</strong> et confirmez.' },
+  B: { msg: '<strong>Cassian et Chewie</strong> chargent les caisses au <strong>quai 3</strong> à <strong>5h30</strong>. <strong>Apportez le chariot</strong> et confirmez.' },
+  C: { msg: 'Une patrouille passe dans la <strong>ceinture d’astéroïdes</strong> vers <strong>7h</strong>. <strong>Pilotes</strong> : <strong>restez au sol</strong> et confirmez.' },
+  D: { msg: '<strong>Lando</strong> apporte le carburant à la <strong>plateforme est</strong> <strong>avant 5h</strong>. <strong>Ne faites pas le plein sans lui</strong> et confirmez.' },
+};
+const SUIVANTE = { A: 'B', B: 'C', C: 'D', D: 'A' };
 document.getElementById('ordres').innerHTML = ['A', 'B', 'C', 'D'].map(e => `
   <article class="ordre">
-    <span class="kicker">Escouade ${e} · Message à transmettre · Secret</span>
-    <blockquote>« ${MESSAGE} »</blockquote>
+    <span class="kicker">Escouade ${e} · Ordre à transmettre · Secret</span>
+    <blockquote>« ${ORDRES[e].msg} »</blockquote>
     <span class="small"><strong>Quatre informations</strong> rapportent des points :</span>
-    <ol><li>Le lieu</li><li>L'heure</li><li>Les destinataires</li><li>L'action attendue : confirmer</li></ol>
-    <span class="small muted">Envoyez-le avec <strong>votre carte canal</strong>. Bonus si la confirmation vous revient par le même canal.</span>
+    <ol><li>Où ?</li><li>Quand ?</li><li>Qui ?</li><li>Que faire ?</li></ol>
+    <span class="small muted">Faites-le parvenir à l'<strong>escouade ${SUIVANTE[e]}</strong>, uniquement avec <strong>votre carte canal</strong>. Ne le montrez à personne d'autre. Bonus si la confirmation vous revient par le même canal.</span>
   </article>`).join('');
 
 const fiche = e => `

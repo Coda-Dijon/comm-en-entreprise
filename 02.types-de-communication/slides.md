@@ -88,25 +88,39 @@ Chaque changement de canal est une **traduction**. Sans boucle de retour, person
 
 <span class="kicker">Concepts</span>
 
-# Quatre façons de communiquer
+# Les façons de communiquer
 
-<div class="grid-4">
+<div class="ways">
+<div class="ways__group">
+<span class="ways__label">En face à face, trois couches en même temps</span>
+<div class="grid-3">
 <div class="card">
-<h3>Verbale</h3>
+<h3>Verbal</h3>
 
-Les mots : vocabulaire, structure des phrases.
+**Ce que je dis** : les mots, le vocabulaire, la structure des phrases.
+
+</div>
+<div class="card is-key">
+<h3>Paraverbal</h3>
+
+**Comment je le dis** : la voix. Ton, volume, débit, intonation, pauses, soupirs.
 
 </div>
 <div class="card">
-<h3>Non verbale</h3>
+<h3>Non verbal</h3>
 
-Le corps et la voix : posture, regard, gestes, ton, silences.
+**Ce que montre mon corps** : posture, regard, gestes, expressions du visage.
 
 </div>
+</div>
+</div>
+<div class="ways__group">
+<span class="ways__label">À distance</span>
+<div class="grid-2">
 <div class="card">
-<h3>Écrite</h3>
+<h3>Écrit</h3>
 
-Mail, note, ticket. Laisse une trace, se lit en différé, sans le ton.
+Mail, note, ticket. Laisse une trace, se lit en différé, **sans la voix ni le corps**.
 
 </div>
 <div class="card">
@@ -116,8 +130,20 @@ Messagerie, visio, outils collaboratifs. Mélange l'écrit et l'oral.
 
 </div>
 </div>
+</div>
+</div>
 
-<div class="cols" style="margin-top: 24px">
+<p class="lead" style="margin-top: 16px">« C'est bon. » dit en souriant, en soupirant ou sèchement : <mark>mêmes mots, trois messages</mark>.</p>
+
+<style>
+.ways { display: grid; grid-template-columns: 3fr 2fr; gap: 18px; }
+.ways__label { display: block; font-family: var(--mono); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+.ways .card { padding: 14px 16px; }
+.ways .card h3 { margin-top: 0; }
+.ways .card p { font-size: 17px; line-height: 1.4; }
+</style>
+
+<div class="cols" style="margin-top: 18px">
 <div>
 
 ### Synchrone
@@ -156,15 +182,15 @@ La réponse arrive plus tard. **Pas de boucle de retour** immédiate.
 <div class="grid-3">
 <div class="card">
 <div class="figure">7 %</div>
-<p>les mots</p>
+<p>les mots · <strong>verbal</strong></p>
 </div>
 <div class="card">
 <div class="figure">38 %</div>
-<p>la voix</p>
+<p>la voix · <strong>paraverbal</strong></p>
 </div>
 <div class="card">
 <div class="figure">55 %</div>
-<p>le visage</p>
+<p>le visage · <strong>non verbal</strong></p>
 </div>
 </div>
 

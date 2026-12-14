@@ -12,7 +12,8 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le deck.
 | Écoute active | M1 · Fondamentaux | Posture d'écoute (Carl Rogers) qui consiste à montrer à l'autre qu'on l'a compris, avec la reformulation, les questions ouvertes, les silences et sans jugement. |
 | Distorsion du message | M1 et M2 | Perte ou transformation du sens à chaque fois qu'un message passe d'une personne à une autre ou d'un canal à un autre, surtout quand le récepteur ne peut pas poser de questions. |
 | Communication verbale | M2 · Types de communication | Ce qui passe par les mots : le choix du vocabulaire et la structure des phrases. |
-| Communication non verbale | M2 · Types de communication | Ce qui passe par le corps et la voix : posture, gestes, regard, expressions du visage, ton, débit, silences. |
+| Communication paraverbale | M2 · Types de communication | Ce qui passe par la voix, en plus des mots : ton, volume, débit, intonation, pauses, soupirs. Le « comment je le dis ». |
+| Communication non verbale | M2 · Types de communication | Ce qui passe par le corps : posture, gestes, regard, expressions du visage. |
 | Communication écrite | M2 · Types de communication | Message rédigé (mail, note, ticket). Il laisse une trace et se lit en différé, mais sans ton ni retour immédiat. |
 | Communication numérique | M2 · Types de communication | Échanges passant par des outils : messagerie, visio, outils collaboratifs. Ils mêlent souvent l'écrit et l'oral, en direct ou en différé. |
 | Canal de communication | M2 · Types de communication | Support choisi pour transmettre un message (écrit, oral, signal court, visuel). Le bon canal dépend de l'urgence, de la complexité, du besoin de trace et de la charge émotionnelle. |

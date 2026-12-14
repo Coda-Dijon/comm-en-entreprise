@@ -26,30 +26,6 @@ music: true
 <p class="subtitle">Deux jours pour traverser la galaxie<br>et apprendre à communiquer en équipe</p>
 
 ---
-layout: statement
-class: intro
-music: true
----
-
-<p class="intro__line">Il y a bien longtemps, dans une galaxie lointaine, très lointaine…</p>
-
----
-layout: statement
-class: crawl-slide
-music: true
----
-
-<OpeningCrawl episode="Épisode I" title="La mission rebelle">
-
-C'est une période de grande confusion. Dans toute la galaxie, des équipes rebelles perdent leurs messages, se coupent la parole et découvrent leurs blocages bien trop tard.
-
-Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant deux jours. Leur but : maîtriser une arme plus puissante qu'un sabre laser, la communication.
-
-Écouter, choisir le bon canal, rendre visible, prendre la parole, faciliter, donner du feedback… La mission commence maintenant.
-
-</OpeningCrawl>
-
----
 
 <span class="kicker">Le cours</span>
 
@@ -57,14 +33,14 @@ Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant de
 
 À la fin des deux jours, vous saurez :
 
-- **Expliquer** ce qui se joue dans un échange : émetteur, récepteur, quatre oreilles, niveaux d'écoute
+- **Expliquer** ce qui se joue dans un échange
 - **Choisir** le canal adapté à un message selon l'urgence, la complexité et le besoin de trace
-- **Adapter** votre message à votre interlocuteur : hiérarchie, client, collègue
+- **Adapter** votre message à votre interlocuteur
 - **Reconnaître** les six types de la Process Com et parler à chacun sur son canal
 - **Rendre visible** une information avec le visual management
 - **Prendre la parole** de manière structurée et oser intervenir en réunion
 - **Faciliter** une courte réunion
-- **Donner et recevoir** un feedback factuel (méthode DESC, introduction à la CNV)
+- **Donner et recevoir** un feedback factuel
 - **Identifier** vos freins et réagir à une situation d'inconfort
 
 ---
@@ -107,6 +83,30 @@ Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant de
 Chaque module suit le modèle 4C de Training from the Back of the Room :
 Connexion, Concepts, Pratique concrète, Conclusion.
 -->
+
+---
+layout: statement
+class: intro
+music: true
+---
+
+<p class="intro__line">Il y a bien longtemps, dans une galaxie lointaine, très lointaine…</p>
+
+---
+layout: statement
+class: crawl-slide
+music: true
+---
+
+<OpeningCrawl episode="Épisode I" title="La mission rebelle">
+
+C'est une période de grande confusion. Dans toute la galaxie, des équipes rebelles perdent leurs messages, se coupent la parole et découvrent leurs blocages bien trop tard.
+
+Pour éviter de nouvelles défaites, de jeunes recrues se réunissent pendant deux jours. Leur but : maîtriser une arme plus puissante qu'un sabre laser, la communication.
+
+Écouter, choisir le bon canal, rendre visible, prendre la parole, faciliter, donner du feedback… La mission commence maintenant.
+
+</OpeningCrawl>
 
 ---
 layout: statement

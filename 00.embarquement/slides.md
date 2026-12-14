@@ -25,15 +25,24 @@ Jour 1 · 9h30 · 25 minutes pour former l'équipage.
 4. **Le 33** : tout l'équipage rugit ensemble
 
 </div>
+<div class="count33">
 <div class="box">
 
 ### Entre deux essais
 
-- **30 secondes** pour se mettre d'accord sur une stratégie
-- Trop facile ? Chaque rugissement **inverse le sens** du cercle
+Trop facile ? <br/>
+Chaque rugissement **inverse le sens** du cercle
 
 </div>
+<PublicImg class="count33__chewie" src="artefacts/00-embarquement/images/chewbacca.png" alt="Chewbacca qui rugit" />
 </div>
+</div>
+
+<style>
+.count33 { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.count33 .box { align-self: stretch; }
+.count33__chewie { height: 250px; filter: drop-shadow(0 0 18px rgba(255, 232, 31, .25)); }
+</style>
 
 <!--
 Nombres à rugir : 3, 6, 9, 12, 13, 15, 18, 21, 23, 24, 27, 30, 31, 32, 33.

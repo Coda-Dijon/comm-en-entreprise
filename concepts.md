@@ -60,8 +60,8 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le deck.
 | Format | Module | Définition |
 |---|---|---|
 | Modèle 4C | Tout le cours | Structure de chaque séquence, tirée de *Training from the Back of the Room* (Sharon Bowman) : Connect, Concept, Pratique concrète, Conclusion. |
-| Bâton de parole | Embarquement | Objet qui donne la parole à la personne qui le tient, pour que chacun parle à son tour. |
-| Parking lot | Embarquement | Espace (souvent un paperboard) où l'on note les sujets hors sujet pour y revenir plus tard sans perdre le fil. |
+| Bâton de parole | Facilitation | Objet qui donne la parole à la personne qui le tient, pour que chacun parle à son tour. |
+| Parking lot | Facilitation | Espace (souvent un paperboard) où l'on note les sujets hors sujet pour y revenir plus tard sans perdre le fil. |
 | Message du vent | M1 · Fondamentaux | Variante du téléphone sans fil : un message murmuré de personne en personne qui se déforme en chemin. |
 | Specifier and Artist | M2 · Types de communication | Chaîne alternant dessin et mot écrit en temps limité. Chacun ne voit que l'étape précédente, et on compare à la fin le mot de départ et le mot d'arrivée. |
 | Jeu de rôle avec observateur | M3 · Adapter sa communication | Deux personnes jouent une situation pendant qu'une troisième observe avec une grille, puis les rôles tournent. |

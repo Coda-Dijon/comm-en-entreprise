@@ -179,25 +179,15 @@ L'équipage a appris à s'écouter et à se comprendre. Saura-t-il parler, déci
 3. **Ensemble (2')** : quels mots reviennent ? On les note au paperboard
 
 </div>
-<div>
-
 <div class="box box--accent">
 
 « J'ai pris cette carte parce que, hier… »
 
 </div>
-
-### Rappel des règles de la mission
-
-- **Bâton de parole** : celui qui le tient parle, les autres écoutent
-- **Minuteur** : on respecte le temps annoncé
-- **Parking lot** : le hors-sujet est noté, pas oublié
-
-</div>
 </div>
 
 <!--
-Cartes : images de type Dixit, étalées face visible. Les mêmes que la carte talisman du Jour 1, ou un autre jeu pour changer.
+Cartes : images de type Dixit, étalées face visible.
 On choisit d'abord seul et en silence (round individuel), puis on partage (round collectif) : tout le monde parle.
 Pas de bonne ou de mauvaise carte : on écoute ce que la personne y voit, on ne l'interprète pas à sa place.
 Garder les mots notés au paperboard : on les relit à la clôture.
@@ -227,7 +217,7 @@ Garder les mots notés au paperboard : on les relit à la clôture.
 - Faire un bilan, une rétrospective
 - Parler d'un ressenti, d'une ambiance d'équipe
 
-Vous l'avez déjà fait hier, avec **la carte talisman**.
+Vous venez de le faire, avec **votre carte du Jour 1**.
 
 </div>
 </div>

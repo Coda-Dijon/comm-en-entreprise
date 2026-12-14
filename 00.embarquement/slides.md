@@ -48,7 +48,44 @@ Chaque rugissement **inverse le sens** du cercle
 Nombres à rugir : 3, 6, 9, 12, 13, 15, 18, 21, 23, 24, 27, 30, 31, 32, 33.
 Pas de matériel. Si le groupe dépasse dix personnes, faire deux cercles qui se lancent un défi.
 Laisser échouer deux ou trois fois avant de proposer les 30 secondes de stratégie : c'est là que le groupe se met à communiquer.
-Débrief en une question : qu'est-ce qui vous a aidés à réussir ? (se regarder, garder le rythme, s'écouter, avoir une règle claire visible de tous). Faire le lien avec ce qui nous attend : s'écouter, se regarder, se mettre d'accord sur des règles. C'est aussi le premier geste collectif de l'équipage, avant même de se présenter.
+Débrief sur la slide suivante.
+-->
+
+---
+
+<span class="kicker">Débrief · en cercle · 5'</span>
+
+# Qu'est-ce qui <mark>s'est passé</mark> ?
+
+<span class="scene">L'hyperdrive est calibré. Avant de partir, l'équipage regarde comment il y est arrivé</span>
+
+<div class="grid-2 debrief">
+<div class="card">
+<span class="card__key">Les faits</span>
+
+Qu'avez-vous **remarqué** pendant les essais ? Qu'est-ce qui a changé entre le premier et le dernier ?
+
+</div>
+<div class="card">
+<span class="card__key">Le ressenti</span>
+
+Comment vous êtes-vous **senti** quand tout le monde repartait à 1 ? Et au 33 ?
+
+</div>
+<div class="card is-key">
+<span class="card__key">Ce qui a aidé</span>
+
+Qu'est-ce qui vous a **aidés à réussir** ? Qui a pris la parole, et comment ?
+
+</div>
+</div>
+
+<!--
+Des questions ouvertes, une à la fois : laisser le silence faire son travail, ne pas répondre à la place du groupe.
+Faire parler les faits avant les interprétations, puis le ressenti, puis le sens.
+Ce qui revient souvent : se regarder, garder le rythme, s'écouter, une règle claire et visible de tous, quelqu'un qui propose une stratégie, le droit à l'erreur.
+Lien avec la suite : s'écouter, se regarder, se mettre d'accord sur des règles. C'est le premier geste collectif de l'équipage, avant même de se présenter.
+Noter au paperboard les mots du groupe : on pourra y revenir pendant les deux jours.
 -->
 
 ---
@@ -91,104 +128,12 @@ L'équipe arrive, cartographie la mission, rend compte au conseil, décide de la
 | **Le Cœur**            | Chewbacca         | Veille sur chacun, sent quand l'ambiance se tend  |
 
 ---
-
-<span class="kicker">Le fil rouge</span>
-
-# Rencontres en chemin
-
-<div class="grid-4">
-<div class="card">
-<span class="card__key">La hiérarchie</span>
-<h3>Mon Mothma</h3>
-
-Attend des résultats et des garanties.
-
-</div>
-<div class="card">
-<span class="card__key">Le client</span>
-<h3>Le négociant de Mos Eisley</h3>
-
-Veut la valeur, pas les détails.
-
-</div>
-<div class="card">
-<span class="card__key">L'écrit différé</span>
-<h3>Les messages de R2-D2</h3>
-
-Laissent une trace, se lisent plus tard.
-
-</div>
-<div class="card is-key">
-<span class="card__key">L'inconfort</span>
-<h3>Boba Fett</h3>
-
-Impulsif, coupe la parole, exige une décision immédiate.
-
-</div>
-</div>
-
----
 layout: statement
 ---
 
 # Un personnage est <mark>un comportement</mark>,<br>pas une personne.
 
 Quand on parle de Han ou de Boba Fett, on parle d'une façon d'agir. Jamais de quelqu'un dans la salle.
-
----
-
-<span class="kicker">Connexion · seul · 5'</span>
-
-# Votre carte talisman
-
-<div class="cols cols--wide-left">
-<div>
-
-Choisissez une carte parmi celles posées sur la table.
-
-1. Elle dit **votre état d'esprit** ce matin
-2. Elle dit **ce que vous espérez** de ces deux jours
-
-Un tour rapide : une phrase par personne.
-
-</div>
-<div class="box box--accent">
-
-« J'ai pris cette carte parce que… »
-
-</div>
-</div>
-
-<!--
-Cartes : images de l'univers (planètes, vaisseaux, objets) ou cartes neutres de type Dixit.
--->
-
----
-
-<span class="kicker">Concepts · 5'</span>
-
-# Les règles de la mission
-
-<div class="grid-3">
-<div class="card">
-<h3>Bâton de parole</h3>
-
-Celui qui le tient parle. Les autres écoutent jusqu'au bout.
-
-</div>
-<div class="card">
-<h3>Minuteur</h3>
-
-Chaque activité a un temps annoncé. Quand il sonne, on conclut.
-
-</div>
-<div class="card">
-<h3>Parking lot</h3>
-
-Un sujet hors du cadre ? On le note sur le paperboard. On y revient plus tard.
-
-</div>
-</div>
 
 ---
 
@@ -206,18 +151,4 @@ Un sujet hors du cadre ? On le note sur le paperboard. On y revient plus tard.
 Mode d'attribution : tirage au sort, choix libre ou contre-emploi.
 Travailler en petits groupes de 7 au plus : chaque personnage est joué une seule fois. Dans un groupe plus petit, les personnages non attribués restent des personnages de l'histoire.
 Chaque personnage a un arc sur les deux jours : voir HISTOIRE.md.
--->
-
----
-
-<span class="kicker">Conclusion · 3'</span>
-
-# Votre promesse
-
-<p class="lead">Sur un post-it, écrivez <mark>une promesse</mark> que vous vous faites pour ces deux jours.</p>
-
-Gardez-la : on la relira à l'arrivée à la base.
-
-<!--
-Récupérer les post-its et les garder pour la clôture du Jour 2.
 -->

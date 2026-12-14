@@ -103,20 +103,19 @@ Question d'échelle issue de l'approche orientée solutions. Faire apparaître l
 Le barreau 5 a disparu, pour éviter la réponse tiède.
 On part des ressources (ce qui existe déjà) plutôt que des manques.
 Un point plus haut, pas 10 : on cherche un petit progrès, visible par les autres.
-Relire ensuite les promesses de l'Embarquement : ont-elles été tenues ?
 -->
 
 ---
 
 <span class="kicker">Clôture</span>
 
-# Votre promesse, et un mot
+# Le voyage, et un mot
 
 <div class="grid-2">
 <div class="card">
-<h3>Relisez votre promesse</h3>
+<h3>Relisez les mots du Jour 1</h3>
 
-Celle du post-it de l'embarquement. L'avez-vous tenue ?
+Ceux notés au paperboard avec les cartes, au matin du Jour 2. Qu'est-ce qui a changé depuis ?
 
 </div>
 <div class="card is-key">

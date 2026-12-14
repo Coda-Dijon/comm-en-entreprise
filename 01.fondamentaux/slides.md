@@ -174,46 +174,55 @@ Qu'attend-elle ?
 
 # Les trois niveaux d'écoute
 
-<div class="grid-3">
+<span class="scene">Han, la mâchoire serrée, devant l'équipage : « Ça va, le moteur tiendra. »</span>
+
+<div class="grid-3 listen">
 <div class="card">
-<span class="card__key">Niveau 1</span>
+<span class="card__key">Niveau 1 · sur moi</span>
 <h3>Écoute intérieure</h3>
 
-J'écoute à travers moi : mes pensées, ma prochaine réplique, mon histoire.
+J'entends, mais je pense à **moi** : mon avis, mon histoire, ma prochaine réplique.
+
+<p class="listen__ex"><strong>C-3PO</strong> « Ah, cela me rappelle le protocole 47-B, que j'ai moi-même… »</p>
 
 </div>
 <div class="card">
-<span class="card__key">Niveau 2</span>
+<span class="card__key">Niveau 2 · sur l'autre</span>
 <h3>Écoute centrée</h3>
 
-Mon attention est entièrement tournée vers l'autre et ses mots.
+Je suis tourné vers **l'autre** et **ses mots**. Je reformule, je questionne.
+
+<p class="listen__ex"><strong>Leia</strong> « Tu dis qu'il tiendra : jusqu'où, à ton avis ? »</p>
 
 </div>
 <div class="card is-key">
-<span class="card__key">Niveau 3</span>
+<span class="card__key">Niveau 3 · sur tout</span>
 <h3>Écoute globale</h3>
 
-Je perçois aussi le non-dit : émotions, énergie, silences, contexte.
+J'entends aussi **ce qui n'est pas dit** : le ton, le corps, les silences, l'ambiance.
+
+<p class="listen__ex"><strong>Luke</strong> « Tu dis que ça va, mais tu serres les dents. Qu'est-ce qui t'inquiète ? »</p>
 
 </div>
 </div>
 
-<div class="cols" style="margin-top: 20px">
-<div>
+<p class="lead" style="margin-top: 18px">On change de niveau sans cesse : l'enjeu est de <mark>remarquer où est son attention</mark>, et de la ramener.</p>
 
-### C-3PO, niveau 1
+<style>
+.listen .card { display: flex; flex-direction: column; }
+.listen .listen__ex { margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--line); font-style: italic; }
+.listen .listen__ex strong { display: block; font-style: normal; color: var(--accent); }
+.listen .card.is-key .listen__ex { border-color: rgba(0, 0, 0, .35); }
+.listen .card.is-key .listen__ex strong { color: inherit; }
+</style>
 
-« Ah, cela me rappelle le protocole 47-B que j'ai… »
-
-</div>
-<div>
-
-### Luke, niveau 3
-
-« Tu dis que ça va, mais tu n'as pas parlé de ton père. »
-
-</div>
-</div>
+<!--
+Une même phrase, trois façons de l'écouter. Lire la scène, puis les trois réponses : laquelle donne envie à Han de parler ?
+Niveau 1 : on ramène tout à soi. Ce n'est pas un défaut, c'est le niveau par défaut : on y est la plupart du temps.
+Niveau 2 : on suit les mots de l'autre. C'est le niveau de l'écoute active (slide suivante).
+Niveau 3 : on perçoit aussi le non-verbal et le contexte. On le nomme sans interpréter : « tu serres les dents », pas « tu as peur ».
+Question au groupe : dans le message du vent, à quel niveau écoutiez-vous ?
+-->
 
 <p class="source">Les niveaux d'écoute du coaching co-actif</p>
 
@@ -288,8 +297,46 @@ Au tableau : Luke et C-3PO servent d'exemples des deux niveaux.
 
 <Artefacts :items="[['01-fondamentaux/mur-du-conseil.html', 'Affiche du mur']]" />
 
-# Trois mots
+# Ma prochaine conversation
 
-<p class="lead">En trois mots : qu'est-ce qui change dans <mark>votre façon d'écouter</mark> ?</p>
+<p class="lead">Choisissez <mark>une seule chose</mark> à expérimenter dans votre prochaine conversation.</p>
 
-Un post-it par personne, collé au mur du conseil de guerre.
+<div class="cols" style="align-items: start">
+<div>
+
+<div class="grid-2 try">
+<div class="card"><h3>Reformuler</h3><p>« Si je comprends bien… » avant de donner mon avis</p></div>
+<div class="card"><h3>Trois secondes</h3><p>Laisser un silence quand l'autre a fini, avant de répondre</p></div>
+<div class="card"><h3>Une question ouverte</h3><p>« Comment tu vois ça ? » plutôt que « T'es d'accord ? »</p></div>
+<div class="card"><h3>Mon niveau d'écoute</h3><p>Repérer quand je pars au niveau 1, et revenir à l'autre</p></div>
+<div class="card"><h3>Mon oreille</h3><p>Remarquer quelle oreille j'ai tendue : faits, relation, appel, révélation</p></div>
+<div class="card"><h3>Le non-dit</h3><p>Nommer un signal sans l'interpréter : « Tu as l'air pressé »</p></div>
+</div>
+
+</div>
+<div class="box box--accent">
+
+### Sur votre post-it
+
+**Avec qui ?** Ma prochaine conversation : ce soir, demain, en équipe…
+
+**J'essaie de…** une action, observable
+
+**Je saurai que ça a marché si…**
+
+</div>
+</div>
+
+<style>
+.try { gap: 10px; }
+.try .card { padding: 10px 14px; }
+.try .card h3 { font-size: 18px; margin: 0 0 2px; }
+.try .card p { margin: 0; font-size: 15px; line-height: 1.35; }
+</style>
+
+<!--
+5' seul pour choisir et écrire, 5' pour un tour rapide : chacun lit son post-it en une phrase.
+Une seule expérience, petite et observable : « je vais mieux écouter » n'est pas une expérience, « je reformule une fois avant de répondre à mon binôme » en est une.
+La liste est un menu, pas une obligation : on peut inventer la sienne.
+On n'est pas obligé de réussir : on observe ce qui se passe. Au matin du Jour 2, pendant le tirage de cartes, on peut demander : qui a essayé ? Qu'avez-vous remarqué ?
+-->

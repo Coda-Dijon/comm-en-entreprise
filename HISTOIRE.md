@@ -18,7 +18,7 @@ Un équipage rebelle doit apporter des informations décisives à une base cach�
 | # | Chapitre | Module | Ce qui arrive dans l'histoire | Ce que la scène fait apprendre |
 |---|---|---|---|---|
 | | **Épisode I · La mission rebelle** | Ouverture | La galaxie est en pleine confusion. De jeunes recrues se réunissent. | Les objectifs du cours |
-| 0 | *(pas de texte déroulant)* | Embarquement | L'équipage se forme. Chacun prend son personnage et fait une promesse. | Les règles, les rôles |
+| 0 | *(pas de texte déroulant)* | Embarquement | L'équipage se forme : il se synchronise (Count to 33), puis chacun prend son personnage. | Les rôles |
 | I | **Le conseil de guerre** | 01 · Fondamentaux | L'ordre de départ passe de bouche à oreille et arrive déformé. Il dit « sans Lando ». Luke sent l'inquiétude de Leia mais se tait. | Émetteur-récepteur, quatre oreilles, niveaux d'écoute |
 | II | **Le hangar nord** | 02 · Types de communication | Une patrouille bloque la route. Le rendez-vous change, chaque canal en donne une version différente. Lando n'est pas prévenu. | Les canaux, synchrone et asynchrone, le 7-38-55 |
 | III | **Le plan change** | 03 · Adapter sa communication | La veille du départ, une patrouille bloque la route. Les éclaireurs (Luke parmi eux) ont repéré un passage par la ceinture. Leia doit faire accepter ce changement à Mon Mothma, alors que le négociant menace de se retirer. | Hiérarchie, client, pair : adapter l'entrée en matière |
@@ -29,7 +29,7 @@ Un équipage rebelle doit apporter des informations décisives à une base cach�
 | VII | **Deux routes** | 07 · Facilitation | Le conseil hésite entre deux routes. Le briefing de l'escadron tourne au désastre. Yoda conseille à Leia de guider au lieu de trancher. | Le daily, la posture de facilitateur |
 | VIII | **Après le combat** | 08 · Feedback | Le convoi d'essai frôle la catastrophe. Han accuse Luke devant tout le hangar. Il faut se dire les choses sans se blesser. | Méthode DESC, observer sans juger, introduction à la CNV |
 | IX | **L'équipage se fissure** | 09 · Freins et inconfort | Boba Fett impose ses décisions. Lando découvre qu'il est écarté depuis le début et accuse Leia. Elle voulait le protéger. | Les freins, le triangle de Karpman, la CNV en pratique |
-| X | **Le grand départ** | 10 · Clôture | À l'aube, le convoi part. Tout le monde connaît le plan, Lando l'a confirmé. | Le bilan, les promesses, l'évaluation |
+| X | **Le grand départ** | 10 · Clôture | À l'aube, le convoi part. Tout le monde connaît le plan, Lando l'a confirmé. | Le bilan, l'évaluation |
 
 ## Les arcs des personnages
 

@@ -1,0 +1,28 @@
+concepts.md
+  s_9032573c62a148::t_894d4857f2e3f1 22-23
+slides.md
+  s_9032573c62a148::t_dcb3eb2b01e2aa 62
+03.adapter-sa-communication/slides.md
+  s_9032573c62a148::t_827d15535800ea 36,40,43,47-48,50,54-55,57,74,76,78-82,86,90,94-97
+  s_9032573c62a148::t_bf49b190e6e42c 30,32,34,37-39,41-42,44-46,49,51-53,56,58-60,63-65,88,91-93,98,104,109-110,112,114,116-118,123,141-142,149
+  s_9032573c62a148::t_35a071b5098e25 89
+  s_9032573c62a148::t_dcb3eb2b01e2aa 9
+  s_9032573c62a148::t_ee0d22fab1c2b1 106,108,111,113,115,120,122,124-140,143-148
+  s_9032573c62a148::t_69df5ac2e09287 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d5d41205718a64ffa4f7f3399391442d47914a1b",
+  "prompts": {},
+  "sessions": {
+    "s_9032573c62a148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f09b171a-7cb7-4421-a163-fe61d3f0985c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

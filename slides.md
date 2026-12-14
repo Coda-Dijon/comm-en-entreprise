@@ -149,11 +149,11 @@ L'équipe arrive à la base.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Épisode II" title="La base cachée">
+<ChapterText episode="Épisode II" title="La base cachée">
 
 Après une nuit en hyperespace, l'équipage atteint enfin la base cachée. Les informations sont arrivées intactes. Il faut maintenant décider de l'opération finale.
 
@@ -161,7 +161,7 @@ Sur la base, tout s'accélère : les messages s'empilent, le conseil attend un c
 
 L'équipage a appris à s'écouter et à se comprendre. Saura-t-il parler, décider et traverser les tensions ensemble ?
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

@@ -11,11 +11,11 @@ Scène du débriefing après un combat · 50 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre VIII" title="Après le combat">
+<ChapterText episode="Chapitre VIII" title="Après le combat">
 
 Le convoi d'essai est tombé sur une patrouille. Tout le monde est rentré, mais de justesse.
 
@@ -23,7 +23,7 @@ Dans le hangar, Han explose : « Luke, tu nous as encore fait perdre du temps ! 
 
 Avant le départ définitif, l'équipage doit se dire les choses, sans se blesser.
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

@@ -11,11 +11,11 @@ Clôture et évaluation · 45 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre X" title="Le grand départ">
+<ChapterText episode="Chapitre X" title="Le grand départ">
 
 À l'aube, le convoi quitte la base. Tout le monde connaît le plan : il est sur la carte, et Lando l'a confirmé lui-même.
 
@@ -23,7 +23,7 @@ Luke a parlé devant le conseil. Han a dit ce qu'il ressentait sans accuser. Lei
 
 La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans votre propre équipe ?
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

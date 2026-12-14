@@ -373,6 +373,24 @@ html:root .gc-dark {
   color: var(--accent);
 }
 
+/* Présentation de chapitre : texte posé, centré */
+.slidev-layout.chapter-slide {
+  overflow: hidden;
+}
+
+/* Transition « film » : fondu au noir, puis fondu d'ouverture sur le slide suivant.
+   Posée dans le frontmatter (transition: film), elle s'applique en quittant le slide. */
+.film-leave-active {
+  transition: opacity 1.2s ease-in;
+}
+.film-enter-active {
+  transition: opacity 1s ease-out 1.2s;
+}
+.film-enter-from,
+.film-leave-to {
+  opacity: 0;
+}
+
 /* Texte déroulant : noir et étoiles, sans barre de lecture parasite */
 .slidev-layout.crawl-slide {
   overflow: hidden;

@@ -11,11 +11,11 @@ Scène du changement d'itinéraire à faire accepter par Mon Mothma · 90 minute
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre III" title="Le plan change">
+<ChapterText episode="Chapitre III" title="Le plan change">
 
 La veille du départ, une patrouille impériale bloque la route prévue. Les éclaireurs ont repéré un passage par la ceinture d'astéroïdes.
 
@@ -23,7 +23,7 @@ Leia doit annoncer le changement à Mon Mothma et obtenir son accord. Le négoci
 
 Leia connaît ses principes par cœur. Mais face à la hiérarchie et au client, ils ne suffisent plus : elle devra commencer par ce que l'autre a besoin d'entendre.
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

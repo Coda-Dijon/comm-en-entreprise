@@ -11,11 +11,11 @@ Scène de la carte de la galaxie · 60 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre V" title="La carte de la galaxie">
+<ChapterText episode="Chapitre V" title="La carte de la galaxie">
 
 Premier matin sur la base. Une décision a été prise cette nuit : le convoi part à 6h. Elle se cache quelque part dans un fil de quarante messages.
 
@@ -23,7 +23,7 @@ Lando ne l'a jamais vue. Han jure qu'on avait dit 8h. C-3PO propose de relire le
 
 Leia tranche : désormais, tout ce qui compte sera visible, sur une carte, aux yeux de tous.
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

@@ -11,11 +11,11 @@ Scène du compte rendu au conseil de la Rébellion · 60 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre VI" title="Devant le conseil">
+<ChapterText episode="Chapitre VI" title="Devant le conseil">
 
 La carte est prête. Le conseil de la Rébellion attend un compte rendu de deux minutes, pas une de plus.
 
@@ -23,7 +23,7 @@ Pour le convoi final, Luke a une idée : reprendre la ceinture d'astéroïdes, c
 
 Cassian le pousse vers l'estrade. Aujourd'hui, Luke doit trouver sa première phrase.
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

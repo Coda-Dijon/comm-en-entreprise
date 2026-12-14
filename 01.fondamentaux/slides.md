@@ -11,11 +11,11 @@ Scène du conseil de guerre · 55 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre I" title="Le conseil de guerre">
+<ChapterText episode="Chapitre I" title="Le conseil de guerre">
 
 Avant le départ, Leia réunit l'équipage dans un avant-poste oublié. Les espions de l'Empire écoutent les ondes : l'ordre de départ passera de bouche à oreille.
 
@@ -23,7 +23,7 @@ Mais l'ordre arrive déformé. Han a entendu 8h, C-3PO s'est perdu dans les dét
 
 Luke, lui, a senti l'inquiétude de Leia. Il n'a rien dit… Avant de partir, l'équipage doit apprendre à s'écouter.
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

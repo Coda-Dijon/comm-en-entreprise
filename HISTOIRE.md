@@ -1,6 +1,6 @@
 # L'histoire globale : la mission rebelle
 
-Ce document sert à relire les enchaînements du fil rouge. Chaque module s'ouvre sur un texte déroulant, qui place la scène et fait avancer les personnages. La musique joue sur chacun.
+Ce document sert à relire les enchaînements du fil rouge. Le cours s'ouvre sur un texte déroulant en musique (Épisode I). Chaque module, et l'ouverture du Jour 2, s'ouvre ensuite sur un texte posé qui apparaît en fondu, puis s'efface en fondu au noir : il place la scène et fait avancer les personnages.
 
 ## En une phrase
 

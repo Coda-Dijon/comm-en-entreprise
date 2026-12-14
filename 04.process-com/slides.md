@@ -10,11 +10,11 @@ Scène de la nuit en hyperespace · 75 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre IV" title="Six pilotes, six langues">
+<ChapterText episode="Chapitre IV" title="Six pilotes, six langues">
 
 Le plan est enfin validé. Le cargo file vers la base cachée, mais la nuit en hyperespace est longue, et l'équipage se dispute pour un rien.
 
@@ -22,7 +22,7 @@ Han plaisante, C-3PO calcule des probabilités, Luke rêve devant le hublot. Lan
 
 Ils disent les mêmes mots, mais ils n'entendent pas la même chose. Pour arriver ensemble, chacun devra apprendre la langue des autres…
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

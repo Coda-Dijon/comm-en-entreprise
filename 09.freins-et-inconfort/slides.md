@@ -11,11 +11,11 @@ Scène du hangar où l'équipage se fissure · 50 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre IX" title="L'équipage se fissure">
+<ChapterText episode="Chapitre IX" title="L'équipage se fissure">
 
 Boba Fett a rejoint le convoi comme escorte. Il coupe la parole, exige des décisions immédiates et veut partir sans attendre personne.
 
@@ -23,7 +23,7 @@ Et ce soir, Lando a découvert la vérité : depuis le premier jour, chaque ordr
 
 La tension monte dans le hangar. La mission ne survivra pas à une nouvelle dispute…
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

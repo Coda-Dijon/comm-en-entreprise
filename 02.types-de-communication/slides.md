@@ -11,11 +11,11 @@ Scène des messages à transmettre · 60 minutes.
 
 ---
 layout: statement
-class: crawl-slide
-music: true
+class: chapter-slide
+transition: film
 ---
 
-<OpeningCrawl episode="Chapitre II" title="Le hangar nord">
+<ChapterText episode="Chapitre II" title="Le hangar nord">
 
 Le voyage commence. À mi-chemin, une patrouille impériale bloque la route : le point de rendez-vous doit changer, et vite.
 
@@ -23,7 +23,7 @@ R2-D2 envoie ses messages, Cassian court de vaisseau en vaisseau, Han allume les
 
 Une fois de plus, personne n'a prévenu Lando. Quel canal aurait permis de prévenir tout l'équipage ?
 
-</OpeningCrawl>
+</ChapterText>
 
 ---
 

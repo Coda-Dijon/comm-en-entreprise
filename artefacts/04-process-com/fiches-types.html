@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fiches des six types · Process Com · Module 04</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 04 · Process Com : les six types, une demi-page A4 chacun (3 feuilles).
+  Même contenu que les slides « Le type … » du deck : traits, perception, motivation, mots, pilote de l'équipage.
+  Photos : public/images/pcm/ (servies sous images/pcm/ sur le site). Sans photo, un cadre vide.
+-->
+<style>
+  .ty { padding: 9mm 12mm 8mm 15mm; display: grid; grid-template-columns: 1fr 52mm; gap: 7mm; position: relative; }
+  .ty::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4mm; background: var(--c); }
+  .ty__main { display: flex; flex-direction: column; gap: 4.5mm; min-width: 0; }
+  .ty h2 { font: 800 21pt var(--title); margin: 0; line-height: 1.1; }
+  .ty h2 small { display: block; font: 600 8pt var(--title); color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .ty h2 .pct { font-size: 13pt; color: var(--muted); }
+  .ty ul { margin: 0; padding-left: 5mm; font-size: 12.5pt; line-height: 1.45; }
+  .ty li + li { margin-top: .8mm; }
+  .ty .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .ty .fact { border: .4mm solid var(--line); border-top: 1.5mm solid var(--c); border-radius: 1.5mm; padding: 2.5mm 3.5mm; font-size: 11.5pt; }
+  .ty .fact b { display: block; font-size: 7.5pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .ty .words { margin-top: auto; background: var(--soft); border-left: 1.5mm solid var(--c); border-radius: 1.5mm; padding: 3mm 4mm; font-size: 12pt; font-style: italic; }
+  .ty .words b { display: block; font-style: normal; font-size: 7.5pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: .8mm; }
+  .ty__pilot { border: .4mm solid var(--line); border-radius: 2mm; padding: 3mm; display: flex; flex-direction: column; gap: 2.5mm; font-size: 10.5pt; }
+  .ty__pilot .key { font: 600 6.8pt var(--title); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .ty__pilot .photo { height: 66mm; border-radius: 1.5mm; overflow: hidden; background: var(--night); border: .6mm solid var(--c); }
+  .ty__pilot .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+  .ty__pilot h3 { font: 800 11pt var(--title); margin: 0; }
+  .ty__pilot p { margin: 0; }
+  .ty__pilot em { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Fiches des six types Process Com · 2 par feuille A4, 3 feuilles</span><button onclick="print()">Imprimer</button></div>
+
+<div id="sheets"></div>
+
+<script>
+const TYPES = [
+  { id: 'promoteur', nom: 'Promoteur', pct: '5 %', en: 'doer',
+    traits: ['Adaptable, charmeur, plein de ressources', 'Un fonceur : donnez-lui un défi, il l\'accepte dans la seconde, même sans savoir comment il va le relever'],
+    perception: 'l\'action', motive: 'les défis',
+    mots: '« Allons-y ! » « … fais-le » « … mets le paquet » « Faisons en sorte que ça arrive ! »',
+    pilote: { id: 'lando', nom: 'Lando Calrissian', role: 'Le Messager', quote: '« Allons-y ! Mets le paquet, je m\'occupe du reste. »', canal: 'directif', stress: 'manipule, contourne les règles' } },
+  { id: 'empathique', nom: 'Empathique', pct: '30 %', en: 'harmonizer',
+    traits: ['Chaleureux, sensible et compatissant', 'Il prend soin des autres et de l\'ambiance du groupe'],
+    perception: 'les émotions (compassion)', motive: 'le bien-être collectif',
+    mots: '« Je sens que… » « Je ressens… » « Je comprends ce que tu ressens… » « … bien-être » « Je me sens proche »',
+    pilote: { id: 'chewbacca', nom: 'Chewbacca', role: 'Le Cœur', quote: 'Traduit par C-3PO : « Il dit qu\'il sent que Luke ne va pas bien. »', canal: 'nourricier', stress: 'se suradapte, fait des erreurs bêtes' } },
+  { id: 'energiseur', nom: 'Énergiseur', pct: '20 %', en: 'funster',
+    traits: ['Ludique, créatif, spontané', 'Il cherche l\'amusement partout et réagit spontanément, sans filtre'],
+    perception: 'les réactions (humour)', motive: 'les échanges ludiques',
+    mots: 'Des mots familiers et des onomatopées : « Waouh ! » « J\'adore… » « J\'ai envie… »',
+    pilote: { id: 'han', nom: 'Han Solo', role: 'Le Guerrier loyal', quote: '« Waouh, j\'adore ce tas de ferraille ! J\'ai envie de le piloter. »', canal: 'ludique', stress: 'blâme, se plaint, « oui, mais… »' } },
+  { id: 'analyseur', nom: 'Analyseur', pct: '25 %', en: 'thinker',
+    traits: ['Responsable, organisé, logique', 'Un véritable analyste : il comprend finement les systèmes et brille par son efficacité'],
+    perception: 'la pensée logique', motive: 'la reconnaissance de son travail',
+    mots: '« Quelles options… » « Je pense… » « Que signifie… » « … les faits » « Premièrement, deuxièmement… » « Optimiser… »',
+    pilote: { id: 'c3po', nom: 'C-3PO', role: 'L\'Érudit', quote: '« Premièrement, le moteur. Deuxièmement, le bouclier. Quelles options nous reste-t-il ? »', canal: 'interrogatif', stress: 'surcontrôle, reproche aux autres de ne pas réfléchir' } },
+  { id: 'perseverant', nom: 'Persévérant', pct: '10 %', en: 'persister',
+    traits: ['Dévoué, consciencieux, observateur', 'Une personne de principes, pour qui les valeurs et les opinions comptent beaucoup'],
+    perception: 'les opinions (valeurs)', motive: 'la reconnaissance de sa contribution',
+    mots: '« À mon avis… » « Nous devrions… » « Je crois que… » « … respect » « … valeurs » « … engagement » « … point de vue »',
+    pilote: { id: 'leia', nom: 'Leia Organa', role: 'Le Capitaine', quote: '« À mon avis, nous devrions tenir notre engagement envers le conseil. »', canal: 'interrogatif', stress: 'part en croisade, sermonne' } },
+  { id: 'imagineur', nom: 'Imagineur', pct: '10 %', en: 'imaginer',
+    traits: ['Calme, réfléchi, imaginatif', 'Un penseur profond : son recul et son imagination modélisent des idées complexes… et lui valent d\'être dit « dans la lune »'],
+    perception: 'l\'imagination', motive: 'le fait qu\'on lui demande de contribuer',
+    mots: '« Je vais voir… » « Prendre du recul… » « Et si… » « … perspective » « … projeter » « Prendre le temps de réfléchir »',
+    pilote: { id: 'luke', nom: 'Luke Skywalker', role: 'Le Voyageur discret', quote: '« Et si on passait par la ceinture ? Laissez-moi y réfléchir. »', canal: 'directif ou interrogatif', stress: 'se met en retrait, attend passivement' } },
+];
+
+// Photos : sur le site (images/pcm/), puis depuis le repo (public/images/pcm/), en jpg, png ou webp.
+const BASES = ['../../images/pcm/', '../../public/images/pcm/'];
+const EXT = ['jpg', 'png', 'webp'];
+const SOURCES = BASES.flatMap(b => EXT.map(e => b + '%s.' + e));
+function essaieSuivante(img) {
+  const n = Number(img.dataset.try) + 1;
+  if (n >= SOURCES.length) { img.remove(); return; }
+  img.dataset.try = n;
+  img.src = SOURCES[n].replace('%s', img.dataset.id);
+}
+
+const fiche = t => `
+  <article class="ty" style="--c: var(--pcm-${t.id})">
+    <div class="ty__main">
+      <h2><small>Process Com · les six types</small>${t.nom} <span class="pct">(${t.pct} des bases)</span></h2>
+      <ul>${t.traits.map(x => `<li>${x}</li>`).join('')}<li>En anglais : le <em>${t.en}</em></li></ul>
+      <div class="facts">
+        <div class="fact"><b>Perception</b>${t.perception}</div>
+        <div class="fact"><b>Motivé par</b>${t.motive}</div>
+        <div class="fact"><b>Canal préféré</b>${t.pilote.canal}</div>
+        <div class="fact"><b>Sous stress</b>${t.pilote.stress}</div>
+      </div>
+      <div class="words"><b>Ses mots</b>${t.mots}</div>
+    </div>
+    <div class="ty__pilot">
+      <span class="key">Dans l'équipage · ${t.pilote.role}</span>
+      <div class="photo"><img data-id="${t.pilote.id}" data-try="0" src="${SOURCES[0].replace('%s', t.pilote.id)}" onerror="essaieSuivante(this)" alt="${t.pilote.nom}"></div>
+      <h3>${t.pilote.nom}</h3>
+      <p><em>${t.pilote.quote}</em></p>
+    </div>
+  </article>`;
+
+let html = '';
+for (let i = 0; i < TYPES.length; i += 2)
+  html += `<section class="sheet"><div class="cards cards--2x1">${fiche(TYPES[i])}${fiche(TYPES[i + 1])}</div></section>`;
+document.getElementById('sheets').innerHTML = html;
+</script>
+</body>
+</html>

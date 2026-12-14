@@ -110,6 +110,8 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 
 <span class="kicker">Concepts · les six types</span>
 
+<Artefacts :items="[['04-process-com/fiches-types.html', 'Fiches des six types']]" />
+
 # Le type <span class="pcm-word" data-pcm="promoteur">promoteur</span> (5 %)
 
 <div class="cols pcm-type">
@@ -136,6 +138,8 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 ---
 
 <span class="kicker">Concepts · les six types</span>
+
+<Artefacts :items="[['04-process-com/fiches-types.html', 'Fiches des six types']]" />
 
 # Le type <span class="pcm-word" data-pcm="empathique">empathique</span> (30 %)
 
@@ -164,6 +168,8 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 
 <span class="kicker">Concepts · les six types</span>
 
+<Artefacts :items="[['04-process-com/fiches-types.html', 'Fiches des six types']]" />
+
 # Le type <span class="pcm-word" data-pcm="energiseur">énergiseur</span> (20 %)
 
 <div class="cols pcm-type">
@@ -190,6 +196,8 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 ---
 
 <span class="kicker">Concepts · les six types</span>
+
+<Artefacts :items="[['04-process-com/fiches-types.html', 'Fiches des six types']]" />
 
 # Le type <span class="pcm-word" data-pcm="analyseur">analyseur</span> (25 %)
 
@@ -218,6 +226,8 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 
 <span class="kicker">Concepts · les six types</span>
 
+<Artefacts :items="[['04-process-com/fiches-types.html', 'Fiches des six types']]" />
+
 # Le type <span class="pcm-word" data-pcm="perseverant">persévérant</span> (10 %)
 
 <div class="cols pcm-type">
@@ -244,6 +254,8 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 ---
 
 <span class="kicker">Concepts · les six types</span>
+
+<Artefacts :items="[['04-process-com/fiches-types.html', 'Fiches des six types']]" />
 
 # Le type <span class="pcm-word" data-pcm="imagineur">imagineur</span> (10 %)
 

@@ -59,7 +59,7 @@ En **tête-à-tête**, au bon moment · **clair** · **spécifique** (un sujet) 
 
 <span class="kicker">Concepts · 2'</span>
 
-# Pas seulement l'affaire des managers
+# Pas seulement l'affaire du management
 
 <div class="cols cols--wide-right" style="align-items: start">
 <div>
@@ -70,7 +70,7 @@ Un bon feedback est **fréquent** et **enrichissant**. C'est un facteur de perfo
 - **Débutant** : un feedback maladroit. Blagues, injonctions, flou
 - **Confirmé** : sincérité, impact, dialogue
 
-<p class="lead">Il concerne <mark>chacun</mark> dans l'équipe.</p>
+<p class="lead">Il concerne <mark>tout le monde</mark> dans l'équipe.</p>
 
 </div>
 <Sketch src="feedback/efficacite.webp" alt="Efficacité du feedback : niveau 0, débutant, confirmé" :height="440" />
@@ -256,7 +256,7 @@ La CNV va plus loin que le DESC : l'**émotion** est reliée à un **besoin**, e
 </div>
 
 <!--
-Piège courant : « je me sens ignoré » n'est pas un sentiment, c'est un jugement déguisé. Distribuer une liste de sentiments et de besoins.
+Piège courant : « je me sens ignoré·e » n'est pas un sentiment, c'est un jugement déguisé. Distribuer une liste de sentiments et de besoins.
 -->
 
 ---
@@ -308,7 +308,7 @@ Le feedback **réduit la zone aveugle**.
 1. **Ne pas réagir** tout de suite
 2. **Reformuler** pour vérifier
 3. **Questionner** pour avoir un exemple
-4. **Remercier**, puis décider seul quoi en faire
+4. **Remercier**, puis décider par soi-même quoi en faire
 
 </div>
 </div>

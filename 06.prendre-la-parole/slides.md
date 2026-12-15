@@ -140,7 +140,7 @@ Luke a souvent la bonne idée. Il lui manque **la première phrase**.
 
 1. **Préparez (8')** : par deux, devant la carte de votre équipe, écrivez votre **message clé**, vos **trois points** et **un exemple**
 2. **Présentez (2' par binôme)** : debout, devant la carte. Le reste du groupe joue **le conseil**
-3. **Le conseil répond (1')** : chacun remplit sa fiche, puis deux personnes donnent **une force** et **une piste**
+3. **Le conseil répond (1')** : chaque personne remplit sa fiche, puis deux personnes donnent **une force** et **une piste**
 4. **On enchaîne** : binôme suivant, nouvelle carte ou même carte
 
 </div>
@@ -161,7 +161,7 @@ Luke a souvent la bonne idée. Il lui manque **la première phrase**.
 
 <!--
 Concrètement : former des binômes à l'intérieur de chaque équipe du module 05. Chaque binôme présente la carte de son équipe (deux binômes d'une même équipe peuvent présenter la même carte : deux styles, un même contenu, comme Luke et Cassian).
-Préparation : 8 minutes, une feuille ou un post-it par binôme pour le message clé, les trois points et l'exemple. Un seul parle ou les deux se partagent : au choix, mais le message clé arrive en premier.
+Préparation : 8 minutes, une feuille ou un post-it par binôme pour le message clé, les trois points et l'exemple. Une seule personne parle ou les deux se partagent la parole : au choix, mais le message clé arrive en premier.
 Passage : 2 minutes au minuteur visible, on coupe à 2 minutes. Le conseil (tout le reste du groupe) remplit la fiche de retour : une ligne par binôme, une coche par critère.
 Retour : 1 minute, deux personnes seulement, une force puis une piste. Pas de débat.
 Avec 6 binômes : 8' de préparation + 6 × 3' = 26', il reste 4' pour un mot de clôture : qu'est-ce qui rend un compte rendu facile à suivre ?

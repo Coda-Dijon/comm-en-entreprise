@@ -20,7 +20,7 @@ Le plan est enfin validé. Le cargo file vers la base cachée, mais la nuit en h
 
 Han plaisante, C-3PO calcule des probabilités, Luke rêve devant le hublot. Lando promet que tout ira bien, Leia rappelle les principes de la Rébellion, Chewbacca s'inquiète pour tout le monde.
 
-Ils disent les mêmes mots, mais ils n'entendent pas la même chose. Pour arriver ensemble, chacun devra apprendre la langue des autres…
+Les mêmes mots circulent, mais personne n'entend la même chose. Pour arriver ensemble, tout l'équipage devra apprendre la langue des autres…
 
 </ChapterText>
 
@@ -32,13 +32,13 @@ Ils disent les mêmes mots, mais ils n'entendent pas la même chose. Pour arrive
 
 # Parle-moi de ton rêve
 
-<span class="scene">Nuit en hyperespace : chacun raconte ce qu'il fera quand la guerre sera finie</span>
+<span class="scene">Nuit en hyperespace : tout le monde raconte ses projets pour l'après-guerre</span>
 
 <div class="cols">
 <div>
 
 1. **A raconte (4')** : « Quel est ton rêve ? Comment comptes-tu te mettre **en action** pour l'atteindre ? »
-2. **B écoute et note les mots exacts** : pas un résumé, ses expressions à lui
+2. **B écoute et note les mots exacts** : pas un résumé, ses propres expressions
 3. **On inverse (4')**
 4. **Gardez vos notes** : elles serviront juste après les concepts
 
@@ -48,7 +48,7 @@ Ils disent les mêmes mots, mais ils n'entendent pas la même chose. Pour arrive
 ### Ce que B note
 
 - Les mots qui **reviennent**
-- Comment il parle de l'action : un **plan**, des **valeurs**, une **envie**, un **défi**, **les autres**, une **image**
+- Comment A parle de l'action : un **plan**, des **valeurs**, une **envie**, un **défi**, **les autres**, une **image**
 - Ce qui semble lui **donner de l'énergie**
 
 </div>
@@ -56,8 +56,8 @@ Ils disent les mêmes mots, mais ils n'entendent pas la même chose. Pour arrive
 
 <!--
 Ne pas annoncer tout de suite à quoi serviront les notes : on veut un vocabulaire spontané.
-Le rêve peut être professionnel ou personnel, grand ou petit. Chacun garde la main sur ce qu'il raconte.
-Le formateur peut lancer l'exemple : « Mon rêve, c'est d'ouvrir une école de pilotage sur Tatooine. Premièrement… »
+Le rêve peut être professionnel ou personnel, grand ou petit. Chaque personne choisit ce qu'elle raconte.
+Vous pouvez lancer l'exemple : « Mon rêve, c'est d'ouvrir une école de pilotage sur Tatooine. Premièrement… »
 -->
 
 ---
@@ -78,14 +78,14 @@ Psychologue américain, formé à l'**analyse transactionnelle**. Prix Eric Bern
 <span class="card__key">Quand</span>
 <h3>Les années 1970</h3>
 
-En observant ses patients, il remarque que **sous stress, chacun réagit de façon prévisible**. À partir de 1978, la **NASA** s'en sert pour sélectionner et suivre ses astronautes.
+En observant ses patients, il remarque que **sous stress, chaque personne réagit de façon prévisible**. À partir de 1978, la **NASA** s'en sert pour sélectionner et suivre ses astronautes.
 
 </div>
 <div class="card">
 <span class="card__key">Quoi</span>
 <h3>Un modèle de communication</h3>
 
-**Six types** de personnalité. Chacun perçoit le monde à sa façon, a ses besoins et son **canal** préféré.
+**Six types** de personnalité. Chaque type perçoit le monde à sa façon, a ses besoins et son **canal** préféré.
 
 </div>
 <div class="card is-key">
@@ -108,7 +108,7 @@ Parler à l'autre **dans sa langue**, et repérer le stress **avant** qu'il tour
 <!--
 Le contexte avant le modèle : qui, quand, quoi, pourquoi.
 Taibi Kahler vient de l'analyse transactionnelle (Eric Berne). Ses travaux sur les drivers (le « miniscript ») lui valent le prix Eric Berne en 1977. Il en tire ensuite le Process Communication Model.
-L'anecdote NASA parle aux participants : un équipage confiné, qui doit se comprendre sous pression. C'est exactement la situation de nos pilotes en hyperespace.
+L'anecdote NASA parle au groupe : un équipage confiné, qui doit se comprendre sous pression. C'est exactement la situation de nos pilotes en hyperespace.
 Prudence à garder en tête : modèle commercial, utile pour se parler, peu étudié scientifiquement. Une grille de lecture, jamais une étiquette.
 -->
 
@@ -121,7 +121,7 @@ Prudence à garder en tête : modèle commercial, utile pour se parler, peu étu
 <div class="cols condo-cols">
 <div class="condo-list">
 
-- **Six types** en chacun de nous, tous avec de la valeur
+- **Six types** en chaque personne, tous avec de la valeur
 - **La base** : présente dès la naissance, elle ne change pas
 - **L'ordre des étages** se fixe vers 7 ans
 - **La phase** : l'étage qu'on vit en ce moment, avec ses besoins
@@ -159,7 +159,7 @@ La phase peut changer au cours de la vie, la base jamais. Le driver est un signa
 
 <!--
 Lire le quadrant par axe : à gauche, l'énergie vient de la relation ; à droite, de la tâche. En haut, la motivation est interne ; en bas, elle vient de l'extérieur.
-Les côtés disent comment chacun préfère travailler : en groupe, en marge du groupe, seul ou à deux, seul.
+Les côtés disent comment chaque type préfère travailler : en groupe, en marge du groupe, en solo ou à deux, en solo.
 Version imprimable avec photos : process-comm/print/quadrant-pcm.pdf (usage en salle uniquement).
 Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pas de bonne réponse, seulement des indices.
 -->
@@ -175,10 +175,10 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 <div class="cols pcm-type">
 <div>
 
-- Adaptable, charmeur, plein de ressources
-- En anglais, le *doer* : un fonceur. Donnez-lui un défi, il l'accepte dans la seconde, même sans savoir comment il va le relever
+- Adaptabilité, charme, débrouillardise
+- En anglais, le *doer* : une personne qui fonce. Donnez-lui un défi : elle l'accepte dans la seconde, même sans savoir comment le relever
 - Perception : **l'action**
-- Motivé par **les défis**
+- Ce qui motive : **les défis**
 
 <p class="pcm-quote" data-pcm="promoteur">« Allons-y ! » « … fais-le » « … mets le paquet » « Faisons en sorte que ça arrive ! »</p>
 
@@ -204,10 +204,10 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 <div class="cols pcm-type">
 <div>
 
-- Chaleureux, sensible et compatissant
-- En anglais, l'*harmonizer* : il prend soin des autres et de l'ambiance du groupe
+- Chaleur, sensibilité, compassion
+- En anglais, l'*harmonizer* : prend soin des autres et de l'ambiance du groupe
 - Perception : **les émotions (compassion)**
-- Motivé par **le bien-être collectif**
+- Ce qui motive : **le bien-être collectif**
 
 <p class="pcm-quote" data-pcm="empathique">« Je sens que… » « Je ressens… » « Je comprends ce que tu ressens… » « … bien-être » « Je me sens proche »</p>
 
@@ -233,10 +233,10 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 <div class="cols pcm-type">
 <div>
 
-- Ludique, créatif, spontané
-- En anglais, le *funster* : il cherche l'amusement partout et réagit spontanément, sans filtre
+- Humour, créativité, spontanéité
+- En anglais, le *funster* : cherche l'amusement partout et réagit spontanément, sans filtre
 - Perception : **les réactions (humour)**
-- Motivé par **les échanges ludiques**
+- Ce qui motive : **les échanges ludiques**
 
 <p class="pcm-quote" data-pcm="energiseur">Des mots familiers et des onomatopées : « Waouh ! » « J'adore… » « J'ai envie… »</p>
 
@@ -262,10 +262,10 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 <div class="cols pcm-type">
 <div>
 
-- Responsable, organisé, logique
-- En anglais, le *thinker* : un véritable analyste. Il comprend finement les systèmes et brille par son efficacité
+- Sens des responsabilités, organisation, logique
+- En anglais, le *thinker* : un esprit d'analyse, qui comprend finement les systèmes et brille par son efficacité
 - Perception : **la pensée logique**
-- Motivé par **la reconnaissance de son travail**
+- Ce qui motive : **la reconnaissance de son travail**
 
 <p class="pcm-quote" data-pcm="analyseur">« Quelles options… » « Je pense… » « Que signifie… » « … les faits » « Premièrement, deuxièmement… » « Optimiser… »</p>
 
@@ -291,10 +291,10 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 <div class="cols pcm-type">
 <div>
 
-- Dévoué, consciencieux, observateur
+- Dévouement, conscience professionnelle, sens de l'observation
 - En anglais, le *persister* : une personne de principes, pour qui les valeurs et les opinions comptent beaucoup
 - Perception : **les opinions (valeurs)**
-- Motivé par **la reconnaissance de sa contribution**
+- Ce qui motive : **la reconnaissance de sa contribution**
 
 <p class="pcm-quote" data-pcm="perseverant">« À mon avis… » « Nous devrions… » « Je crois que… » « … respect » « … valeurs » « … engagement » « … point de vue »</p>
 
@@ -320,10 +320,10 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 <div class="cols pcm-type">
 <div>
 
-- Calme, réfléchi, imaginatif
-- En anglais, l'*imaginer* : un penseur profond. Son recul et son imagination modélisent des idées complexes… et lui valent d'être dit « dans la lune »
+- Calme, réflexion, imagination
+- En anglais, l'*imaginer* : un esprit profond. Son recul et son imagination modélisent des idées complexes… et lui valent de passer pour « dans la lune »
 - Perception : **l'imagination**
-- Motivé par **le fait qu'on lui demande de contribuer**
+- Ce qui motive : **qu'on lui demande de contribuer**
 
 <p class="pcm-quote" data-pcm="imagineur">« Je vais voir… » « Prendre du recul… » « Et si… » « … perspective » « … projeter » « Prendre le temps de réfléchir »</p>
 
@@ -349,7 +349,7 @@ Et Cassian ? Laisser le groupe deviner sa base pendant la pratique : il n'y a pa
 <div class="cols">
 <div>
 
-1. **Seul (2')** : soulignez dans vos notes les mots qui ressemblent à un type
+1. **En solo (2')** : soulignez dans vos notes les mots qui ressemblent à un type
 2. **Une hypothèse** : quel type semble **prédominant** chez votre binôme ?
 3. **À deux (3')** : partagez vos indices. Votre binôme dit ce qui lui parle
 
@@ -374,7 +374,7 @@ Les types qui reviennent souvent dans un récit de rêve : Imagineur (« et si�
 
 # Quatre canaux pour se parler
 
-<p class="lead">Le canal, c'est <mark>le ton de la phrase</mark>. Sur le bon canal, l'autre répond ; sinon, il décroche.</p>
+<p class="lead">Le canal, c'est <mark>le ton de la phrase</mark>. Sur le bon canal, on vous répond ; sinon, on décroche.</p>
 
 <div class="grid-4 channels-pcm">
 <div class="card" data-pcm="empathique">
@@ -391,7 +391,7 @@ Les types qui reviennent souvent dans un récit de rêve : Imagineur (« et si�
 </div>
 <div class="card" data-pcm="energiseur">
 <span class="card__key">Ludique</span>
-<p class="tone">Léger, joueur, plein d'énergie</p>
+<p class="tone">Légèreté, jeu, énergie</p>
 <p class="ex">« Une ceinture d'astéroïdes ? Génial, on va s'amuser ! »</p>
 <p class="who">Pour <b>Han</b><br>énergiseur</p>
 </div>
@@ -418,7 +418,7 @@ Les types qui reviennent souvent dans un récit de rêve : Imagineur (« et si�
 Le canal, c'est la manière de formuler, pas le support (rien à voir avec les canaux du module 02).
 Faire l'expérience : dire « Vérifie le réacteur. Rapport dans dix minutes. » à Chewbacca. Il obéit peut-être, mais il se sent rejeté. Dire « Génial, on va s'amuser ! » à C-3PO : il panique, il voulait des chiffres.
 Règle de Kahler : la communication passe quand on répond sur le même canal que celui qui est proposé. Une question appelle une réponse, une blague appelle une blague.
-Revenir au binôme de la connexion : sur quel canal votre binôme vous a-t-il parlé de son rêve ? Sur lequel aurait-il aimé être relancé ?
+Revenir au binôme de la connexion : sur quel canal avez-vous entendu le rêve de votre binôme ? Sur lequel auriez-vous pu relancer la conversation ?
 -->
 
 ---
@@ -427,7 +427,7 @@ Revenir au binôme de la connexion : sur quel canal votre binôme vous a-t-il pa
 
 # Quand un pilote décroche
 
-<span class="scene">Sous stress, chacun descend d'un étage… et joue un rôle qu'on connaît bien</span>
+<span class="scene">Sous stress, on descend d'un étage… et on joue un rôle bien connu</span>
 
 <div class="pcm-table needs-hl">
 
@@ -437,7 +437,7 @@ Revenir au binôme de la connexion : sur quel canal votre binôme vous a-t-il pa
 | <span class="pcm-dot" data-pcm="perseverant"></span>**Persévérant** | « Sois parfait » pour les autres : ne voit que ce qui ne va pas | Part en croisade, sermonne | Reconnaissance du travail et des convictions |
 | <span class="pcm-dot" data-pcm="empathique"></span>**Empathique** | « Fais plaisir » : se suradapte, n'ose pas demander | Fait des erreurs bêtes, s'expose aux critiques | Reconnaissance de la personne, confort |
 | <span class="pcm-dot" data-pcm="imagineur"></span>**Imagineur** | « Sois fort » : se met en retrait | Attend passivement, laisse les projets en plan | Solitude : du temps et de l'espace |
-| <span class="pcm-dot" data-pcm="energiseur"></span>**Énergiseur** | « Fais des efforts » : demande aux autres de penser pour lui | Blâme, se plaint, « oui, mais… » | Contacts ludiques |
+| <span class="pcm-dot" data-pcm="energiseur"></span>**Énergiseur** | « Fais des efforts » : demande aux autres de penser à sa place | Blâme, se plaint, « oui, mais… » | Contacts ludiques |
 | <span class="pcm-dot" data-pcm="promoteur"></span>**Promoteur** | « Sois fort » pour les autres : les laisse se débrouiller | Manipule, contourne les règles | Excitation, défis |
 
 </div>
@@ -460,12 +460,12 @@ Le stress vient d'un besoin non nourri : on ne « répare » pas la personne, on
 
 <div class="pcm-table">
 
-| Type | Pour le motiver | À éviter |
+| Type | Ce qui remotive | À éviter |
 |------|-----------------|----------|
 | <span class="pcm-dot" data-pcm="analyseur"></span>**Analyseur** | Un problème difficile, des échéances, reconnaître la valeur de son travail | La familiarité, annuler un projet sans raison logique |
 | <span class="pcm-dot" data-pcm="perseverant"></span>**Persévérant** | Demander son avis, reconnaître son engagement, l'associer aux décisions | Le management autoritaire, changer les règles en cours de route |
 | <span class="pcm-dot" data-pcm="empathique"></span>**Empathique** | Lui montrer que sa présence compte, un moment personnel, un cadre chaleureux | Les ordres secs, souligner ses erreurs, l'isoler |
-| <span class="pcm-dot" data-pcm="imagineur"></span>**Imagineur** | Des consignes claires et complètes, puis le laisser travailler seul | Le flou, l'agitation, le « fais comme tu le sens » |
+| <span class="pcm-dot" data-pcm="imagineur"></span>**Imagineur** | Des consignes claires et complètes, puis du temps pour travailler en solo | Le flou, l'agitation, le « fais comme tu le sens » |
 | <span class="pcm-dot" data-pcm="energiseur"></span>**Énergiseur** | L'humour, des tâches créatives, de la spontanéité | Les sermons, les horaires rigides, le suivi quotidien pesant |
 | <span class="pcm-dot" data-pcm="promoteur"></span>**Promoteur** | Un défi clair, le résultat attendu, une récompense rapide | Le flou, fuir la confrontation, trop de secondes chances |
 
@@ -508,14 +508,14 @@ Exemple à l'écran : le vaisseau de Leia, le même profil que son immeuble.
 
 # Le vaisseau des autres
 
-<span class="scene">Avant d'arriver à la base, chacun trace le plan du vaisseau de ses coéquipiers… dans la vraie vie</span>
+<span class="scene">Avant d'arriver à la base, chaque membre de l'équipage trace le plan du vaisseau des autres… dans la vraie vie</span>
 
 <div class="cols">
 <div>
 
-1. **Seul (8')** : un plan de vaisseau vierge **par autre membre** du groupe. Placez sa base, numérotez les compartiments de 1 à 6, et notez **un indice** pour la base : un mot, un comportement vu en vrai
-2. **Tour de table (12')** : chacun à son tour, les autres lui présentent le plan qu'ils ont tracé pour lui. Il écoute, puis dit **ce qui lui parle**
-3. **Débrief (5')** : avec chacun, quel canal allez-vous essayer **dès lundi** ?
+1. **En solo (8')** : un plan de vaisseau vierge **par autre membre** du groupe. Placez sa base, numérotez les compartiments de 1 à 6, et notez **un indice** pour la base : un mot, un comportement vu en vrai
+2. **Tour de table (12')** : à tour de rôle, une personne écoute pendant que les autres lui présentent le plan tracé pour elle. Elle dit ensuite **ce qui lui parle**
+3. **Débrief (5')** : avec chaque personne, quel canal allez-vous essayer **dès lundi** ?
 
 </div>
 <div class="box">
@@ -531,7 +531,7 @@ Exemple à l'écran : le vaisseau de Leia, le même profil que son immeuble.
 </div>
 
 <!--
-Matériel : des plans de vaisseau vierges (six compartiments à numéroter, une case « base », une case « indice »), assez pour que chacun en remplisse une par autre membre du groupe.
+Matériel : des plans de vaisseau vierges (six compartiments à numéroter, une case « base », une case « indice »), assez pour que chaque personne en remplisse un par autre membre du groupe.
 Former les sous-groupes avec des personnes qui se connaissent dans la vraie vie (même équipe, même promo) : sinon, s'appuyer sur ce qu'on a vu pendant la journée.
 Ce que les autres voient de nous et que nous ne voyons pas : c'est la zone aveugle de la fenêtre de Johari, qu'on retrouve au module Feedback.
 Si une personne est mal à l'aise, elle peut écouter sans commenter, ou passer son tour.
@@ -568,6 +568,6 @@ Le résultat est une piste de réflexion, pas un verdict.
 </div>
 
 <!--
-Le test peut se faire en fin de journée ou à la maison. On en reparle le matin du Jour 2, au tirage de cartes du Jour 1, pour ceux qui le souhaitent.
+Le test peut se faire en fin de journée ou à la maison. On en reparle le matin du Jour 2, au tirage de cartes du Jour 1, pour qui le souhaite.
 Fin du Jour 1 : l'équipage arrive à la base demain matin.
 -->

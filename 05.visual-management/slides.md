@@ -21,7 +21,7 @@ Premier matin sur la base. Une décision a été prise cette nuit : le convoi pa
 
 Lando ne l'a jamais vue. Han jure qu'on avait dit 8h. C-3PO propose de relire les quarante messages, dans l'ordre, à voix haute.
 
-Leia tranche : désormais, tout ce qui compte sera visible, sur une carte, aux yeux de tous.
+Leia tranche : désormais, tout ce qui compte sera visible, sur une carte, sous les yeux de toute l'équipe.
 
 </ChapterText>
 
@@ -42,7 +42,7 @@ Chronométrez-vous sur le fil affiché.
 <!--
 Projeter le fil (lien en haut à droite) et lancer son chronomètre. Question aux équipes : quelle heure, quel lieu, qui est au courant ? On arrête quand une équipe a les trois réponses.
 Dans l'histoire : la décision « départ à 6h, hangar nord » est au message 27, Han écrit encore « Ok pour 8h » au message 31, et Lando n'est ni dans le canal ni mentionné.
-Le bouton « Révéler » surligne les messages 27 et 31 pour le débrief. La version imprimée (un exemplaire par équipe) a une page de réponses pour le formateur.
+Le bouton « Révéler » surligne les messages 27 et 31 pour le débrief. La version imprimée (un exemplaire par équipe) a une page de réponses pour l'équipe d'animation.
 -->
 
 ---
@@ -55,7 +55,7 @@ Le bouton « Révéler » surligne les messages 27 et 31 pour le débrief. La ve
 <div class="card">
 <h3>Rendre visible</h3>
 
-L'information est sous les yeux de tous, pas dans une boîte mail.
+L'information est sous les yeux de toute l'équipe, pas dans une boîte mail.
 
 </div>
 <div class="card">
@@ -82,16 +82,28 @@ Ce qui compte ressort. Le reste passe au second plan.
 
 # La grammaire visuelle
 
-<div class="grid-3">
-<div class="card"><h3>Métaphore</h3><p>Une image qui porte le sens : une carte, une route, un vaisseau.</p></div>
-<div class="card"><h3>Ordonner</h3><p>Mettre dans le temps ou par priorité.</p></div>
-<div class="card"><h3>Délimiter</h3><p>Encadrer une zone, séparer ce qui ne va pas ensemble.</p></div>
-<div class="card"><h3>Relier</h3><p>Des flèches pour les causes, les dépendances.</p></div>
-<div class="card"><h3>Grouper</h3><p>Rapprocher ce qui se ressemble, et le nommer.</p></div>
-<div class="card"><h3>Cartographier</h3><p>Donner une vue d'ensemble, où chacun se situe.</p></div>
+<div class="grid-3 gram-grid">
+<div class="card"><h3>Métaphore</h3><p>Une image qui porte le sens.</p><IllusGrammaire kind="metaphore" /><p class="gram-ex">Ex. : Le voilier</p></div>
+<div class="card" v-click><h3>Ordonner</h3><p>Mettre dans le temps ou par priorité.</p><IllusGrammaire kind="ordonner" /><p class="gram-ex">Ex. : La frise</p></div>
+<div class="card" v-click><h3>Délimiter</h3><p>Séparer ce qui ne va pas ensemble.</p><IllusGrammaire kind="delimiter" /><p class="gram-ex">Ex. : Dedans / dehors</p></div>
+<div class="card" v-click><h3>Relier</h3><p>Des flèches : causes, dépendances.</p><IllusGrammaire kind="relier" /><p class="gram-ex">Ex. : La carte des dépendances</p></div>
+<div class="card" v-click><h3>Grouper</h3><p>Rassembler par familles, les nommer.</p><IllusGrammaire kind="grouper" /><p class="gram-ex">Ex. : Les familles de post-its</p></div>
+<div class="card" v-click><h3>Cartographier</h3><p>Une vue d'ensemble : qui est où.</p><IllusGrammaire kind="cartographier" /><p class="gram-ex">Ex. : La carte des parties prenantes</p></div>
 </div>
 
-<p class="source">bikablo · Dan Roam, The Back of the Napkin</p>
+<style scoped>
+.gram-grid { gap: .7rem; }
+.gram-grid .card { padding: .55rem .9rem .5rem; display: flex; flex-direction: column; gap: .2rem; }
+.gram-grid h3 { margin: 0; font-size: 1.05em; }
+.gram-grid p { margin: 0; font-size: .78em; line-height: 1.3; }
+.gram-grid .gram { margin: .15rem auto; max-height: 104px; width: auto; max-width: 100%; }
+.gram-grid .gram-ex { color: var(--hl); font-weight: 700; }
+</style>
+
+<!--
+Chaque verbe a son exemple dessiné : le voilier (métaphore, très utilisé en rétrospective), la frise, dedans/dehors, la carte des dépendances, le regroupement par familles, la carte des parties prenantes.
+Demander au groupe : « Lequel de ces dessins servirait pour expliquer le départ à Lando ? »
+-->
 
 ---
 

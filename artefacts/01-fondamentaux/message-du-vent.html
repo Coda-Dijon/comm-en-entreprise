@@ -28,14 +28,14 @@
 </style>
 </head>
 <body>
-<div class="toolbar"><span>Le message du vent · 4 messages + la grille du formateur</span><button onclick="print()">Imprimer</button></div>
+<div class="toolbar"><span>Le message du vent · 4 messages + la grille d'animation</span><button onclick="print()">Imprimer</button></div>
 
 <section class="sheet">
   <div class="cards cards--2x2" id="msgs"></div>
 </section>
 
 <section class="sheet sheet--pad">
-  <span class="kicker">Module 01 · Fondamentaux · Grille du formateur</span>
+  <span class="kicker">Module 01 · Fondamentaux · Grille d'animation</span>
   <h1 class="title">Le message du vent : qu'est-ce qui a survécu ?</h1>
   <p>Cochez chaque information encore présente dans le message dit à voix haute par la dernière personne de chaque ligne.</p>
 
@@ -70,7 +70,7 @@ document.getElementById('msgs').innerHTML = [1, 2, 3, 4].map(n => `
     <div class="out">
       <span class="kicker">Conseil de guerre · Ligne ${n}</span>
       <span class="seal">Message du vent</span>
-      <span class="small muted">À ouvrir seul. Ne le montrez à personne.</span>
+      <span class="small muted">À ouvrir en solo. Ne le montrez à personne.</span>
     </div>
     <div class="in">
       <blockquote>« ${MESSAGE} »</blockquote>

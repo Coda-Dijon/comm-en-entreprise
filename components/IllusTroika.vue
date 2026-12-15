@@ -1,9 +1,9 @@
 <!-- Troika Consulting (Liberating Structures) : les quatre temps d'un tour, vus de profil.
-     Le client en jaune à gauche, les deux consultants en bleu à droite.
-     Au 3e temps, le client tourne le dos et écoute les consultants parler entre eux. -->
+     La personne cliente en jaune à gauche, les deux consultant·es en bleu à droite.
+     Au 3e temps, la personne cliente tourne le dos et écoute les deux autres en parler. -->
 <template>
   <svg class="troika" viewBox="0 0 1000 280" role="img"
-    aria-label="Quatre temps. 1 : le client raconte ce qu'il a vécu en CNV, 2 minutes. 2 : les consultants posent des questions, sans conseiller, 1 minute. 3 : le client tourne le dos et écoute, les consultants en parlent entre eux, 5 minutes. 4 : le client se retourne et dit ce qu'il garde, 2 minutes.">
+    aria-label="Quatre temps. 1 : la personne cliente raconte en CNV ce qui s'est passé, 2 minutes. 2 : les consultant·es posent des questions, sans conseiller, 1 minute. 3 : la personne cliente tourne le dos et écoute les deux autres en parler, 5 minutes. 4 : elle se retourne et dit ce qu'elle garde, 2 minutes.">
     <g v-for="(p, i) in panels" :key="i" :transform="`translate(${i * 250} 0)`">
       <rect x="6" y="6" width="238" height="268" rx="14" class="panel" :class="{ 'panel--key': i === 2 }" />
       <text x="24" y="38" class="num">{{ i + 1 }}</text>
@@ -28,7 +28,7 @@
         <text :x="b.x + b.w / 2" :y="b.y + b.h / 2 + 5" class="bubble__txt" :class="{ 'bubble__txt--s': b.small }">{{ b.text }}</text>
       </g>
 
-      <!-- Au 3e temps : le client écoute, de dos -->
+      <!-- Au 3e temps : la personne cliente écoute, de dos -->
       <template v-if="i === 2">
         <path d="M84 128 Q90 138 84 148" class="ear" />
         <path d="M93 122 Q102 138 93 154" class="ear" />
@@ -46,12 +46,12 @@ const facing = [{ x: 158, face: -1, role: 'c' }, { x: 208, face: -1, role: 'c' }
 
 const panels = [
   {
-    dur: "2'", label: 'Le client raconte', sub: "ce qu'il a vécu, en CNV",
+    dur: "2'", label: 'Raconter en CNV', sub: "ce qui s'est passé",
     people: [client(1), ...facing],
     bubbles: [{ x: 22, y: 58, w: 120, h: 40, text: 'O · S · B · D', hl: true, tail: [60, 64, 124] }],
   },
   {
-    dur: "1'", label: 'Les consultants', sub: 'questionnent, sans conseiller',
+    dur: "1'", label: 'Questionner', sub: 'sans conseiller',
     people: [client(1), ...facing],
     bubbles: [
       { x: 138, y: 64, w: 38, h: 38, text: '?', tail: [160, 154, 124] },
@@ -59,7 +59,7 @@ const panels = [
     ],
   },
   {
-    dur: "5'", label: 'Le client écoute', sub: 'dos tourné, sans répondre',
+    dur: "5'", label: 'Écouter, dos tourné', sub: 'sans répondre',
     people: [client(-1), { x: 154, face: 1, role: 'c' }, { x: 210, face: -1, role: 'c' }],
     bubbles: [
       { x: 100, y: 58, w: 66, h: 36, text: 'rôle ?', small: true, tail: [148, 152, 124] },
@@ -67,7 +67,7 @@ const panels = [
     ],
   },
   {
-    dur: "2'", label: 'Le client revient', sub: "et dit ce qu'il garde",
+    dur: "2'", label: 'Revenir', sub: "et dire ce qu'on garde",
     people: [client(1), ...facing],
     bubbles: [{ x: 22, y: 58, w: 120, h: 40, text: 'Je garde…', hl: true, tail: [60, 64, 124] }],
   },

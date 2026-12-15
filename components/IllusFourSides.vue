@@ -1,6 +1,6 @@
-<!-- Le carré de Schulz von Thun : un message à quatre faces, un récepteur à quatre oreilles -->
+<!-- Le carré de Schulz von Thun : un message à quatre faces, quatre oreilles pour l'entendre -->
 <template>
-  <svg class="four" viewBox="0 0 640 330" role="img" aria-label="Un message carré à quatre faces : fait en haut, appel à droite, relation en bas, révélation de soi à gauche. L'émetteur parle avec quatre bouches, le récepteur écoute avec quatre oreilles">
+  <svg class="four" viewBox="0 0 640 330" role="img" aria-label="Un message carré à quatre faces : fait en haut, appel à droite, relation en bas, révélation de soi à gauche. La personne qui parle a quatre bouches, celle qui écoute a quatre oreilles">
     <defs>
       <marker id="fs-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
         <path d="M0 0 L10 5 L0 10 Z" fill="var(--muted)" />

@@ -21,7 +21,7 @@ La veille du départ, une patrouille impériale bloque la route prévue. Les éc
 
 Leia doit annoncer le changement à Mon Mothma et obtenir son accord. Le négociant de Mos Eisley, qui finance la cargaison, menace déjà de se retirer.
 
-Leia connaît ses principes par cœur. Mais face à la hiérarchie et au client, ils ne suffisent plus : elle devra commencer par ce que l'autre a besoin d'entendre.
+Leia connaît ses principes par cœur. Mais face à la hiérarchie et à la clientèle, ils ne suffisent plus : elle devra commencer par ce que l'autre a besoin d'entendre.
 
 </ChapterText>
 
@@ -61,25 +61,25 @@ Ce que l'autre entend **en premier** : une recommandation, un bénéfice, ou un 
 
 <!--
 Le concept tient en une phrase : on ne change pas le message, on change l'ordre et la quantité.
-Contre-exemple à donner : dire une chose à la hiérarchie et une autre au client, ce n'est pas s'adapter, c'est manipuler, et ça finit toujours par se voir.
-Question à poser au groupe : « Quand vous expliquez un retard de projet à un formateur et à un camarade, qu'est-ce qui change ? »
+Contre-exemple à donner : dire une chose à la hiérarchie et une autre à la clientèle, ce n'est pas s'adapter, c'est manipuler, et ça finit toujours par se voir.
+Question à poser au groupe : « Quand vous expliquez un retard de projet à l'équipe pédagogique et à une personne de votre promo, qu'est-ce qui change ? »
 -->
 
 ---
 
 <span class="kicker">Concepts</span>
 
-# Lire son interlocuteur
+# Lire <mark>la personne en face</mark>
 
-<p class="lead">Pour choisir sa première phrase, une question : <mark>qu'est-ce qui l'intéresse, lui ?</mark></p>
+<p class="lead">Pour choisir sa première phrase, une question : <mark>qu'est-ce qui compte pour l'autre ?</mark></p>
 
 <div class="reader">
 
-| Face à…                          | Ce qui l'intéresse                     | Je commence par…           | Leia dit d'abord…                                                    |
+| Face à…                          | Ce qui compte pour l'autre             | Je commence par…           | Leia dit d'abord…                                                    |
 |----------------------------------|----------------------------------------|----------------------------|----------------------------------------------------------------------|
 | **La hiérarchie**<br>Mon Mothma  | Décider, et être sûre que ça tient     | **Ma recommandation**      | « Je recommande la ceinture. La mission reste sûre, j'ai un plan B. » |
-| **Le client**<br>le négociant    | Ce qu'il y gagne, ce qu'il y perd      | **Ce que ça change pour lui** | « Votre cargaison évite le contrôle impérial. Elle arrive intacte, avec quelques heures de retard. » |
-| **Le pair**<br>Han               | Trouver la solution avec moi           | **Le problème**            | « La route est bloquée par une patrouille. La ceinture, tu la sens comment ? » |
+| **La clientèle**<br>le négociant | Ce qu'elle y gagne, ce qu'elle y perd  | **Ce que ça change pour elle** | « Votre cargaison évite le contrôle impérial. Elle arrive intacte, avec quelques heures de retard. » |
+| **L'équipe**<br>Han              | Trouver la solution avec moi           | **Le problème**            | « La route est bloquée par une patrouille. La ceinture, tu la sens comment ? » |
 
 </div>
 
@@ -91,10 +91,10 @@ Question à poser au groupe : « Quand vous expliquez un retard de projet à un 
 </style>
 
 <!--
-Lire la table ligne par ligne : qui est en face, ce qui compte pour lui, donc par quoi Leia commence, et la phrase qu'elle dit.
+Lire la table ligne par ligne : qui est en face, ce qui compte pour cette personne, donc par quoi Leia commence, et la phrase qu'elle dit.
 Faire vérifier que les trois phrases disent bien la même chose : la route change, la cargaison passe, il y a du retard.
-Ce sont des tendances, pas des cases : une hiérarchie peut aussi vouloir construire, un client peut vouloir tous les détails. Dans le doute, on observe (module 01) ou on demande.
-Faire trouver aux participants ce qui intéresse leurs propres interlocuteurs : un formateur, un jury, un tuteur de stage, un coéquipier.
+Ce sont des tendances, pas des cases : une hiérarchie peut aussi vouloir construire, la clientèle peut vouloir tous les détails. Dans le doute, on observe (module 01) ou on demande.
+Faire trouver au groupe ce qui compte pour les personnes à qui il parle : l'équipe pédagogique, un jury, la tutelle de stage, l'équipe projet.
 -->
 
 ---
@@ -140,10 +140,10 @@ Faire trouver aux participants ce qui intéresse leurs propres interlocuteurs : 
 </style>
 
 <!--
-Le principe : on raconte souvent dans l'ordre où les choses se sont passées. Mais celui qui décide attend la conclusion, et décroche pendant l'historique.
+Le principe : on raconte souvent dans l'ordre où les choses se sont passées. Mais la personne qui décide attend la conclusion, et décroche pendant l'historique.
 Lire la version de gauche à voix haute, lentement, puis demander : « Qu'est-ce qu'elle vous demande ? » Personne ne sait encore.
 Puis la version de droite : la demande est claire en 10 secondes.
-Les trois étapes sont la structure à utiliser dans le jeu de rôle. C'est le premier critère de la grille de l'observateur : « le message clé arrive-t-il en premier ? »
+Les trois étapes sont la structure à utiliser dans le jeu de rôle. C'est le premier critère de la grille d'observation : « le message clé arrive-t-il en premier ? »
 Le nom anglais, si quelqu'un le demande : BLUF, Bottom Line Up Front (ou pyramide de Minto). Elle marche aussi très bien à l'écrit : objet du mail et première ligne.
 Avec un pair, on peut faire l'inverse : partir du problème et chercher ensemble.
 -->
@@ -152,7 +152,7 @@ Avec un pair, on peut faire l'inverse : partir du problème et chercher ensemble
 
 <span class="kicker">Pratique · par trois · 50'</span>
 
-<Artefacts :items="[['03-adapter-sa-communication/changement-itineraire.html', 'Fiches de rôle'], ['03-adapter-sa-communication/grille-observateur.html', 'Grille observateur']]" />
+<Artefacts :items="[['03-adapter-sa-communication/changement-itineraire.html', 'Fiches de rôle'], ['03-adapter-sa-communication/grille-observateur.html', 'Grille d’observation']]" />
 
 # Le changement d'itinéraire
 
@@ -163,16 +163,16 @@ Avec un pair, on peut faire l'inverse : partir du problème et chercher ensemble
 
 - **Mon Mothma** : a une fiche secrète (contraintes, ce qu'elle veut entendre)
 - **Leia** : annonce le changement de route et obtient l'accord
-- **L'observateur** : note avec la grille
+- **L'observation** : une personne note avec la grille
 
 ### Le déroulé
 
-3 rotations de **15 minutes** : 8' de jeu, 7' de retour. Chacun joue chaque rôle.
+3 rotations de **15 minutes** : 8' de jeu, 7' de retour. Tout le monde joue chaque rôle.
 
 </div>
 <div class="box">
 
-### Grille de l'observateur
+### Grille d'observation
 
 - Le **message clé** arrive-t-il en premier ?
 - Leia **s'adapte**-t-elle aux réactions ?

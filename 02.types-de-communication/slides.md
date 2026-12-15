@@ -19,7 +19,7 @@ transition: film
 
 Le voyage commence. À mi-chemin, une patrouille impériale bloque la route : le point de rendez-vous doit changer, et vite.
 
-R2-D2 envoie ses messages, Cassian court de vaisseau en vaisseau, Han allume les signaux… et chacun reçoit une version différente du nouveau plan.
+R2-D2 envoie ses messages, Cassian court de vaisseau en vaisseau, Han allume les signaux… et chaque vaisseau reçoit une version différente du nouveau plan.
 
 Une fois de plus, personne n'a prévenu Lando. Quel canal aurait permis de prévenir tout l'équipage ?
 
@@ -50,7 +50,7 @@ Une fois de plus, personne n'a prévenu Lando. Quel canal aurait permis de prév
 
 1. **Artist** : lisez le mot et dessinez-le en **45 secondes**, sans lettres ni chiffres. Pliez pour cacher le mot.
 2. **Specifier** : regardez seulement le dessin et écrivez le mot que vous y voyez. Pliez pour cacher le dessin.
-3. On continue : **3 dessins et 3 mots**. Chacun ne voit que l'étape d'avant.
+3. On continue : **3 dessins et 3 mots**. Chaque personne ne voit que l'étape d'avant.
 
 </div>
 <div class="box box--accent">
@@ -187,7 +187,7 @@ Synchrone : visio, appel, réunion. Asynchrone : mail, ticket, message laissé. 
 
 <span class="scene">Han, bras croisés, d'une voix sèche : « Tout va bien. » Personne ne le croit.</span>
 
-**L'expérience (1967)** : on fait entendre **un seul mot**, dit sur un ton positif, neutre ou négatif, parfois avec **la photo d'un visage**. La personne qui parle aime-t-elle, ou non, son interlocuteur ?
+**L'expérience (1967)** : on fait entendre **un seul mot**, dit sur un ton positif, neutre ou négatif, parfois avec **la photo d'un visage**. La personne qui parle aime-t-elle, ou non, celle à qui elle parle ?
 
 <div class="grid-3" style="margin-top: 18px">
 <div class="card"><div class="figure">7 %</div><p>les mots · <strong>verbal</strong></p></div>
@@ -197,7 +197,7 @@ Synchrone : visio, appel, réunion. Asynchrone : mail, ticket, message laissé. 
 
 <!--
 Commencer par la scène : « Tout va bien », bras croisés, voix sèche. Qui le croit ? Personne : on croit la voix et le corps. C'est exactement ce que mesure l'étude.
-L'expérience : Albert Mehrabian et ses collègues (1967), deux petites études en laboratoire. Des mots isolés, dits sur des tons différents, parfois avec la photo d'un visage. On demande seulement de juger si la personne aime ou n'aime pas son interlocuteur.
+L'expérience : Albert Mehrabian et ses collègues (1967), deux petites études en laboratoire. Des mots isolés, dits sur des tons différents, parfois avec la photo d'un visage. On demande seulement de juger si la personne aime ou n'aime pas celle à qui elle parle.
 Les pourcentages disent le poids de chaque canal dans ce jugement-là, quand les trois canaux se contredisent. Mehrabian lui-même rappelle que la formule ne vaut pas pour la communication en général.
 Faire réagir : « Si les mots ne comptaient que pour 7 %, on comprendrait un film dans une langue étrangère. »
 Lien avec la pratique : à l'écrit, il ne reste que les mots. D'où les malentendus des messages de R2-D2.
@@ -260,7 +260,7 @@ En une phrase : chaque escouade doit faire passer un ordre secret à l'escouade 
 
 Préparer : 4 escouades (A, B, C, D) placées en cercle, assez loin pour ne pas s'entendre. Chacune reçoit une carte canal et son ordre secret (4 ordres différents, dans le kit). Ne jamais montrer un ordre à l'escouade qui va le recevoir.
 Chaque ordre contient 4 informations : où, quand, qui, que faire. C'est ce qu'on compte au score. Il se termine par « confirmez » : l'escouade receveuse doit renvoyer une confirmation, avec le même canal.
-Contraintes à faire respecter strictement, c'est ce qui rend le jeu drôle : le messager n'a pas le droit de relire, le holo-message ne contient aucun chiffre (il faut inventer comment dessiner une heure).
+Contraintes à faire respecter strictement, c'est ce qui rend le jeu drôle : la personne qui porte le message ne peut pas le relire, le holo-message ne contient aucun chiffre (il faut inventer comment dessiner une heure).
 -->
 
 ---
@@ -289,7 +289,7 @@ Contraintes à faire respecter strictement, c'est ce qui rend le jeu drôle : le
 - **+1** par information bien reçue (4 au maximum)
 - **+1** si la confirmation lui revient, **par le même canal**
 - **+1** pour le message arrivé le plus vite
-- **−1** par information inventée par les receveurs
+- **−1** par information inventée à la réception
 
 </div>
 </div>
@@ -298,7 +298,7 @@ Contraintes à faire respecter strictement, c'est ce qui rend le jeu drôle : le
 Débrief à partir des critères : le message est-il arrivé entier ? compris sans question ? laisse-t-il une trace ? a-t-il été rapide ?
 Points à faire émerger : 
 - R2-D2 laisse une trace mais perd la nuance
-- le messager déforme à chaque relais
+- le message oral se déforme à chaque relais
 - le signal est rapide mais ne porte pas d'heure précise
 - le holo-message montre le lieu mais l'heure reste à interpréter.
 

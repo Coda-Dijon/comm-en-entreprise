@@ -35,8 +35,8 @@ music: true
 
 - **Expliquer** ce qui se joue dans un échange
 - **Choisir** le canal adapté à un message selon l'urgence, la complexité et le besoin de trace
-- **Adapter** votre message à votre interlocuteur
-- **Reconnaître** les six types de la Process Com et parler à chacun sur son canal
+- **Adapter** votre message à la personne en face
+- **Reconnaître** les six types de la Process Com et parler à chaque personne sur son canal
 - **Rendre visible** une information avec le visual management
 - **Prendre la parole** de manière structurée et oser intervenir en réunion
 - **Faciliter** une courte réunion
@@ -165,17 +165,17 @@ L'équipage a appris à s'écouter et à se comprendre. Saura-t-il parler, déci
 
 ---
 
-<span class="kicker">Retour sur le Jour 1 · seul, puis en groupe · 10'</span>
+<span class="kicker">Retour sur le Jour 1 · en solo, puis en groupe · 10'</span>
 
 # Le Jour 1 en une carte
 
-<span class="scene">Au réveil sur la base, chacun raconte le voyage de la veille</span>
+<span class="scene">Au réveil sur la base, tout l'équipage raconte le voyage de la veille</span>
 
 <div class="cols">
 <div>
 
-1. **Seul (2')** : piochez une carte parmi celles étalées sur la table, celle qui résume le mieux **votre Jour 1**
-2. **Le tour (6')** : chacun montre sa carte et dit en une phrase pourquoi
+1. **En solo (2')** : piochez une carte parmi celles étalées sur la table, celle qui résume le mieux **votre Jour 1**
+2. **Le tour (6')** : chaque personne montre sa carte et dit en une phrase pourquoi
 3. **Ensemble (2')** : quels mots reviennent ? On les note au paperboard
 
 </div>
@@ -188,7 +188,7 @@ L'équipage a appris à s'écouter et à se comprendre. Saura-t-il parler, déci
 
 <!--
 Cartes : images de type Dixit, étalées face visible.
-On choisit d'abord seul et en silence (round individuel), puis on partage (round collectif) : tout le monde parle.
+On choisit d'abord en solo et en silence (round individuel), puis on partage (round collectif) : tout le monde parle.
 Pas de bonne ou de mauvaise carte : on écoute ce que la personne y voit, on ne l'interprète pas à sa place.
 Garder les mots notés au paperboard : on les relit à la clôture.
 -->
@@ -205,8 +205,8 @@ Garder les mots notés au paperboard : on les relit à la clôture.
 <p class="lead">Une <mark>image</mark> sert de support pour dire ce qu'on a du mal à mettre en mots.</p>
 
 - **On parle de l'image**, pas directement de soi : c'est plus facile, et plus sûr
-- **Elle ouvre** : chacun y voit autre chose, et chaque lecture est juste
-- **Tout le monde parle** : le choix se fait seul, en silence, avant le tour
+- **Elle ouvre** : chaque personne y voit autre chose, et chaque lecture est juste
+- **Tout le monde parle** : le choix se fait en solo, en silence, avant le tour
 
 </div>
 <div class="box">

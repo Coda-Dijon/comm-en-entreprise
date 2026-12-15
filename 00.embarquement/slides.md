@@ -19,7 +19,7 @@ Jour 1 · 9h30 · 25 minutes pour former l'équipage.
 <div class="cols">
 <div>
 
-1. **Debout, en cercle.** On compte de **1 à 33**, un nombre chacun, dans le sens du cercle
+1. **Debout, en cercle.** On compte de **1 à 33**, un nombre par personne, dans le sens du cercle
 2. Un **multiple de 3** ou un nombre **qui contient un 3** ? On ne le dit pas : on **rugit comme Chewbacca**
 3. Une erreur, une hésitation ? **Tout le monde repart à 1**
 4. **Le 33** : tout l'équipage rugit ensemble
@@ -69,7 +69,7 @@ Qu'avez-vous **remarqué** pendant les essais ? Qu'est-ce qui a changé entre le
 <div class="card">
 <span class="card__key">Le ressenti</span>
 
-Comment vous êtes-vous **senti** quand tout le monde repartait à 1 ? Et au 33 ?
+Qu'avez-vous **ressenti** quand tout le monde repartait à 1 ? Et au 33 ?
 
 </div>
 <div class="card is-key">
@@ -83,7 +83,7 @@ Qu'est-ce qui vous a **aidés à réussir** ? Qui a pris la parole, et comment ?
 <!--
 Des questions ouvertes, une à la fois : laisser le silence faire son travail, ne pas répondre à la place du groupe.
 Faire parler les faits avant les interprétations, puis le ressenti, puis le sens.
-Ce qui revient souvent : se regarder, garder le rythme, s'écouter, une règle claire et visible de tous, quelqu'un qui propose une stratégie, le droit à l'erreur.
+Ce qui revient souvent : se regarder, garder le rythme, s'écouter, une règle claire et visible de tout le monde, quelqu'un qui propose une stratégie, le droit à l'erreur.
 Lien avec la suite : s'écouter, se regarder, se mettre d'accord sur des règles. C'est le premier geste collectif de l'équipage, avant même de se présenter.
 Noter au paperboard les mots du groupe : on pourra y revenir pendant les deux jours.
 -->
@@ -125,7 +125,7 @@ L'équipe arrive, cartographie la mission, rend compte au conseil, décide de la
 | **La Pragmatique**     | Cassian Andor     | Va à l'essentiel, refuse le flou                  |
 | **Le Voyageur discret** | Luke Skywalker   | Réfléchit, doute, n'ose pas trancher en public    |
 | **Le Messager**        | Lando Calrissian  | Sociable, négocie, fait le lien avec l'extérieur  |
-| **Le Cœur**            | Chewbacca         | Veille sur chacun, sent quand l'ambiance se tend  |
+| **Le Cœur**            | Chewbacca         | Veille sur tout le monde, sent quand l'ambiance se tend  |
 
 ---
 layout: statement

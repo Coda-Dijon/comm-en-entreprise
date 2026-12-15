@@ -15,6 +15,7 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 | `IllusFourSides.vue` | Le carré de la communication (01) | Friedemann Schulz von Thun, *Miteinander reden* (1981) |
 | `IllusKanban.vue` | Rendre visible (05) | Tableau kanban, pratique courante |
 | `IllusPostIts.vue` | Une idée par post-it (05) | Pratique courante d'atelier |
+| `IllusGrammaire.vue` | La grammaire visuelle (05) | Six croquis d'exemple : voilier, frise, dedans/dehors, carte des dépendances, familles de post-its, carte des parties prenantes ; pratiques courantes de facilitation graphique |
 | `IllusSpeakUp.vue` | Oser intervenir (06) | Illustration originale |
 | `IllusDaily.vue` | Un daily, normalement (07) | Ken Schwaber et Jeff Sutherland, *The Scrum Guide* (2020) |
 | `IllusOsbd.vue` | La Communication Non Violente (08) | Marshall B. Rosenberg, *Les mots sont des fenêtres (ou bien ce sont des murs)* : le « bonhomme OSBD » |

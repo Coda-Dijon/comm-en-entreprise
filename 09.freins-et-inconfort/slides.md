@@ -27,7 +27,7 @@ La tension monte dans le hangar. La mission ne survivra pas à une nouvelle disp
 
 ---
 
-<span class="kicker">Connexion · seul · 5'</span>
+<span class="kicker">Connexion · en solo · 5'</span>
 
 <Artefacts :items="[['09-freins-et-inconfort/feuille-ecriture.html', 'Feuille d\'écriture']]" />
 
@@ -78,7 +78,7 @@ Tensions, hiérarchie, manque de confiance.
 <div class="cols cols--wide-right">
 <div>
 
-Dans un conflit, chacun prend un rôle **sans s'en rendre compte** :
+Dans un conflit, chaque personne prend un rôle **sans s'en rendre compte** :
 
 - **Persécuteur** : accuse, impose. *Boba Fett : « On part sans vous. »*
 - **Sauveur** : aide sans qu'on le demande, décide à la place. *Leia écarte Lando « pour le protéger », sans lui dire.*
@@ -158,16 +158,16 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 <div class="grid-3">
 <div class="card" data-saber="green">
 <h3>Quand mes besoins sont nourris</h3>
-<p class="words"><span>apaisé</span><span>confiant</span><span>content</span><span>curieux</span><span>détendu</span><span>enthousiaste</span><span>fier</span><span>joyeux</span><span>reconnaissant</span><span>rassuré</span><span>serein</span><span>soulagé</span><span>touché</span></p>
+<p class="words"><span>apaisé·e</span><span>confiant·e</span><span>content·e</span><span>curieux·se</span><span>détendu·e</span><span>enthousiaste</span><span>fier·ère</span><span>joyeux·se</span><span>reconnaissant·e</span><span>rassuré·e</span><span>serein·e</span><span>soulagé·e</span><span>touché·e</span></p>
 </div>
 <div class="card" data-saber="purple">
 <h3>Quand ils ne le sont pas</h3>
-<p class="words"><span>agacé</span><span>déçu</span><span>découragé</span><span>en colère</span><span>épuisé</span><span>frustré</span><span>gêné</span><span>impatient</span><span>inquiet</span><span>mal à l'aise</span><span>nerveux</span><span>perdu</span><span>seul</span><span>tendu</span><span>triste</span></p>
+<p class="words"><span>agacé·e</span><span>déçu·e</span><span>découragé·e</span><span>en colère</span><span>épuisé·e</span><span>frustré·e</span><span>gêné·e</span><span>impatient·e</span><span>inquiet·ète</span><span>mal à l'aise</span><span>nerveux·se</span><span>perdu·e</span><span>seul·e</span><span>tendu·e</span><span>triste</span></p>
 </div>
 <div class="card" data-saber="red">
 <h3>Des jugements déguisés</h3>
-<p class="words words--false"><span>abandonné</span><span>attaqué</span><span>exclu</span><span>humilié</span><span>ignoré</span><span>incompris</span><span>manipulé</span><span>méprisé</span><span>rejeté</span><span>trahi</span></p>
-<p><em>« Je me sens ignoré » veut dire « tu m'ignores ». Derrière : seul ? triste ? inquiet ?</em></p>
+<p class="words words--false"><span>abandonné·e</span><span>attaqué·e</span><span>exclu·e</span><span>humilié·e</span><span>ignoré·e</span><span>incompris·e</span><span>manipulé·e</span><span>méprisé·e</span><span>rejeté·e</span><span>trahi·e</span></p>
+<p><em>« Je me sens ignoré·e » veut dire « tu m'ignores ». Derrière : seul·e ? triste ? inquiet·ète ?</em></p>
 </div>
 </div>
 
@@ -183,7 +183,7 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 
 <div class="grid-3">
 <div class="card"><span class="card__key">Relation</span><p class="words"><span>appartenance</span><span>confiance</span><span>considération</span><span>coopération</span><span>écoute</span><span>inclusion</span><span>reconnaissance</span><span>respect</span><span>soutien</span></p></div>
-<div class="card"><span class="card__key">Compréhension</span><p class="words"><span>clarté</span><span>être informé</span><span>comprendre</span><span>cohérence</span><span>transparence</span><span>honnêteté</span></p></div>
+<div class="card"><span class="card__key">Compréhension</span><p class="words"><span>clarté</span><span>être informé·e</span><span>comprendre</span><span>cohérence</span><span>transparence</span><span>honnêteté</span></p></div>
 <div class="card"><span class="card__key">Autonomie</span><p class="words"><span>choisir</span><span>décider</span><span>liberté</span><span>espace</span><span>initiative</span></p></div>
 <div class="card"><span class="card__key">Sécurité</span><p class="words"><span>sécurité</span><span>stabilité</span><span>prévisibilité</span><span>repos</span><span>protection</span></p></div>
 <div class="card"><span class="card__key">Sens</span><p class="words"><span>contribuer</span><span>efficacité</span><span>sens</span><span>progresser</span><span>compétence</span></p></div>
@@ -205,10 +205,10 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 <div class="cols" style="margin-top: 6px; align-items: center; grid-template-columns: 1.7fr 1fr">
 <div>
 
-- **Le client choisit** : sa situation du début de module, ou une carte tension
-- **Il la raconte en CNV** : observation, sentiment, besoin, demande
-- **Les consultants** : triangle, sentiments et besoins
-- **3 tours de 10'** : chacun est client une fois
+- **Le ou la client·e choisit** : sa situation du début de module, ou une carte tension
+- **La raconte en CNV** : observation, sentiment, besoin, demande
+- **Les consultant·es** : triangle, sentiments et besoins
+- **3 tours de 10'** : chaque personne passe une fois cliente
 
 </div>
 <div class="box box--accent">
@@ -222,11 +222,11 @@ On peut **passer son tour**. Ce qui est partagé **reste dans le trio**.
 
 <!--
 Former des trios. Distribuer par trio une fiche Troïka, une feuille de cartes tension et la liste CNV complète (liens en haut à droite).
-Le client choisit sa situation : celle de la minute d'écriture (connexion), ou une situation fictive tirée des cartes tension (Lando face à Leia, Luke face à Han, Cassian face à C-3PO, Leia face à Boba Fett). Avec une carte, il joue le personnage à la première personne. Personne n'a à dire pourquoi il choisit la fiction.
-Temps 1 (2') : le client raconte ce qu'il a vécu en CNV : « Quand j'ai vu… je me suis senti… parce que j'ai besoin de… j'aimerais… ». Les consultants écoutent sans couper. S'il bloque, ils l'aident avec la liste des sentiments et besoins.
+La personne cliente choisit sa situation : celle de la minute d'écriture (connexion), ou une situation fictive tirée des cartes tension (Lando face à Leia, Luke face à Han, Cassian face à C-3PO, Leia face à Boba Fett). Avec une carte, elle joue le personnage à la première personne. Personne n'a à justifier le choix de la fiction.
+Temps 1 (2') : la personne cliente raconte ce qu'elle a vécu en CNV : « Quand j'ai vu… je me suis senti·e… parce que j'ai besoin de… j'aimerais… ». Les consultant·es écoutent sans couper. En cas de blocage, la liste des sentiments et besoins aide.
 Temps 2 (1') : questions de clarification uniquement, pas de conseils.
-Temps 3 (5') : le client tourne sa chaise et écoute sans intervenir. Les consultants parlent entre eux de ce qu'ils entendent : quel rôle du triangle ? quel sentiment, quel besoin ? quelle demande possible ? quelle première phrase ?
-Temps 4 (2') : le client se retourne et dit ce qu'il garde. Il ne justifie rien et ne répond pas aux idées.
+Temps 3 (5') : la personne cliente tourne sa chaise et écoute sans intervenir. Les consultant·es échangent sur ce qu'elles et ils entendent : quel rôle du triangle ? quel sentiment, quel besoin ? quelle demande possible ? quelle première phrase ?
+Temps 4 (2') : la personne cliente se retourne et dit ce qu'elle garde, sans se justifier ni répondre aux idées.
 Annoncer chaque temps à voix haute, minuteur visible. Si le temps manque : deux tours seulement.
 Débrief collectif sur le format, pas sur les histoires : qu'est-ce que ça fait d'écouter les autres parler de soi, dos tourné ?
 -->

@@ -40,33 +40,33 @@
 <script>
 const TYPES = [
   { id: 'promoteur', nom: 'Promoteur', pct: '5 %', en: 'doer',
-    traits: ['Adaptable, charmeur, plein de ressources', 'Un fonceur : donnez-lui un défi, il l\'accepte dans la seconde, même sans savoir comment il va le relever'],
+    traits: ['Adaptabilité, charme, débrouillardise', 'Une personne qui fonce : donnez-lui un défi, elle l\'accepte dans la seconde, même sans savoir comment le relever'],
     perception: 'l\'action', motive: 'les défis',
     mots: '« Allons-y ! » « … fais-le » « … mets le paquet » « Faisons en sorte que ça arrive ! »',
     pilote: { id: 'lando', nom: 'Lando Calrissian', role: 'Le Messager', quote: '« Allons-y ! Mets le paquet, je m\'occupe du reste. »', canal: 'directif', stress: 'manipule, contourne les règles' } },
   { id: 'empathique', nom: 'Empathique', pct: '30 %', en: 'harmonizer',
-    traits: ['Chaleureux, sensible et compatissant', 'Il prend soin des autres et de l\'ambiance du groupe'],
+    traits: ['Chaleur, sensibilité, compassion', 'Prend soin des autres et de l\'ambiance du groupe'],
     perception: 'les émotions (compassion)', motive: 'le bien-être collectif',
     mots: '« Je sens que… » « Je ressens… » « Je comprends ce que tu ressens… » « … bien-être » « Je me sens proche »',
     pilote: { id: 'chewbacca', nom: 'Chewbacca', role: 'Le Cœur', quote: 'Traduit par C-3PO : « Il dit qu\'il sent que Luke ne va pas bien. »', canal: 'nourricier', stress: 'se suradapte, fait des erreurs bêtes' } },
   { id: 'energiseur', nom: 'Énergiseur', pct: '20 %', en: 'funster',
-    traits: ['Ludique, créatif, spontané', 'Il cherche l\'amusement partout et réagit spontanément, sans filtre'],
+    traits: ['Humour, créativité, spontanéité', 'Cherche l\'amusement partout et réagit spontanément, sans filtre'],
     perception: 'les réactions (humour)', motive: 'les échanges ludiques',
     mots: 'Des mots familiers et des onomatopées : « Waouh ! » « J\'adore… » « J\'ai envie… »',
     pilote: { id: 'han', nom: 'Han Solo', role: 'Le Guerrier loyal', quote: '« Waouh, j\'adore ce tas de ferraille ! J\'ai envie de le piloter. »', canal: 'ludique', stress: 'blâme, se plaint, « oui, mais… »' } },
   { id: 'analyseur', nom: 'Analyseur', pct: '25 %', en: 'thinker',
-    traits: ['Responsable, organisé, logique', 'Un véritable analyste : il comprend finement les systèmes et brille par son efficacité'],
+    traits: ['Sens des responsabilités, organisation, logique', 'Un esprit d\'analyse, qui comprend finement les systèmes et brille par son efficacité'],
     perception: 'la pensée logique', motive: 'la reconnaissance de son travail',
     mots: '« Quelles options… » « Je pense… » « Que signifie… » « … les faits » « Premièrement, deuxièmement… » « Optimiser… »',
     pilote: { id: 'c3po', nom: 'C-3PO', role: 'L\'Érudit', quote: '« Premièrement, le moteur. Deuxièmement, le bouclier. Quelles options nous reste-t-il ? »', canal: 'interrogatif', stress: 'surcontrôle, reproche aux autres de ne pas réfléchir' } },
   { id: 'perseverant', nom: 'Persévérant', pct: '10 %', en: 'persister',
-    traits: ['Dévoué, consciencieux, observateur', 'Une personne de principes, pour qui les valeurs et les opinions comptent beaucoup'],
+    traits: ['Dévouement, conscience professionnelle, sens de l\'observation', 'Une personne de principes, pour qui les valeurs et les opinions comptent beaucoup'],
     perception: 'les opinions (valeurs)', motive: 'la reconnaissance de sa contribution',
     mots: '« À mon avis… » « Nous devrions… » « Je crois que… » « … respect » « … valeurs » « … engagement » « … point de vue »',
     pilote: { id: 'leia', nom: 'Leia Organa', role: 'Le Capitaine', quote: '« À mon avis, nous devrions tenir notre engagement envers le conseil. »', canal: 'interrogatif', stress: 'part en croisade, sermonne' } },
   { id: 'imagineur', nom: 'Imagineur', pct: '10 %', en: 'imaginer',
-    traits: ['Calme, réfléchi, imaginatif', 'Un penseur profond : son recul et son imagination modélisent des idées complexes… et lui valent d\'être dit « dans la lune »'],
-    perception: 'l\'imagination', motive: 'le fait qu\'on lui demande de contribuer',
+    traits: ['Calme, réflexion, imagination', 'Un esprit profond : son recul et son imagination modélisent des idées complexes… et lui valent de passer pour « dans la lune »'],
+    perception: 'l\'imagination', motive: 'qu\'on lui demande de contribuer',
     mots: '« Je vais voir… » « Prendre du recul… » « Et si… » « … perspective » « … projeter » « Prendre le temps de réfléchir »',
     pilote: { id: 'luke', nom: 'Luke Skywalker', role: 'Le Voyageur discret', quote: '« Et si on passait par la ceinture ? Laissez-moi y réfléchir. »', canal: 'directif ou interrogatif', stress: 'se met en retrait, attend passivement' } },
 ];
@@ -89,7 +89,7 @@ const fiche = t => `
       <ul>${t.traits.map(x => `<li>${x}</li>`).join('')}<li>En anglais : le <em>${t.en}</em></li></ul>
       <div class="facts">
         <div class="fact"><b>Perception</b>${t.perception}</div>
-        <div class="fact"><b>Motivé par</b>${t.motive}</div>
+        <div class="fact"><b>Ce qui motive</b>${t.motive}</div>
         <div class="fact"><b>Canal préféré</b>${t.pilote.canal}</div>
         <div class="fact"><b>Sous stress</b>${t.pilote.stress}</div>
       </div>

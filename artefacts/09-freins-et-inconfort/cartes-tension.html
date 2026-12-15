@@ -46,7 +46,7 @@ const TENSIONS = [
 
 document.getElementById('p1').innerHTML = TENSIONS.map(t => `
   <article class="tn" style="--c:${t.c}">
-    <h2><small>Carte tension · le client joue ${t.a}</small>${t.a} face à ${t.b}</h2>
+    <h2><small>Carte tension · la personne cliente joue ${t.a}</small>${t.a} face à ${t.b}</h2>
     <p>${t.sit}</p>
     <div class="hot"><small>Ce que vous avez dit à chaud</small>${t.hot}</div>
     <div class="cnv"><b>Au temps 1, racontez-le en CNV</b>

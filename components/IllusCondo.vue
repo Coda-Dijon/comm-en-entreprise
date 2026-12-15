@@ -38,7 +38,7 @@ const phase = 4 // Leia vit en ce moment sa phase Analyseur
     <!-- L'immeuble -->
     <path d="M110 100 L330 22 L550 100" class="roof" />
     <rect x="110" y="100" width="440" height="210" class="wall" />
-    <text x="330" y="88" class="hint">six types en chacun de nous</text>
+    <text x="330" y="88" class="hint">six types en chaque personne</text>
 
     <g v-for="(f, i) in floors" :key="f.key" :data-pcm="f.key">
       <text x="150" :y="top + i * h + 19" class="type">{{ f.type }}</text>

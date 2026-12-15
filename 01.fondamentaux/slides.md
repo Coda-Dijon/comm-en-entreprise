@@ -85,7 +85,7 @@ Faire le lien avec le message du vent : chaque étape de la citation est un endr
 <div class="cols cols--wide-right">
 <div>
 
-- **Encoder, décoder** : chacun traduit avec ses mots, son contexte, ses émotions
+- **Encoder, décoder** : chaque personne traduit avec ses mots, son contexte, ses émotions
 - **Bruit** : tout ce qui déforme (distraction, jargon, fatigue, canal inadapté)
 - **Feedback** : la seule façon de vérifier que le message est arrivé
 
@@ -106,7 +106,7 @@ Faire le lien avec le message du vent : chaque étape de la citation est un endr
 <div class="cols cols--wide-right">
 <div>
 
-Tout message a **quatre faces**, et le récepteur a **quatre oreilles** pour l'entendre :
+Tout message a **quatre faces**, et la personne qui reçoit a **quatre oreilles** pour l'entendre :
 
 - **Fait** : ce dont je parle, l'information
 - **Révélation de soi** : ce que je montre de moi, souvent **sans le vouloir** : mon humeur, mes émotions, mes priorités
@@ -121,7 +121,7 @@ Tout message a **quatre faces**, et le récepteur a **quatre oreilles** pour l'e
 
 <!--
 Révélation de soi (Selbstoffenbarung) : en parlant, je laisse toujours voir quelque chose de moi, même quand je crois ne parler que des faits.
-Exemple simple : « Il est déjà 18h ! » Fait : l'heure. Révélation de soi : je suis fatigué, ou je suis en retard. Relation : tu me retiens. Appel : on s'arrête.
+Exemple simple : « Il est déjà 18h ! » Fait : l'heure. Révélation de soi : je suis fatigué·e, ou je suis en retard. Relation : tu me retiens. Appel : on s'arrête.
 La slide suivante déroule un exemple complet avec Mon Mothma.
 -->
 
@@ -164,7 +164,7 @@ Qu'attend-elle ?
 </div>
 </div>
 
-<p class="lead" v-click>Le récepteur choisit son oreille, souvent <mark>sans s'en rendre compte</mark>.</p>
+<p class="lead" v-click>La personne qui reçoit choisit son oreille, souvent <mark>sans s'en rendre compte</mark>.</p>
 
 <p class="source">Friedemann Schulz von Thun, Miteinander reden (1981)</p>
 
@@ -269,8 +269,8 @@ Comprendre avant de répondre.
 <div>
 
 1. **Récit (3')** : A raconte une scène du voyage ou un moment de sa semaine
-2. **Niveau 1 (3')** : B écoute « à travers lui » : il coupe, ramène à lui
-3. **Niveau 3 (3')** : A recommence. B écoute avec tout ce qu'il perçoit, reformule, questionne
+2. **Niveau 1 (3')** : B écoute « à travers soi » : coupe, ramène tout à soi
+3. **Niveau 3 (3')** : A recommence. B écoute avec tous ses sens, reformule, questionne
 4. **On inverse** les rôles
 5. **Debrief (5')** : qu'avez-vous ressenti dans chaque cas ?
 
@@ -335,7 +335,7 @@ Au tableau : Luke et C-3PO servent d'exemples des deux niveaux.
 </style>
 
 <!--
-5' seul pour choisir et écrire, 5' pour un tour rapide : chacun lit son post-it en une phrase.
+5' en solo pour choisir et écrire, 5' pour un tour rapide : chaque personne lit son post-it en une phrase.
 Une seule expérience, petite et observable : « je vais mieux écouter » n'est pas une expérience, « je reformule une fois avant de répondre à mon binôme » en est une.
 La liste est un menu, pas une obligation : on peut inventer la sienne.
 On n'est pas obligé de réussir : on observe ce qui se passe. Au matin du Jour 2, pendant le tirage de cartes, on peut demander : qui a essayé ? Qu'avez-vous remarqué ?

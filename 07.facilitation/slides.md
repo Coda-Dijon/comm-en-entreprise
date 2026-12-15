@@ -39,7 +39,7 @@ Leia, qui décide toujours vite, va devoir guider le groupe au lieu de trancher 
 ### À quoi il répond
 
 - Les blocages découverts **trop tard**
-- Chacun avance **dans son tunnel**, sans voir les dépendances
+- Chaque personne avance **dans son tunnel**, sans voir les dépendances
 - Des réunions et des mails de **reporting** qui s'empilent
 
 ### À quoi il sert
@@ -53,7 +53,7 @@ Leia, qui décide toujours vite, va devoir guider le groupe au lieu de trancher 
 <IllusDaily />
 <div class="box" style="margin-top: 8px">
 
-**Chacun, à tour de rôle :** hier, aujourd'hui, ce qui me bloque.
+**À tour de rôle :** hier, aujourd'hui, ce qui me bloque.
 Les problèmes se règlent **après**, entre les personnes concernées.
 
 </div>
@@ -64,23 +64,23 @@ Les problèmes se règlent **après**, entre les personnes concernées.
 
 <!--
 Les trois questions (hier, aujourd'hui, blocages) ne sont plus obligatoires dans le Scrum Guide depuis 2020, mais elles restent le format le plus répandu. Variante : « parcourir le tableau » de droite à gauche, ticket par ticket.
-Insister : le daily est pour l'équipe, pas un compte rendu au chef.
+Insister : le daily est pour l'équipe, pas un compte rendu à la hiérarchie.
 -->
 
 ---
 
 <span class="kicker">Connexion · en groupe · 15'</span>
 
-<Artefacts :items="[['07-facilitation/cartes-comportement.html', 'Cartes comportement'], ['07-facilitation/fiche-observateur-daily.html', 'Fiche observateur'], ['07-facilitation/tableau-daily.html', 'Tableau du daily']]" />
+<Artefacts :items="[['07-facilitation/cartes-comportement.html', 'Cartes comportement'], ['07-facilitation/fiche-observateur-daily.html', 'Fiche d’observation'], ['07-facilitation/tableau-daily.html', 'Tableau du daily']]" />
 
 # Daily Stand-up from hell
 
 <span class="scene">Le briefing de l'escadron qui tourne mal</span>
 
 1. **5 à 7 volontaires** jouent le point quotidien sur l'avancée de la mission
-2. Chacun tire **en secret** une carte de comportement
-3. **5 minutes** de briefing : chacun joue sa carte sans l'annoncer
-4. Les **observateurs** notent ce qu'ils voient
+2. Chaque personne tire **en secret** une carte de comportement
+3. **5 minutes** de briefing : chaque personne joue sa carte sans l'annoncer
+4. Les personnes qui **observent** notent ce qu'elles voient
 
 > Les cartes décrivent des **comportements**, pas des personnes.
 
@@ -96,18 +96,18 @@ Insister : le daily est pour l'équipe, pas un compte rendu au chef.
 <div>
 
 1. Chaque volontaire **tire une carte**, face cachée
-2. Il la lit **seul** : elle dit qui il incarne et comment le jouer
-3. Il la **garde secrète** jusqu'au debrief
+2. On la lit **en silence** : elle dit quel personnage incarner et comment le jouer
+3. On la **garde secrète** jusqu'au debrief
 
 <p class="lead">Parmi vous se cachent peut-être <mark>Yoda, Obi-Wan Kenobi, l'Empereur, C-3PO, Han, Luke, un Ewok</mark>…</p>
 
 </div>
 <div class="box">
 
-### Pour les observateurs
+### Pour l'observation
 
-- Notez ce que chacun **dit** ou **fait**
-- Devinez **quelle carte** il joue
+- Notez ce que chaque personne **dit** ou **fait**
+- Devinez **quelle carte** elle joue
 - Notez l'**effet** sur la réunion
 
 </div>
@@ -125,9 +125,9 @@ Ne pas montrer le détail des comportements avant le jeu : il est révélé apr�
 
 # Qu'avez-vous vu ?
 
-- Les observateurs **devinent les cartes**
+- L'observation **devine les cartes**
 - **Lesquels** de ces comportements avez-vous vus dans une vraie réunion ce mois-ci ?
-- Qu'aurait pu faire **un facilitateur** ?
+- Qu'aurait-on pu faire pour **faciliter** ?
 
 <div class="box" v-click>
 
@@ -154,34 +154,34 @@ Gardez la liste : on la retrouve dans le module **Freins et situations d'inconfo
 </div>
 
 <!--
-L'Empereur est la carte la plus instructive : elle montre le daily détourné en reporting au chef, l'inverse de ce qu'on vient de rappeler.
+L'Empereur est la carte la plus instructive : elle montre le daily détourné en reporting à la hiérarchie, l'inverse de ce qu'on vient de rappeler.
 -->
 
 ---
 
 <span class="kicker">Concepts</span>
 
-# La posture du facilitateur
+# La posture de <mark>facilitation</mark>
 
 <p class="lead">Faciliter, c'est guider le groupe vers son objectif en s'occupant <mark>du processus</mark>, pas du contenu.</p>
 
 <div class="grid-3">
 <div class="card">
-<h3>Pas expert de tout</h3>
+<h3>Pas besoin de tout savoir</h3>
 
-Il n'a pas besoin de connaître la réponse. Il aide le groupe à la trouver.
+Inutile de connaître la réponse : on aide le groupe à la trouver.
 
 </div>
 <div class="card">
 <h3>Pas de plan parfait</h3>
 
-Il prépare, puis il s'adapte à ce qui se passe.
+On prépare, puis on s'adapte à ce qui se passe.
 
 </div>
 <div class="card">
 <h3>N'évite pas le conflit</h3>
 
-Il le rend utile : les désaccords disent ce qui compte.
+On le rend utile : les désaccords disent ce qui compte.
 
 </div>
 </div>
@@ -208,12 +208,12 @@ Elle ne se répond pas par oui ou non. Elle invite à explorer.
 ### Une boîte à outils
 
 <div class="grid-2 tools">
-<div class="card is-key tools__wide"><h3>Individuel, puis collectif</h3><p>Un temps seul et en silence pour écrire ses idées, puis un tour où chacun les partage : tout le monde s'exprime, pas seulement les plus rapides.</p></div>
-<div class="card"><h3>1-2-4-Tous</h3><p>Seul, à deux, à quatre, puis tous : chacun a réfléchi avant de parler.</p></div>
-<div class="card"><h3>Bâton de parole</h3><p>Un tour où chacun parle, sans être coupé.</p></div>
+<div class="card is-key tools__wide"><h3>Individuel, puis collectif</h3><p>Un temps individuel et en silence pour écrire ses idées, puis un tour de partage : tout le monde s'exprime, pas seulement les plus rapides.</p></div>
+<div class="card"><h3>1-2-4-Tous</h3><p>En solo, à deux, à quatre, puis tout le groupe : tout le monde a réfléchi avant de parler.</p></div>
+<div class="card"><h3>Bâton de parole</h3><p>Un tour où chaque personne parle, sans être coupée.</p></div>
 <div class="card"><h3>Time-box</h3><p>Une durée par sujet, un gardien du temps visible.</p></div>
 <div class="card"><h3>Parking lot</h3><p>Le hors-sujet est noté, on y revient à la fin.</p></div>
-<div class="card"><h3>Vote par points</h3><p>Trois gommettes chacun pour faire émerger les priorités.</p></div>
+<div class="card"><h3>Vote par points</h3><p>Trois gommettes par personne pour faire émerger les priorités.</p></div>
 <div class="card"><h3>Poing à cinq</h3><p>De 0 à 5 doigts : mesurer l'adhésion avant de trancher.</p></div>
 </div>
 
@@ -221,7 +221,7 @@ Elle ne se répond pas par oui ou non. Elle invite à explorer.
 </div>
 
 <!--
-Préparer, c'est choisir une question ouverte et une ou deux techniques adaptées au but de la réunion. Le réflexe de base : un round individuel (chacun écrit seul, en silence) avant le round collectif, pour que chacun puisse s'exprimer, y compris les plus discrets. Ensuite : explorer (1-2-4-Tous), entendre tout le monde (bâton de parole), tenir le temps (time-box, parking lot), prioriser (vote par points), décider (poing à cinq).
+Préparer, c'est choisir une question ouverte et une ou deux techniques adaptées au but de la réunion. Le réflexe de base : un round individuel (chaque personne écrit, en silence) avant le round collectif, pour que tout le monde puisse s'exprimer, y compris les personnes plus discrètes. Ensuite : explorer (1-2-4-Tous), entendre tout le monde (bâton de parole), tenir le temps (time-box, parking lot), prioriser (vote par points), décider (poing à cinq).
 Le bâton de parole et le parking lot ont été vus à l'embarquement : les rappeler.
 1-2-4-Tous vient des Liberating Structures (Henri Lipmanowicz et Keith McCandless).
 -->
@@ -239,7 +239,7 @@ Le bâton de parole et le parking lot ont été vus à l'embarquement : les rapp
 <div class="cols">
 <div>
 
-1. Chacun anime une réunion de **5 minutes**
+1. Chaque personne anime une réunion de **5 minutes**
 2. Les deux autres participent… et peuvent **rejouer discrètement une carte** du briefing
 3. On tourne : trois passages
 
@@ -255,7 +255,7 @@ Le bâton de parole et le parking lot ont été vus à l'embarquement : les rapp
 </div>
 </div>
 
-> C-3PO montre la différence : l'expert donne la réponse, le facilitateur pose la question.
+> C-3PO montre la différence : l'expertise donne la réponse, la facilitation pose la question.
 
 ---
 
@@ -263,6 +263,6 @@ Le bâton de parole et le parking lot ont été vus à l'embarquement : les rapp
 
 # Une responsabilité partagée
 
-<p class="lead">La facilitation n'est pas réservée à l'animateur : <mark>chaque participant</mark> peut aider une réunion à avancer.</p>
+<p class="lead">La facilitation n'est pas réservée à la personne qui anime : <mark>tout le monde</mark> peut aider une réunion à avancer.</p>
 
 Quel geste de facilitation ferez-vous, même sans animer ?

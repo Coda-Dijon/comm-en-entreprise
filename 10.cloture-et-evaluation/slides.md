@@ -81,7 +81,7 @@ La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans
 
 <div>
 
-<span class="kicker">Clôture · seul, sur une feuille · 15'</span>
+<span class="kicker">Clôture · en solo, sur une feuille · 15'</span>
 
 # Où en es-tu, de 1 à 10 ?
 
@@ -99,7 +99,7 @@ La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans
 </div>
 
 <!--
-Question d'échelle issue de l'approche orientée solutions. Faire apparaître le canevas zone par zone : chacun le recopie sur sa feuille.
+Question d'échelle issue de l'approche orientée solutions. Faire apparaître le canevas zone par zone : chaque personne le recopie sur sa feuille.
 Le barreau 5 a disparu, pour éviter la réponse tiède.
 On part des ressources (ce qui existe déjà) plutôt que des manques.
 Un point plus haut, pas 10 : on cherche un petit progrès, visible par les autres.
@@ -115,7 +115,7 @@ Un point plus haut, pas 10 : on cherche un petit progrès, visible par les autre
 <div class="card">
 <h3>Relisez les mots du Jour 1</h3>
 
-Ceux notés au paperboard avec les cartes, au matin du Jour 2. Qu'est-ce qui a changé depuis ?
+Les mots notés au paperboard avec les cartes, au matin du Jour 2. Qu'est-ce qui a changé depuis ?
 
 </div>
 <div class="card is-key">
@@ -152,7 +152,7 @@ En une minute, reformulez un point du cours devant le groupe.
 </div>
 
 <!--
-Le quiz est individuel. Le corrigé et le barème sur 20 sont dans un fichier à part, pour le formateur.
+Le quiz est individuel. Le corrigé et le barème sur 20 sont dans un fichier à part, pour l'équipe d'animation.
 Le questionnaire de satisfaction est géré dans un outil à part.
 -->
 

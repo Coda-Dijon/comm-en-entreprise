@@ -1,12 +1,12 @@
 <!-- Le quadrant Process Com : orienté relation ou tâche, motivation interne ou externe, et l'équipage placé dessus -->
 <script setup lang="ts">
 const pilots = [
-  { key: 'empathique', type: 'Empathique', who: 'Chewbacca', tag: 'Ch', traits: 'Chaleureux, compatissant, sensible', x: 100, y: 96 },
-  { key: 'analyseur', type: 'Analyseur', who: 'C-3PO', tag: '3PO', traits: 'Responsable, organisé, logique', x: 450, y: 76 },
-  { key: 'perseverant', type: 'Persévérant', who: 'Leia', tag: 'Le', traits: 'Observateur, consciencieux, engagé', x: 450, y: 170 },
-  { key: 'promoteur', type: 'Promoteur', who: 'Lando', tag: 'La', traits: 'Adaptable, énergique, charmeur', x: 100, y: 300 },
-  { key: 'energiseur', type: 'Énergiseur', who: 'Han', tag: 'Ha', traits: 'Créatif, ludique, spontané', x: 100, y: 396 },
-  { key: 'imagineur', type: 'Imagineur', who: 'Luke', tag: 'Lu', traits: 'Calme, imaginatif, réfléchi', x: 470, y: 350 },
+  { key: 'empathique', type: 'Empathique', who: 'Chewbacca', tag: 'Ch', traits: 'Chaleur, sensibilité, compassion', x: 100, y: 96 },
+  { key: 'analyseur', type: 'Analyseur', who: 'C-3PO', tag: '3PO', traits: 'Responsabilité, organisation, logique', x: 450, y: 76 },
+  { key: 'perseverant', type: 'Persévérant', who: 'Leia', tag: 'Le', traits: 'Dévouement, conscience, observation', x: 450, y: 170 },
+  { key: 'promoteur', type: 'Promoteur', who: 'Lando', tag: 'La', traits: 'Adaptabilité, charme, débrouillardise', x: 100, y: 300 },
+  { key: 'energiseur', type: 'Énergiseur', who: 'Han', tag: 'Ha', traits: 'Humour, créativité, spontanéité', x: 100, y: 396 },
+  { key: 'imagineur', type: 'Imagineur', who: 'Luke', tag: 'Lu', traits: 'Calme, réflexion, imagination', x: 470, y: 350 },
 ]
 </script>
 
@@ -30,8 +30,8 @@ const pilots = [
 
     <text class="side" transform="translate(30 128) rotate(-90)">en groupe</text>
     <text class="side" transform="translate(30 345) rotate(-90)">en marge du groupe</text>
-    <text class="side" transform="translate(736 128) rotate(90)">seul ou à deux</text>
-    <text class="side" transform="translate(736 345) rotate(90)">seul</text>
+    <text class="side" transform="translate(736 128) rotate(90)">en solo ou à deux</text>
+    <text class="side" transform="translate(736 345) rotate(90)">en solo</text>
 
     <g v-for="p in pilots" :key="p.key" :data-pcm="p.key">
       <circle :cx="p.x" :cy="p.y" r="24" class="avatar" />

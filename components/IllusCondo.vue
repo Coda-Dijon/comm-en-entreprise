@@ -21,7 +21,7 @@ const phase = 4 // Leia vit en ce moment sa phase Analyseur
 </script>
 
 <template>
-  <svg class="condo" viewBox="-40 0 600 470" role="img" aria-label="L'immeuble de Leia : Persévérant à la base, puis Analyseur, Promoteur, Énergiseur, Imagineur et Empathique en haut. L'ascenseur de la phase est à l'étage Analyseur. Sous l'immeuble, la descente vers le stress : driver, deuxième degré, troisième degré.">
+  <svg class="condo" viewBox="-50 0 610 470" role="img" aria-label="L'immeuble de Leia : Persévérant à la base, puis Analyseur, Promoteur, Énergiseur, Imagineur et Empathique en haut. L'ascenseur de la phase est à l'étage Analyseur. Sous l'immeuble, la descente vers le stress : driver, deuxième degré, troisième degré.">
     <defs>
       <marker id="c-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
         <path d="M0 0 L10 5 L0 10 Z" class="tip" />
@@ -29,15 +29,11 @@ const phase = 4 // Leia vit en ce moment sa phase Analyseur
     </defs>
 
     <!-- Axe : du facile au difficile, puis la descente vers le stress -->
-    <line x1="64" y1="300" x2="64" y2="116" class="axis axis--up" marker-end="url(#c-arrow)" />
-    <text x="50" y="112" class="side side--end">difficile</text>
-    <text x="50" y="128" class="side side--end">à solliciter</text>
-    <text x="50" y="290" class="side side--end">facile</text>
-    <text x="50" y="306" class="side side--end">à solliciter</text>
-    <line x1="64" y1="326" x2="64" y2="410" class="axis axis--down" marker-end="url(#c-arrow)" />
-    <text x="50" y="360" class="side side--end">descente</text>
-    <text x="50" y="376" class="side side--end">vers le</text>
-    <text x="50" y="392" class="side side--end">stress</text>
+    <line x1="40" y1="300" x2="40" y2="116" class="axis axis--up" marker-end="url(#c-arrow)" />
+    <text x="28" y="120" class="side side--end">difficile</text>
+    <text x="28" y="302" class="side side--end">facile</text>
+    <line x1="40" y1="326" x2="40" y2="410" class="axis axis--down" marker-end="url(#c-arrow)" />
+    <text x="28" y="372" class="side side--end">stress</text>
 
     <!-- L'immeuble -->
     <path d="M110 100 L330 22 L550 100" class="roof" />

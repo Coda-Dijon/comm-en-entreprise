@@ -62,12 +62,64 @@ Le formateur peut lancer l'exemple : « Mon rêve, c'est d'ouvrir une école de 
 
 ---
 
-<span class="kicker">Concepts · Taibi Kahler</span>
+<span class="kicker">Concepts · contexte</span>
+
+# La Process Com, <mark>d'où ça vient ?</mark>
+
+<div class="grid-2 origin">
+<div class="card">
+<span class="card__key">Qui</span>
+<h3>Taibi Kahler</h3>
+
+Psychologue américain, formé à l'**analyse transactionnelle**. Prix Eric Berne en 1977 pour sa découverte des **drivers**, nos réflexes sous stress.
+
+</div>
+<div class="card">
+<span class="card__key">Quand</span>
+<h3>Les années 1970</h3>
+
+En observant ses patients, il remarque que **sous stress, chacun réagit de façon prévisible**. À partir de 1978, la **NASA** s'en sert pour sélectionner et suivre ses astronautes.
+
+</div>
+<div class="card">
+<span class="card__key">Quoi</span>
+<h3>Un modèle de communication</h3>
+
+**Six types** de personnalité. Chacun perçoit le monde à sa façon, a ses besoins et son **canal** préféré.
+
+</div>
+<div class="card is-key">
+<span class="card__key">Pourquoi</span>
+<h3>Se faire entendre</h3>
+
+Parler à l'autre **dans sa langue**, et repérer le stress **avant** qu'il tourne au conflit.
+
+</div>
+</div>
+
+<p class="lead">Un équipage enfermé dans un vaisseau, qui doit tenir ensemble : <mark>c'est notre mission</mark>.</p>
+
+<style scoped>
+.origin { gap: .8rem 1.2rem; }
+.origin .card p { margin: .2em 0 0; }
+.origin h3 { margin: .1em 0 .2em; }
+</style>
+
+<!--
+Le contexte avant le modèle : qui, quand, quoi, pourquoi.
+Taibi Kahler vient de l'analyse transactionnelle (Eric Berne). Ses travaux sur les drivers (le « miniscript ») lui valent le prix Eric Berne en 1977. Il en tire ensuite le Process Communication Model.
+L'anecdote NASA parle aux participants : un équipage confiné, qui doit se comprendre sous pression. C'est exactement la situation de nos pilotes en hyperespace.
+Prudence à garder en tête : modèle commercial, utile pour se parler, peu étudié scientifiquement. Une grille de lecture, jamais une étiquette.
+-->
+
+---
+
+<span class="kicker">Concepts</span>
 
 # Un immeuble à six étages
 
-<div class="cols cols--wide-right">
-<div>
+<div class="cols condo-cols">
+<div class="condo-list">
 
 - **Six types** en chacun de nous, tous avec de la valeur
 - **La base** : présente dès la naissance, elle ne change pas
@@ -79,6 +131,12 @@ Le formateur peut lancer l'exemple : « Mon rêve, c'est d'ouvrir une école de 
 </div>
 <IllusCondo />
 </div>
+
+<style scoped>
+.condo-cols { grid-template-columns: 1fr 1.2fr; align-items: center; gap: 1.5rem; }
+.condo-cols .condo { max-width: 640px; }
+.condo-list li { margin: .5em 0; line-height: 1.3; }
+</style>
 
 <p class="source">D'après Taibi Kahler, Process Communication Model (années 1970)</p>
 
@@ -316,22 +374,50 @@ Les types qui reviennent souvent dans un récit de rêve : Imagineur (« et si�
 
 # Quatre canaux pour se parler
 
-<p class="lead">Il y a communication quand l'offre et l'acceptation se font <mark>sur le même canal</mark>.</p>
+<p class="lead">Le canal, c'est <mark>le ton de la phrase</mark>. Sur le bon canal, l'autre répond ; sinon, il décroche.</p>
 
-<div class="grid-4">
-<div class="card" data-pcm="empathique"><span class="card__key">Nourricier</span><p>Chaleureux, il vise le bien-être de l'autre.</p><p><em>« Je suis là, je vais t'aider. »</em></p><p class="pcm-meta">Empathique</p></div>
-<div class="card" data-pcm="analyseur"><span class="card__key">Interrogatif</span><p>On échange des informations, comme un ordinateur.</p><p><em>« Quand aurez-vous fini ? » « Ce soir, 17h. »</em></p><p class="pcm-meta">Analyseur · Persévérant · Imagineur</p></div>
-<div class="card" data-pcm="energiseur"><span class="card__key">Ludique</span><p>On exprime ses réactions, sur un mode joueur.</p><p><em>« Ce client ? J'adore, il est imprévisible ! »</em></p><p class="pcm-meta">Énergiseur</p></div>
-<div class="card" data-pcm="promoteur"><span class="card__key">Directif</span><p>Efficace, à l'impératif, sans nuance affective.</p><p><em>« Chargez-vous du compte rendu. »</em></p><p class="pcm-meta">Promoteur · Imagineur</p></div>
+<div class="grid-4 channels-pcm">
+<div class="card" data-pcm="empathique">
+<span class="card__key">Nourricier</span>
+<p class="tone">Chaleureux, tourné vers l'autre</p>
+<p class="ex">« Tu as l'air épuisé. Je prends ton quart, va dormir. »</p>
+<p class="who">Pour <b>Chewbacca</b><br>empathique</p>
+</div>
+<div class="card" data-pcm="analyseur">
+<span class="card__key">Interrogatif</span>
+<p class="tone">Une question, une information</p>
+<p class="ex">« On sort de l'hyperespace quand ? »<br>« Dans six heures. »</p>
+<p class="who">Pour <b>C-3PO, Leia, Luke</b><br>analyseur, persévérant, imagineur</p>
+</div>
+<div class="card" data-pcm="energiseur">
+<span class="card__key">Ludique</span>
+<p class="tone">Léger, joueur, plein d'énergie</p>
+<p class="ex">« Une ceinture d'astéroïdes ? Génial, on va s'amuser ! »</p>
+<p class="who">Pour <b>Han</b><br>énergiseur</p>
+</div>
+<div class="card" data-pcm="promoteur">
+<span class="card__key">Directif</span>
+<p class="tone">Court, à l'impératif, sans détour</p>
+<p class="ex">« Vérifie le réacteur. Rapport dans dix minutes. »</p>
+<p class="who">Pour <b>Lando, Luke</b><br>promoteur, imagineur</p>
+</div>
 </div>
 
-<div class="box box--accent" style="margin-top: 16px">
+<p class="lead doubt" v-click><mark>Dans le doute</mark>, posez une question : le canal interrogatif passe avec presque tout le monde.</p>
 
-**Dans le doute**, prenez le canal **interrogatif** : il fonctionne avec tous les types.
-
-</div>
+<style scoped>
+.channels-pcm .card { display: flex; flex-direction: column; font-size: .88em; padding-top: .8rem; padding-bottom: .8rem; }
+.doubt { margin-top: .8rem; }
+.channels-pcm .tone { font-weight: 700; margin: .3em 0 .4em; }
+.channels-pcm .ex { font-style: italic; color: var(--fg); margin: 0 0 .6em; flex: 1; }
+.channels-pcm .who { font-size: .8em; color: var(--muted); margin: 0; border-top: 1px solid var(--line); padding-top: .4em; }
+.channels-pcm .who b { color: var(--fg); }
+</style>
 
 <!--
+Le canal, c'est la manière de formuler, pas le support (rien à voir avec les canaux du module 02).
+Faire l'expérience : dire « Vérifie le réacteur. Rapport dans dix minutes. » à Chewbacca. Il obéit peut-être, mais il se sent rejeté. Dire « Génial, on va s'amuser ! » à C-3PO : il panique, il voulait des chiffres.
+Règle de Kahler : la communication passe quand on répond sur le même canal que celui qui est proposé. Une question appelle une réponse, une blague appelle une blague.
 Revenir au binôme de la connexion : sur quel canal votre binôme vous a-t-il parlé de son rêve ? Sur lequel aurait-il aimé être relancé ?
 -->
 
@@ -343,7 +429,7 @@ Revenir au binôme de la connexion : sur quel canal votre binôme vous a-t-il pa
 
 <span class="scene">Sous stress, chacun descend d'un étage… et joue un rôle qu'on connaît bien</span>
 
-<div class="pcm-table">
+<div class="pcm-table needs-hl">
 
 | Type | 1er degré : le signal | 2e degré : le masque | Le besoin à nourrir |
 |------|-----------------------|----------------------|---------------------|
@@ -355,6 +441,11 @@ Revenir au binôme de la connexion : sur quel canal votre binôme vous a-t-il pa
 | <span class="pcm-dot" data-pcm="promoteur"></span>**Promoteur** | « Sois fort » pour les autres : les laisse se débrouiller | Manipule, contourne les règles | Excitation, défis |
 
 </div>
+
+<style scoped>
+.needs-hl td:last-child { background: var(--hl); color: var(--onhl); font-weight: 700; }
+.needs-hl tr:not(:last-child) td:last-child { border-bottom-color: rgba(0,0,0,.25); }
+</style>
 
 <!--
 Faire le lien avec les cartes du Daily Stand-up from hell (Jour 2) : C-3PO qui surcontrôle par le détail, Luke en retrait, Han qui blâme.

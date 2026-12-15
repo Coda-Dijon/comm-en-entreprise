@@ -164,13 +164,13 @@ Diapo suivante : comment passer d'un triangle à l'autre, concrètement.
 <p>Je dis ce que je veux et je pose mes limites.</p>
 <p><em>CNV : l'observation et la demande.</em></p>
 </div>
-<div class="card" data-saber="purple">
+<div class="card" data-saber="purple" v-click>
 <span class="card__key">Sauveur → Attentionné</span>
 <h3>J'aide si on me le demande</h3>
 <p>Je propose mon aide, je ne fais pas à la place, je dis pourquoi.</p>
 <p><em>CNV : écouter le besoin de l'autre.</em></p>
 </div>
-<div class="card" data-saber="green">
+<div class="card" data-saber="green" v-click>
 <span class="card__key">Victime → Vulnérable</span>
 <h3>Je dis ce que je vis</h3>
 <p>Je nomme ce que je ressens et ce dont j'ai besoin, puis j'agis.</p>
@@ -178,7 +178,7 @@ Diapo suivante : comment passer d'un triangle à l'autre, concrètement.
 </div>
 </div>
 
-<p class="lead">Pour sortir du triangle, on ne change pas l'autre : on <mark>change de rôle</mark>.</p>
+<p class="lead" v-click>Pour sortir du triangle, on ne change pas l'autre : on <mark>change de rôle</mark>.</p>
 
 <p class="source">Acey Choy, « The Winner's Triangle », Transactional Analysis Journal (1990)</p>
 
@@ -212,11 +212,11 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 <h3>Quand mes besoins sont nourris</h3>
 <p class="words"><span>apaisé·e</span><span>confiant·e</span><span>content·e</span><span>curieux·se</span><span>détendu·e</span><span>enthousiaste</span><span>fier·ère</span><span>joyeux·se</span><span>reconnaissant·e</span><span>rassuré·e</span><span>serein·e</span><span>soulagé·e</span><span>touché·e</span></p>
 </div>
-<div class="card" data-saber="purple">
+<div class="card" data-saber="purple" v-click>
 <h3>Quand ils ne le sont pas</h3>
 <p class="words"><span>agacé·e</span><span>déçu·e</span><span>découragé·e</span><span>en colère</span><span>épuisé·e</span><span>frustré·e</span><span>gêné·e</span><span>impatient·e</span><span>inquiet·ète</span><span>mal à l'aise</span><span>nerveux·se</span><span>perdu·e</span><span>seul·e</span><span>tendu·e</span><span>triste</span></p>
 </div>
-<div class="card" data-saber="red">
+<div class="card" data-saber="red" v-click>
 <h3>Des jugements déguisés</h3>
 <p class="words words--false"><span>abandonné·e</span><span>attaqué·e</span><span>exclu·e</span><span>humilié·e</span><span>ignoré·e</span><span>incompris·e</span><span>manipulé·e</span><span>méprisé·e</span><span>rejeté·e</span><span>trahi·e</span></p>
 <p><em>« Je me sens ignoré·e » veut dire « tu m'ignores ». Derrière : seul·e ? triste ? inquiet·ète ?</em></p>
@@ -254,21 +254,26 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 
 <IllusTroika />
 
-<div class="cols" style="margin-top: 6px; align-items: center; grid-template-columns: 1.7fr 1fr">
+<div class="cols troika-cols">
 <div>
 
-- **Le ou la client·e choisit** : sa situation du début de module, ou une carte tension
-- **La raconte en CNV** : observation, sentiment, besoin, demande
-- **Les consultant·es** : triangle, sentiments et besoins
-- **3 tours de 10'** : chaque personne passe une fois cliente
+- **Client·e** : raconte sa situation en CNV
+- **Consultant·es** : rôle, sentiment, besoin
+- **3 tours de 10'** : chaque personne passe une fois
 
 </div>
 <div class="box box--accent">
 
-On peut **passer son tour**. Ce qui est partagé **reste dans le trio**.
+**Joker** possible. Tout **reste dans le trio**.
 
 </div>
 </div>
+
+<style scoped>
+.troika-cols { margin-top: 6px; align-items: center; grid-template-columns: 1.7fr 1fr; }
+.troika-cols li { font-size: 18px; line-height: 1.35; }
+.troika-cols .box p { font-size: 17px; }
+</style>
 
 <p class="source">Troika Consulting · Liberating Structures (Henri Lipmanowicz et Keith McCandless)</p>
 

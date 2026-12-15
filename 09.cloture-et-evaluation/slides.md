@@ -46,19 +46,26 @@ La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans
 
 <div class="echelle">
 
-<div class="sheet" aria-label="Canevas de l'échelle">
-  <div class="sheet__name">Mon prénom :</div>
+<div class="sheet" aria-label="Canevas du sabre de la Force">
+  <div class="sheet__name">Holocron de :</div>
   <div class="sheet__top">
-    <svg v-click="1" class="sheet__ladder" viewBox="0 0 140 300" role="img" aria-label="Échelle de 1 à 10, sans barreau 5, une croix sur le 7">
-      <path d="M30 290 50 20M90 290 110 20"/>
-      <path d="M31.5 270h60M33.5 243h60M35.5 216h60M37.5 189h60M41.5 135h60M43.5 108h60M45.5 81h60M47.5 54h60M49.5 27h60"/>
-      <text x="8" y="276">1</text>
-      <text x="14" y="33">10</text>
-      <rect class="sheet__mark-bg" x="60" y="94" width="28" height="28"/>
-      <path class="sheet__mark" d="M64 98l20 20M84 98l-20 20"/>
+    <svg v-click="1" class="sheet__saber" viewBox="0 0 200 300" role="img" aria-label="Sabre laser gradué de 1 à 10, sans cran 5, une croix sur le 7">
+      <rect class="saber__glow" x="62" y="10" width="18" height="246" rx="9"/>
+      <rect class="saber__blade" x="66" y="14" width="10" height="240" rx="5"/>
+      <rect class="saber__hilt" x="60" y="254" width="22" height="40" rx="3"/>
+      <path class="saber__grip" d="M60 264h22M60 272h22M60 280h22"/>
+      <path class="saber__ticks" d="M44 246h14M44 222h14M44 198h14M44 174h14M44 126h14M44 102h14M44 78h14M44 54h14M44 30h14"/>
+      <text class="saber__num" x="26" y="252">1</text>
+      <text class="saber__num" x="16" y="36">10</text>
+      <text class="saber__rank" x="90" y="34">Maître</text>
+      <text class="saber__rank" x="90" y="106">Chevalier</text>
+      <text class="saber__rank" x="90" y="178">Padawan</text>
+      <text class="saber__rank" x="90" y="250">Youngling</text>
+      <rect class="sheet__mark-bg" x="22" y="88" width="28" height="28"/>
+      <path class="sheet__mark" d="M26 92l20 20M46 92l-20 20"/>
     </svg>
     <div v-click="2" class="sheet__zone">
-      <strong>10 faits qui montrent que j'y suis déjà</strong>
+      <strong>10 preuves que la Force est déjà là</strong>
       <span class="sheet__lines"></span>
     </div>
   </div>
@@ -68,13 +75,13 @@ La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans
         <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="26" cy="26" r="18"/><path d="M39 39l18 18"/><text x="26" y="32" text-anchor="middle">+1</text></svg>
         <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="16" cy="24" r="6"/><circle cx="32" cy="20" r="6"/><circle cx="48" cy="24" r="6"/><path d="M6 44c4-10 16-10 20 0M22 40c4-10 16-10 20 0M38 44c4-10 16-10 20 0"/><ellipse cx="32" cy="48" rx="28" ry="8"/></svg>
       </div>
-      <strong>Un point plus haut : qu'est-ce qui est différent ? Qui le remarque ?</strong>
+      <strong>Un cran plus haut : qu'est-ce qui change ? Qui le remarque ?</strong>
     </div>
     <div v-click="4" class="sheet__zone">
       <div class="sheet__icons">
         <svg class="sheet__feet" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="22" cy="26" rx="8" ry="13" transform="rotate(-15 22 26)"/><ellipse cx="44" cy="40" rx="8" ry="13" transform="rotate(-15 44 40)"/></svg>
       </div>
-      <strong>Petits pas : dans les 10 prochains jours</strong>
+      <strong>Prochaine mission : dans les 10 jours</strong>
     </div>
   </div>
 </div>
@@ -83,15 +90,15 @@ La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans
 
 <span class="kicker">Clôture · en solo, sur une feuille · 15'</span>
 
-# Où en es-tu, de 1 à 10 ?
+# Ta Force, de 1 à 10 ?
 
-<p class="echelle__def"><strong>10</strong> : je communique clairement, j'écoute et je donne du feedback au quotidien.<br><strong>1</strong> : tout l'inverse.</p>
+<p class="echelle__def"><strong>10 · Maître</strong> : je communique clairement, j'écoute et je donne du feedback au quotidien.<br><strong>1 · Youngling</strong> : tout l'inverse.</p>
 
 <ol class="steps">
-  <li v-click="1">Place-toi sur l'échelle</li>
-  <li v-click="2"><span>Énumère <strong>10 faits</strong> qui montrent que tu en es déjà là.</span></li>
-  <li v-click="3"><span><strong>Un point plus haut</strong> : qu'est-ce qui est différent ? Qui d'autre le remarque ?</span></li>
-  <li v-click="4"><span><strong>Petits pas</strong> : que peux-tu faire dans les <mark>10 prochains jours</mark> pour aller vers ce +1 ?</span></li>
+  <li v-click="1">Place-toi sur le sabre</li>
+  <li v-click="2"><span>Énumère <strong>10 preuves</strong> que la Force est déjà là : des faits.</span></li>
+  <li v-click="3"><span><strong>Un cran plus haut</strong> : qu'est-ce qui change ? Qui, dans ton équipage, le remarque ?</span></li>
+  <li v-click="4"><span><strong>Prochaine mission</strong> : quel petit pas dans les <mark>10 prochains jours</mark> pour gagner ce cran ?</span></li>
 </ol>
 
 </div>
@@ -99,32 +106,51 @@ La mission est accomplie. Reste une dernière question : qu'emporterez-vous dans
 </div>
 
 <!--
-Question d'échelle issue de l'approche orientée solutions. Faire apparaître le canevas zone par zone : chaque personne le recopie sur sa feuille.
-Le barreau 5 a disparu, pour éviter la réponse tiède.
+Question d'échelle issue de l'approche orientée solutions, habillée en sabre laser : de Youngling (1) à Maître (10). Faire apparaître le canevas zone par zone : chaque personne le recopie sur sa feuille.
+Le cran 5 a disparu, pour éviter la réponse tiède.
 On part des ressources (ce qui existe déjà) plutôt que des manques.
-Un point plus haut, pas 10 : on cherche un petit progrès, visible par les autres.
+Un cran plus haut, pas 10 : on cherche un petit progrès, visible par les autres.
 -->
 
 ---
 
-<span class="kicker">Clôture</span>
+<span class="kicker">Clôture · en cercle</span>
 
-# Le voyage, et un mot
+# La cérémonie <mark>des médailles</mark>
 
-<div class="grid-2">
-<div class="card">
-<h3>Relisez les mots du Jour 1</h3>
+<p class="lead">Comme à la fin de la mission : chaque personne remet une médaille à une autre, pour un fait observé pendant ces deux jours.</p>
 
-Les mots notés au paperboard avec les cartes, au matin du Jour 2. Qu'est-ce qui a changé depuis ?
-
+<div class="medals">
+<div class="card medal-step">
+<svg class="medal" viewBox="0 0 60 80" aria-hidden="true"><path d="M18 2h10l6 26h-10zM42 2h-10l-6 26h10z"/><circle cx="30" cy="50" r="20"/><path d="M30 38l3.5 7.5 8 .8-6 5.4 1.8 8-7.3-4.2-7.3 4.2 1.8-8-6-5.4 8-.8z"/></svg>
+<span class="card__key">1 · Tirer</span>
+<p>Un nom au hasard : chaque personne reçoit <b>une médaille</b>.</p>
 </div>
-<div class="card is-key">
-<h3>Tour de feedback</h3>
-
-Un mot pour ces deux jours.
-
+<div class="card medal-step is-key">
+<span class="card__key">2 · Remettre</span>
+<p>« Je te remets la médaille <b>du…</b>, parce que <b>tu as…</b> »</p>
+</div>
+<div class="card medal-step">
+<span class="card__key">3 · Recevoir</span>
+<p>Dire <b>« merci »</b>, sans se justifier. Puis <b>un mot</b> pour ces deux jours.</p>
 </div>
 </div>
+
+<style scoped>
+.medals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 18px; }
+.medal-step { position: relative; padding: 18px 20px; }
+.medal-step p { font-size: 20px; line-height: 1.4; margin: 8px 0 0; }
+.medal { position: absolute; top: 14px; right: 18px; width: 44px; fill: var(--hl); stroke: none; filter: drop-shadow(0 0 8px rgba(255, 232, 31, .5)); }
+.medal circle { fill: var(--hl); }
+.medal path:last-child { fill: var(--onhl); }
+</style>
+
+<!--
+Clin d'œil à la remise des médailles de la fin de l'Épisode IV. Toute la salle debout, en cercle.
+Préparer des petits papiers avec les prénoms, ou des médailles en carton. Chaque personne tire un nom (si elle tire le sien, elle repioche) : tout le monde reçoit une médaille.
+La médaille porte un nom choisi par la personne qui la remet (« la médaille de la reformulation », « la médaille du Fist of Five »…) et s'appuie sur un fait observé : c'est un feedback positif, spécifique et sur un fait.
+La personne qui reçoit dit simplement merci, sans minimiser, puis donne un mot pour ces deux jours. Le tour de feedback est intégré au rituel.
+-->
 
 ---
 
@@ -154,6 +180,19 @@ En une minute, reformulez un point du cours devant le groupe.
 <!--
 Le quiz est individuel. Le corrigé et le barème sur 20 sont dans un fichier à part, pour l'équipe d'animation.
 Le questionnaire de satisfaction est géré dans un outil à part.
+-->
+
+---
+layout: statement
+class: credits-slide
+music: true
+transition: film
+---
+
+<EndCredits />
+
+<!--
+Le générique de fin, façon film : le logo se referme en iris, puis les cartons passent (environ 17 secondes) et le dernier reste à l'écran. La musique d'ouverture rejoue.
 -->
 
 ---

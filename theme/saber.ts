@@ -9,7 +9,6 @@ const byPart: Record<string, string> = {
   'Adapter sa communication': 'purple',
   'Process Com': 'yellow',
   'Visual management': 'green',
-  'Prendre la parole': 'blue',
   'Retour sur le Jour 1': 'green',
   'Facilitation': 'purple',
   'Feedback': 'green',

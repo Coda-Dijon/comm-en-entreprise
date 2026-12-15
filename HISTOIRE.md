@@ -25,11 +25,10 @@ Un équipage rebelle doit apporter des informations décisives à une base cach�
 | IV | **Six pilotes, six langues** | 04 · Process Com | Nuit en hyperespace. L'équipage se dispute pour un rien : six personnalités, six façons d'entendre. | Les six types, les quatre canaux, le stress |
 | | **Épisode II · La base cachée** | Jour 2 | L'équipage arrive. Il faut décider de l'opération finale. Mon Mothma engage Boba Fett comme escorte. | |
 | V | **La carte de la galaxie** | 05 · Visual management | La décision « départ à 6h » est perdue dans 40 messages. Lando ne l'a jamais vue. Leia décide : tout sera visible. | Rendre visible, la carte de mission |
-| VI | **Devant le conseil** | 06 · Prendre la parole | Pour le convoi final, Luke veut reprendre la ceinture, la route qu'il avait repérée au chapitre III. Il n'a jamais osé le dire. Il doit le présenter au conseil, en deux minutes. | Structurer, la voix, oser intervenir |
-| VII | **Deux routes** | 07 · Facilitation | Le conseil hésite entre deux routes. Le briefing de l'escadron tourne au désastre. Yoda conseille à Leia de guider au lieu de trancher. | Le daily, la posture de facilitateur |
-| VIII | **Après le combat** | 08 · Feedback | Le convoi d'essai frôle la catastrophe. Han accuse Luke devant tout le hangar. Il faut se dire les choses sans se blesser. | Méthode DESC, observer sans juger, introduction à la CNV |
-| IX | **L'équipage se fissure** | 09 · Freins et inconfort | Boba Fett impose ses décisions. Lando découvre qu'il est écarté depuis le début et accuse Leia. Elle voulait le protéger. | Les freins, le triangle de Karpman, la CNV en pratique |
-| X | **Le grand départ** | 10 · Clôture | À l'aube, le convoi part. Tout le monde connaît le plan, Lando l'a confirmé. | Le bilan, l'évaluation |
+| VI | **Deux routes** | 06 · Facilitation | Luke a enfin osé ajouter la ceinture sur la carte : le conseil hésite entre deux routes. Le briefing de l'escadron tourne au désastre. Yoda conseille à Leia de guider au lieu de trancher. | Le daily, la posture de facilitateur |
+| VII | **Après le combat** | 07 · Feedback | Le convoi d'essai frôle la catastrophe. Han accuse Luke devant tout le hangar. Il faut se dire les choses sans se blesser. | Méthode DESC, observer sans juger, introduction à la CNV |
+| VIII | **L'équipage se fissure** | 08 · Freins et inconfort | Boba Fett impose ses décisions. Lando découvre qu'il est écarté depuis le début et accuse Leia. Elle voulait le protéger. | Les freins, le triangle de Karpman, la CNV en pratique |
+| IX | **Le grand départ** | 09 · Clôture | À l'aube, le convoi part. Tout le monde connaît le plan, Lando l'a confirmé. | Le bilan, l'évaluation |
 
 ## Les arcs des personnages
 
@@ -37,13 +36,13 @@ Chaque personnage commence avec un défaut de communication et en sort transform
 
 | Personnage | Type Process Com | Au départ | Moments clés | À l'arrivée |
 |---|---|---|---|---|
-| **Luke** | Imagineur | Perçoit tout, ne dit rien | I : sent l'inquiétude de Leia, se tait. III : repère le passage par la ceinture avec les éclaireurs, sans le revendiquer. VI : propose la ceinture pour le convoi final, devant le conseil. VIII : accusé par Han. | Il prend la parole |
-| **Han** | Énergiseur | Fonce, plaisante, accuse | I : entend 8h au lieu de 6h. V : parle encore de 8h. VIII : « Tu nous as encore fait perdre du temps ! » | Il dit ce qu'il ressent, sans accuser (exemple CNV du module 08) |
-| **Leia** | Persévérant | Décide seule, protège sans expliquer | III : doit convaincre Mon Mothma. VII : Yoda lui apprend à faciliter. IX : Sauveur du triangle, avoue pourquoi elle écartait Lando. | Elle laisse le groupe choisir sa route |
-| **Lando** | Promoteur | Toujours tenu à l'écart | I : « sans Lando ». II : pas prévenu. V : n'a jamais vu la décision. IX : Victime, puis Persécuteur ; pose enfin sa question en CNV. | Il confirme lui-même le départ |
-| **C-3PO** | Analyseur | Se perd dans les détails | I : se perd dans le message. V : veut relire les 40 messages. IX : 20 minutes de briefing, fenêtre de saut ratée. | Il résume en trois points |
+| **Luke** | Imagineur | Perçoit tout, ne dit rien | I : sent l'inquiétude de Leia, se tait. III : repère le passage par la ceinture avec les éclaireurs, sans le revendiquer. VI : ose enfin ajouter la ceinture sur la carte, le conseil hésite entre deux routes. VII : accusé par Han. | Il prend la parole |
+| **Han** | Énergiseur | Fonce, plaisante, accuse | I : entend 8h au lieu de 6h. V : parle encore de 8h. VII : « Tu nous as encore fait perdre du temps ! » | Il dit ce qu'il ressent, sans accuser (exemple CNV du module 07) |
+| **Leia** | Persévérant | Décide seule, protège sans expliquer | III : doit convaincre Mon Mothma. VI : Yoda lui apprend à faciliter. VIII : Sauveur du triangle, avoue pourquoi elle écartait Lando. | Elle laisse le groupe choisir sa route |
+| **Lando** | Promoteur | Toujours tenu à l'écart | I : « sans Lando ». II : pas prévenu. V : n'a jamais vu la décision. VIII : Victime, puis Persécuteur ; pose enfin sa question en CNV. | Il confirme lui-même le départ |
+| **C-3PO** | Analyseur | Se perd dans les détails | I : se perd dans le message. V : veut relire les 40 messages. VIII : 20 minutes de briefing, fenêtre de saut ratée. | Il résume en trois points |
 | **Chewbacca** | Empathique | Sent les tensions, ne peut pas les dire | IV : s'inquiète pour tout le monde. | Il apprend à les nommer |
-| **Cassian** | à deviner (conclusion du module 04) | Refuse le flou | II : court de vaisseau en vaisseau. VI : pousse Luke vers l'estrade. IX : reproche à C-3PO la fenêtre ratée. | Il rend la mission visible |
+| **Cassian** | à deviner (conclusion du module 04) | Refuse le flou | II : court de vaisseau en vaisseau. VIII : reproche à C-3PO la fenêtre ratée. | Il rend la mission visible |
 
 ### Les personnages secondaires
 
@@ -53,8 +52,8 @@ Chaque personnage commence avec un défaut de communication et en sort transform
 | **Le négociant de Mos Eisley** | Le client | 03. C'est son contact surveillé qui explique pourquoi Leia écartait Lando |
 | **R2-D2** | L'écrit différé | 02 (Hangar Nord) |
 | **Boba Fett** | L'inconfort | 09 : Persécuteur du triangle |
-| **Yoda** | Le facilitateur | VII : conseille Leia. Carte du Daily Stand-up from hell |
-| **Obi-Wan Kenobi, l'Empereur, l'Ewok** | Des comportements de réunion | Cartes du Daily Stand-up from hell (07) |
+| **Yoda** | Le facilitateur | VI : conseille Leia. Carte du Daily Stand-up from hell |
+| **Obi-Wan Kenobi, l'Empereur, l'Ewok** | Des comportements de réunion | Cartes du Daily Stand-up from hell (06) |
 
 ## Le fil « sans Lando »
 
@@ -63,13 +62,14 @@ C'est l'intrigue qui traverse les deux jours, et qui donne une raison de suivre 
 1. **I · Le conseil de guerre** : le message du vent dit « sans Lando ». Personne ne relève.
 2. **II · Le hangar nord** : le changement de rendez-vous ne lui parvient pas.
 3. **V · La carte de la galaxie** : il n'est jamais mentionné dans le fil de 40 messages.
-4. **IX · L'équipage se fissure** : il découvre la vérité et accuse Leia. C'est l'exemple CNV « Lando → Leia » de la fiche sentiments et besoins, et le triangle dramatique des slides. Leia révèle qu'elle voulait le protéger, parce que son contact à Mos Eisley était surveillé.
-5. **X · Le grand départ** : Lando confirme lui-même le départ.
+4. **VIII · L'équipage se fissure** : il découvre la vérité et accuse Leia. C'est l'exemple CNV « Lando → Leia » de la fiche sentiments et besoins, et le triangle dramatique des slides. Leia révèle qu'elle voulait le protéger, parce que son contact à Mos Eisley était surveillé.
+5. **IX · Le grand départ** : Lando confirme lui-même le départ.
 
 ## Points à valider
 
-- **Process Com en fin de Jour 1** (15h15–16h30) : la journée passe de 4h à 5h15, et le cours de 10h à 11h15. Autre option : la placer à la place d'une partie du jeu de rôle du module 03, qui dure 50 minutes.
-- **Module 09** : la pratique est le Troïka (30') : le jeu de rôle Boba Fett et l'activité « À chaud, puis en CNV » ont été retirés. Le client raconte en CNV sa situation réelle ou une carte tension (Lando face à Leia, etc.). Autre option : allonger le module de 15 minutes et raccourcir la clôture.
-- **Chewbacca** a peu de scènes : il pourrait nommer l'ambiance au débrief du VIII.
+- **Process Com au début du Jour 2** (9h45–11h00), après le retour sur le Jour 1 et avant le générique de l'Épisode II : le Jour 1 finit à 15h00 (ROTI 14h50–15h00).
+- **Module « Prendre la parole » retiré** : il ne faisait pas avancer l'histoire. Luke ose désormais proposer la ceinture en l'ajoutant sur la carte (début du chapitre VI). Le Visual management passe à 11h00–12h00 : la matinée du Jour 2 n'a plus de pause.
+- **Module 08** : la pratique est le Troïka (30') : le jeu de rôle Boba Fett et l'activité « À chaud, puis en CNV » ont été retirés. Le client raconte en CNV sa situation réelle ou une carte tension (Lando face à Leia, etc.). Autre option : allonger le module de 15 minutes et raccourcir la clôture.
+- **Chewbacca** a peu de scènes : il pourrait nommer l'ambiance au débrief du VII.
 - **L'Empereur** n'existe que dans les cartes du daily. On peut l'évoquer en Épisode II comme la menace qui presse le départ.
-- **Ordre VII puis VIII** : le combat (VIII) arrive après le choix de la route (VII). Si on préfère, le combat peut avoir lieu entre VI et VII, ce qui expliquerait pourquoi le conseil hésite.
+- **Ordre VI puis VII** : le combat (VII) arrive après le choix de la route (VI). Si on préfère, le combat peut avoir lieu entre V et VI, ce qui expliquerait pourquoi le conseil hésite.

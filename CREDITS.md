@@ -16,17 +16,19 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 | `IllusKanban.vue` | Rendre visible (05) | Tableau kanban, pratique courante |
 | `IllusPostIts.vue` | Une idée par post-it (05) | Pratique courante d'atelier |
 | `IllusGrammaire.vue` | La grammaire visuelle (05) | Six croquis d'exemple : voilier, frise, dedans/dehors, carte des dépendances, familles de post-its, carte des parties prenantes ; pratiques courantes de facilitation graphique |
-| `IllusSpeakUp.vue` | Oser intervenir (06) | Illustration originale |
-| `IllusDaily.vue` | Un daily, normalement (07) | Ken Schwaber et Jeff Sutherland, *The Scrum Guide* (2020) |
-| `IllusOsbd.vue` | La Communication Non Violente (08) | Marshall B. Rosenberg, *Les mots sont des fenêtres (ou bien ce sont des murs)* : le « bonhomme OSBD » |
+| `IllusOutils.vue` | Préparer sa réunion, La boîte à outils (06) | Scènes de la boîte à outils et schéma question fermée / ouverte, dessin original |
+| `IllusCanevas.vue` | Préparer sa réunion (06) | Le canevas de préparation (but, personnes, espace, processus, moi), inspiré d'un canevas de préparation à la facilitation |
+| `IllusDaily.vue` | Un daily, normalement (06) | Ken Schwaber et Jeff Sutherland, *The Scrum Guide* (2020) |
+| `IllusStandupHell.vue` | Daily Stand-up from hell : l'équipage devant le tableau (06) | Création originale |
+| `IllusOsbd.vue` | La Communication Non Violente (07) | Marshall B. Rosenberg, *Les mots sont des fenêtres (ou bien ce sont des murs)* : le « bonhomme OSBD » |
 | `IllusCondo.vue` | Un immeuble à six étages (04) | Taibi Kahler, Process Communication Model : l'immeuble de personnalité |
 | `IllusVaisseau.vue` | De l'immeuble au vaisseau (04) | Le même modèle transposé sur le plan d'un cargo inspiré du Faucon Millenium (dessin maison), pour la pratique |
 | `IllusQuadrant.vue` | Les six pilotes sur deux axes (04) | Quadrant Process Com de `process-comm/print/quadrant-pcm.pdf`, avec l'équipage à la place des photos |
-| `IllusKarpman.vue` | Le triangle dramatique (09) | Stephen B. Karpman, « Fairy Tales and Script Drama Analysis », *Transactional Analysis Bulletin* (1968) |
+| `IllusKarpman.vue` | Le triangle dramatique et le triangle des gagnants (08) | Stephen B. Karpman (1968) ; Acey Choy, « The Winner's Triangle » (1990) |
 
 ## Sketchnote
 
-- **Le feedback** (module 08) : planche dessinée par @blocculus, fournie par l'auteur du cours et découpée en sept images dans `public/images/feedback/` (slides « Qu'est-ce qu'un feedback ? », « Pas seulement l'affaire des managers », « Trois pièges », « Trois règles d'or », « Trois méthodes pour préparer un feedback », « Donnez, et demandez »). Le crédit est affiché sous chaque image (composant `Sketch.vue`).
+- **Le feedback** (module 07) : planche dessinée par @blocculus, fournie par l'auteur du cours et découpée en sept images dans `public/images/feedback/` (slides « Qu'est-ce qu'un feedback ? », « Pas seulement l'affaire des managers », « Trois pièges », « Trois règles d'or », « Trois méthodes pour préparer un feedback », « Donnez, et demandez »). Le crédit est affiché sous chaque image (composant `Sketch.vue`).
 
 ## Modèles et contenus
 
@@ -36,6 +38,8 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 - **Process Com** : Taibi Kahler, Process Communication Model (Kahler Communications). Contenu du module 04 adapté du support `process-comm/process-comm.pptx` et des fiches `process-comm/print/` (modèle, six types, quadrant). Les photos de personnes réelles de ces supports ne sont pas reprises dans le deck publié. Process Communication Model est une marque déposée.
 - **Triangle des gagnants** : Acey Choy, « The Winner's Triangle », *Transactional Analysis Journal* (1990).
 - **Sentiments et besoins** : d'après Marshall B. Rosenberg et les listes du Center for Nonviolent Communication (`artefacts/sentiments-besoins.html`, fiche simplifiée). Listes complètes : Feelings Inventory et Needs Inventory du Center for Nonviolent Communication (cnvc.org), reproduction libre, traduction adaptée (`artefacts/liste-sentiments-besoins.html`).
+- **Workshop Tactics** : Charles Burdett, *Workshop Tactics*, Pip Decks (2021), <https://pipdecks.com>. Deux cartes reformulées en français dans le module 06 (Meeting Wizard, d'après Hoier, Hersted et Lausten ; Democratic Discussion, d'après Jim Benson et Jeremy Lightsmith). Les illustrations et le texte des cartes ne sont pas reproduits ; seule la photo du paquet (`public/images/workshop-tactics-box.webp`, issue de pipdecks.com) illustre la référence. Workshop Tactics et Pip Decks sont des marques déposées.
+- **Canevas de préparation à la facilitation** : `artefacts/06-facilitation/canevas-facilitation.html`, inspiré d'un canevas de préparation existant (but, personnes et inputs, espace, processus, moi). Liens vers d'autres outils : SessionLab (sessionlab.com/library), Liberating Structures (liberatingstructures.com), Hyper Island Toolbox (toolbox.hyperisland.com), Retromat (retromat.org).
 - **Test en ligne** : <https://owlnext-fr.github.io/process-gomme/>, lien externe proposé en conclusion du module 04.
 
 ## Habillage

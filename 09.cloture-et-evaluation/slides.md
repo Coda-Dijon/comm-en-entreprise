@@ -1,6 +1,6 @@
 ---
 layout: section
-number: 10
+number: 9
 part: Clôture
 ---
 
@@ -15,7 +15,7 @@ class: chapter-slide
 transition: film
 ---
 
-<ChapterText episode="Chapitre X" title="Le grand départ">
+<ChapterText episode="Chapitre IX" title="Le grand départ">
 
 À l'aube, le convoi quitte la base. Tout le monde connaît le plan : il est sur la carte, et Lando l'a confirmé lui-même.
 
@@ -130,7 +130,7 @@ Un mot pour ces deux jours.
 
 <span class="kicker">Évaluation · 30'</span>
 
-<Artefacts :items="[['10-cloture-et-evaluation/quiz.html', 'Quiz'], ['10-cloture-et-evaluation/quiz-corrige.html', 'Corrigé']]" />
+<Artefacts :items="[['09-cloture-et-evaluation/quiz.html', 'Quiz'], ['09-cloture-et-evaluation/quiz-corrige.html', 'Corrigé']]" />
 
 # Évaluation
 

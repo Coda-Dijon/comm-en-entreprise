@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Canevas de préparation · Facilitation · Module 06</title>
+<link rel="stylesheet" href="../print.css">
+<!--
+  Module 06 · Concepts « Préparer sa réunion » et Pratique « Votre mini-réunion »
+  Un canevas par personne, A4 paysage (agrandir en A3 pour une vraie réunion).
+  On part du but, au centre, puis on fait le tour des quatre zones : personnes, espace, processus, moi.
+  Pour la mini-réunion de 5 minutes, le but et le processus suffisent.
+  Inspiré d'un canevas de préparation à la facilitation (but, personnes et inputs, espace, processus, moi).
+-->
+<style>
+  .sheet--pad { padding: 9mm 11mm 8mm; display: flex; flex-direction: column; }
+  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 8mm; }
+  .head .title { margin: 0; }
+  .meta { display: grid; grid-template-columns: 80mm 34mm; gap: 2mm 5mm; font-size: 9pt; }
+  .meta div { border-bottom: .3mm solid var(--line); padding-bottom: 1mm; min-height: 6mm; }
+  .meta b { color: var(--muted); font-weight: 600; }
+
+  .canvas { position: relative; flex: 1; margin-top: 4mm; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; border: .6mm solid var(--ink); border-radius: 3mm; overflow: hidden; }
+  .zone { padding: 4mm 5mm; position: relative; }
+  .zone:nth-child(1) { border-right: .4mm solid var(--line); border-bottom: .4mm solid var(--line); }
+  .zone:nth-child(2) { border-bottom: .4mm solid var(--line); text-align: right; }
+  .zone:nth-child(3) { border-right: .4mm solid var(--line); }
+  .zone:nth-child(4) { text-align: right; }
+  .zone h2 { display: inline-flex; align-items: center; gap: 2.5mm; margin: 0 0 1.5mm; font: 800 13pt var(--title); text-transform: uppercase; letter-spacing: .04em; }
+  .zone h2 svg { width: 9mm; height: 9mm; flex: none; }
+  .zone p { margin: 0; font-size: 8.8pt; color: var(--muted); line-height: 1.35; }
+  .zone:nth-child(odd) p { max-width: 82mm; }
+  .zone:nth-child(even) p { max-width: 82mm; margin-left: auto; }
+  .steps { list-style: none; margin: 2.5mm 0 0; padding: 0; display: grid; gap: 1.6mm; max-width: 78mm; }
+  .steps li { display: grid; grid-template-columns: 38mm 1fr; align-items: end; font-size: 9pt; }
+  .steps li b { font-weight: 700; }
+  .steps li span { border-bottom: .3mm solid var(--line); height: 5mm; }
+  .steps small { font-weight: 400; color: var(--muted); }
+  .hats { margin-top: 2.5mm; font-size: 9pt; }
+  .hats .check { margin-left: 3mm; }
+
+  .goal {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: 76mm; height: 76mm; border-radius: 50%;
+    background: var(--hl); border: .8mm solid var(--ink);
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+    padding: 9mm 9mm 0; text-align: center;
+  }
+  .goal h2 { display: flex; align-items: center; gap: 2mm; margin: 0 0 1.5mm; font: 800 15pt var(--title); text-transform: uppercase; }
+  .goal h2 svg { width: 8mm; height: 8mm; }
+  .goal p { margin: 0; font-size: 8.6pt; line-height: 1.3; }
+  .goal .lines { width: 100%; margin-top: 2mm; }
+  .goal .lines div { border-bottom: .3mm solid rgba(0, 0, 0, .35); height: 6.5mm; }
+
+  .links { margin-top: 3mm; font-size: 8pt; color: var(--muted); display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; }
+  .links .q { display: flex; gap: 2mm; } .links .q i { flex: 1; border-bottom: .3mm solid var(--line); }
+  .links b { color: var(--ink); }
+  .links a { color: var(--ink); text-decoration: none; }
+  .foot { bottom: 3mm; }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Canevas de préparation · A4 paysage, un par personne (agrandir en A3 pour une vraie réunion)</span><button onclick="print()">Imprimer</button></div>
+<section class="sheet sheet--landscape sheet--pad">
+  <div class="head">
+    <div>
+      <span class="kicker">Module 06 · Facilitation</span>
+      <h1 class="title">Canevas de préparation</h1>
+    </div>
+    <div class="meta">
+      <div><b>Sujet :</b></div>
+      <div><b>Durée :</b></div>
+    </div>
+  </div>
+
+  <div class="canvas">
+    <div class="zone">
+      <h2><svg viewBox="0 0 36 36" aria-hidden="true"><g transform="translate(6 18)"><path d="M-5.5 3 a5.5 5.5 0 0 1 11 0 v5 h-11 z" fill="#5B616B"/><rect x="-4.3" y="1" width="8.6" height="3.4" rx="1" fill="#FFE81F" stroke="#111317" stroke-width=".6"/><line x1="0" y1="-2.5" x2="0" y2="0.5" stroke="#FF2B2B" stroke-width="1.6"/></g><g transform="translate(18 18)"><path d="M-5.5 3 a5.5 5.5 0 0 1 11 0 v5 h-11 z" fill="#5B616B"/><rect x="-4.3" y="1" width="8.6" height="3.4" rx="1" fill="#FFE81F" stroke="#111317" stroke-width=".6"/><line x1="0" y1="-2.5" x2="0" y2="0.5" stroke="#FF2B2B" stroke-width="1.6"/></g><g transform="translate(30 18)"><path d="M-5.5 3 a5.5 5.5 0 0 1 11 0 v5 h-11 z" fill="#5B616B"/><rect x="-4.3" y="1" width="8.6" height="3.4" rx="1" fill="#FFE81F" stroke="#111317" stroke-width=".6"/><line x1="0" y1="-2.5" x2="0" y2="0.5" stroke="#FF2B2B" stroke-width="1.6"/></g></svg>Personnes</h2>
+      <p>Qui doit être là ? Quelles relations ces personnes ont-elles entre elles ? Qu'attend-on d'elles avant, pendant, après ? Comment formuler l'invitation ? Faut-il préparer quelque chose en amont ?</p>
+    </div>
+    <div class="zone">
+      <h2>Espace<svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 32 V14 L18 5 L33 14 V32" fill="none" stroke="#111317" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 15 l3.5 11 h-7 z" fill="#FFE81F" stroke="#111317" stroke-width=".8"/><line x1="10" y1="25" x2="26" y2="25" stroke="#111317" stroke-width="2.2"/><line x1="0" y1="32" x2="36" y2="32" stroke="#111317" stroke-width="2.4"/></svg></h2>
+      <p>Comment utiliser l'espace pour servir le but ? Des tables ou pas ? Un mur pour les post-its ? Quel matériel, quels outils en ligne ?</p>
+    </div>
+    <div class="zone">
+      <h2><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M5 27 L15 11 L30 19" fill="none" stroke="#2FB8FF" stroke-width="2.4" stroke-dasharray="3.5 3"/><circle cx="5" cy="27" r="3.5" fill="#5B616B"/><circle cx="15" cy="11" r="3.5" fill="#5B616B"/><circle cx="30" cy="19" r="5" fill="#FFE81F" stroke="#111317" stroke-width="1"/><path d="M30 3 v6 M27 6 h6 M5 7 v4 M3 9 h4" stroke="#111317" stroke-width="1.6" stroke-linecap="round"/></svg>Processus</h2>
+      <p>Quelles étapes, dans quel ordre, avec quelle technique ?</p>
+      <ul class="steps">
+        <li><b>Introduction</b><span></span></li>
+        <li><b>Règles <small>de la séance</small></b><span></span></li>
+        <li><b>Ouvrir <small>les idées</small></b><span></span></li>
+        <li><b>Explorer</b><span></span></li>
+        <li><b>Converger <small>décider</small></b><span></span></li>
+        <li><b>Clôture</b><span></span></li>
+      </ul>
+    </div>
+    <div class="zone">
+      <h2>Moi<svg viewBox="0 0 36 36" aria-hidden="true"><g transform="rotate(40 18 18)"><line x1="18" y1="20" x2="18" y2="1" stroke="#FFE81F" stroke-width="5" stroke-linecap="round"/><line x1="18" y1="20" x2="18" y2="1" stroke="#111317" stroke-width=".8" stroke-linecap="round" opacity=".5"/><rect x="15.5" y="20" width="5" height="13" rx="1" fill="#5B616B"/><rect x="14.5" y="20" width="7" height="2.5" fill="#111317"/></g></svg></h2>
+      <p>Ma voix et mon corps pour capter l'attention et porter l'énergie. À quoi vais-je prêter attention ? On peut changer de casquette en cours de route : je le dis.</p>
+      <div class="hats">Ma casquette : <span class="check"></span>j'anime <span class="check"></span>je contribue <span class="check"></span>je décide</div>
+    </div>
+
+    <div class="goal">
+      <h2><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="10" fill="none" stroke="#111317" stroke-width="2.4"/><path d="M18 2 v9 M18 34 v-9 M2 18 h9 M34 18 h-9" stroke="#111317" stroke-width="2.4"/><circle cx="18" cy="18" r="3" fill="#FF2B2B"/></svg>But</h2>
+      <p>Pourquoi cette réunion ? Qu'aura-t-on en sortant ? Qu'est-ce qui compte le plus pour qu'elle réussisse ?</p>
+      <div class="lines"><div></div><div></div><div></div></div>
+    </div>
+  </div>
+
+  <div class="links">
+    <span class="q"><b>Ma question ouverte :</b><i></i></span>
+    <span><b>D'autres outils :</b> sessionlab.com/library · liberatingstructures.com · toolbox.hyperisland.com · retromat.org</span>
+  </div>
+  <span class="foot">Communication en entreprise · Module 06</span>
+</section>
+</body>
+</html>

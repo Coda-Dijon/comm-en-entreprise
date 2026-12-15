@@ -1,6 +1,6 @@
 ---
 layout: section
-number: 9
+number: 8
 part: Freins et inconfort
 ---
 
@@ -15,7 +15,7 @@ class: chapter-slide
 transition: film
 ---
 
-<ChapterText episode="Chapitre IX" title="L'équipage se fissure">
+<ChapterText episode="Chapitre VIII" title="L'équipage se fissure">
 
 Boba Fett a rejoint le convoi comme escorte. Il coupe la parole, exige des décisions immédiates et veut partir sans attendre personne.
 
@@ -29,7 +29,7 @@ La tension monte dans le hangar. La mission ne survivra pas à une nouvelle disp
 
 <span class="kicker">Connexion · en solo · 5'</span>
 
-<Artefacts :items="[['09-freins-et-inconfort/feuille-ecriture.html', 'Feuille d\'écriture']]" />
+<Artefacts :items="[['08-freins-et-inconfort/feuille-ecriture.html', 'Feuille d\'écriture']]" />
 
 # Une minute d'écriture
 
@@ -71,26 +71,35 @@ Tensions, hiérarchie, manque de confiance.
 
 <span class="kicker">Concepts · Stephen Karpman</span>
 
-<Artefacts :items="[['09-freins-et-inconfort/affiche-triangles.html', 'Affiche des triangles']]" />
+<Artefacts :items="[['08-freins-et-inconfort/affiche-triangles.html', 'Affiche des triangles']]" />
 
 # Le triangle dramatique
 
-<div class="cols cols--wide-right">
-<div>
+<p class="lead">Dans un conflit, chaque personne prend un rôle <mark>sans s'en rendre compte</mark>.</p>
 
-Dans un conflit, chaque personne prend un rôle **sans s'en rendre compte** :
-
-- **Persécuteur** : accuse, impose. *Boba Fett : « On part sans vous. »*
-- **Sauveur** : aide sans qu'on le demande, décide à la place. *Leia écarte Lando « pour le protéger », sans lui dire.*
-- **Victime** : subit, se plaint, attend qu'on la sauve. *Lando : « On ne me dit jamais rien. »*
-
-<p class="lead" v-click>Et les rôles <mark>tournent</mark> : ce soir, Lando accuse Leia. La victime devient persécuteur.</p>
-
+<div class="cols tri-cols">
+<div class="tri-roles">
+<div class="tri-role tri-role--p"><b>Persécuteur</b> accuse, impose<span>Boba Fett : « On part sans vous. »</span></div>
+<div class="tri-role tri-role--s"><b>Sauveur</b> aide sans qu'on le demande<span>Leia écarte Lando « pour le protéger »</span></div>
+<div class="tri-role tri-role--v"><b>Victime</b> subit, se plaint<span>Lando : « On ne me dit jamais rien. »</span></div>
+<p class="tri-turn" v-click>Et les rôles <mark>tournent</mark> : Lando accuse Leia, la victime devient persécuteur.</p>
 </div>
 <IllusKarpman />
 </div>
 
 <p class="source">Stephen B. Karpman, « Fairy Tales and Script Drama Analysis », Transactional Analysis Bulletin (1968)</p>
+
+<style scoped>
+.tri-cols { grid-template-columns: 1.1fr 1fr; align-items: center; margin-top: 8px; }
+.tri-roles { display: grid; gap: 12px; }
+.tri-role { border-left: 6px solid var(--c); padding: 6px 0 6px 18px; font-size: 22px; line-height: 1.3; }
+.tri-role b { color: var(--c); font-family: var(--title); text-transform: uppercase; margin-right: 10px; }
+.tri-role span { display: block; margin-top: 2px; font-size: 18px; font-style: italic; color: var(--muted); }
+.tri-role--p { --c: var(--sith); }
+.tri-role--s { --c: var(--saber-purple); }
+.tri-role--v { --c: var(--accent); }
+.slidev-layout p.tri-turn { margin: 10px 0 0; font-size: 22px; max-width: none; }
+</style>
 
 <!--
 Les trois rôles sont des positions, pas des personnes. Tout le monde y entre, souvent avec de bonnes intentions (le Sauveur).
@@ -101,7 +110,50 @@ Faire chercher dans le Daily Stand-up from hell : l'Empereur persécute, C-3PO s
 
 <span class="kicker">Concepts · Acey Choy</span>
 
-<Artefacts :items="[['09-freins-et-inconfort/affiche-triangles.html', 'Affiche des triangles']]" />
+<Artefacts :items="[['08-freins-et-inconfort/affiche-triangles.html', 'Affiche des triangles']]" />
+
+# Le triangle <mark>des gagnants</mark>
+
+<p class="lead">Chaque rôle du triangle dramatique a une <mark>version saine</mark> : la même énergie, sans le jeu de pouvoir.</p>
+
+<div class="cols tri-cols">
+<IllusKarpman gagnant />
+<div class="tri-roles">
+<div class="tri-role tri-role--p"><b>Assertif</b> dit ce qu'il veut, sans punir<span>Boba Fett : « On part à 6h. Qui n'est pas prêt ? »</span></div>
+<div class="tri-role tri-role--s"><b>Attentionné</b> aide si on le lui demande<span>Leia : « Je voulais te protéger. De quoi as-tu besoin ? »</span></div>
+<div class="tri-role tri-role--v"><b>Vulnérable</b> dit ce qu'il vit, et agit<span>Lando : « Je me suis senti écarté. J'ai besoin d'être prévenu. »</span></div>
+<p class="tri-turn" v-click>Personne ne sauve, ne punit ni ne subit : <mark>chaque personne reste responsable</mark> de ses besoins.</p>
+</div>
+</div>
+
+<p class="source">Acey Choy, « The Winner's Triangle », Transactional Analysis Journal (1990)</p>
+
+<style scoped>
+.tri-cols { grid-template-columns: 1fr 1.15fr; align-items: center; margin-top: 8px; }
+.tri-roles { display: grid; gap: 12px; }
+.tri-role { border-left: 6px solid var(--c); padding: 6px 0 6px 18px; font-size: 22px; line-height: 1.3; }
+.tri-role b { color: var(--c); font-family: var(--title); text-transform: uppercase; margin-right: 10px; }
+.tri-role span { display: block; margin-top: 2px; font-size: 18px; font-style: italic; color: var(--muted); }
+.tri-role--p { --c: var(--sith); }
+.tri-role--s { --c: var(--saber-purple); }
+.tri-role--v { --c: var(--accent); }
+.slidev-layout p.tri-turn { margin: 10px 0 0; font-size: 22px; max-width: none; }
+</style>
+
+<!--
+Acey Choy (1990) propose le pendant positif du triangle de Karpman. Chaque rôle garde son intention de départ, mais sans manipulation :
+- Le Persécuteur devient Assertif : il exprime ses besoins et pose ses limites, sans attaquer ni punir.
+- Le Sauveur devient Attentionné (ou Bienveillant) : il propose son aide, sans faire à la place, en faisant confiance à la capacité de l'autre.
+- La Victime devient Vulnérable : elle reconnaît ses émotions et ses difficultés, demande de l'aide et cherche des solutions.
+Le lien avec la CNV : l'assertif fait des demandes, l'attentionné écoute les besoins, le vulnérable nomme ses sentiments et ses besoins.
+Diapo suivante : comment passer d'un triangle à l'autre, concrètement.
+-->
+
+---
+
+<span class="kicker">Concepts · Acey Choy</span>
+
+<Artefacts :items="[['08-freins-et-inconfort/affiche-triangles.html', 'Affiche des triangles']]" />
 
 # Sortir du triangle
 
@@ -196,7 +248,7 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 
 <span class="kicker">Pratique · par trois · 30'</span>
 
-<Artefacts :items="[['09-freins-et-inconfort/fiche-troika.html', 'Fiche Troïka'], ['09-freins-et-inconfort/cartes-tension.html', 'Cartes tension'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
+<Artefacts :items="[['08-freins-et-inconfort/fiche-troika.html', 'Fiche Troïka'], ['08-freins-et-inconfort/cartes-tension.html', 'Cartes tension'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
 
 # Troika Consulting
 

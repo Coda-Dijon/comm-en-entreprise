@@ -283,17 +283,22 @@ html:root .gc-dark {
 }
 
 /* CNV : le bonhomme OSBD à gauche, les quatre étapes empilées à droite */
+.cnv .osbd {
+  max-height: 290px;
+}
+
 .cnv__cards {
   display: grid;
-  gap: 10px;
+  gap: 8px;
 }
 
 .cnv__cards .card {
-  padding: 10px 16px;
+  padding: 8px 16px;
 }
 
 .cnv__cards .card p {
-  margin: 4px 0 0;
+  margin: 2px 0 0;
+  font-size: 19px;
 }
 
 /* Citation de Bernard Werber */
@@ -518,7 +523,7 @@ html:root .gc-dark {
 }
 .pcm-pilot { gap: 10px; }
 
-/* ---------- Échelle (clôture, module 10) : canevas à recopier ---------- */
+/* ---------- Échelle (clôture, module 09) : canevas à recopier ---------- */
 .echelle {
   display: grid;
   grid-template-columns: 380px 1fr;
@@ -633,10 +638,19 @@ html:root .gc-dark {
   color: var(--hl);
 }
 
-/* ---------- Boîte à outils de facilitation (module 07) ---------- */
+/* ---------- Boîte à outils de facilitation (module 06) ---------- */
 .tools { gap: 10px; margin-top: 8px; }
 .tools .card { padding: 10px 14px; }
 .tools .card h3 { margin: 0 0 4px; font-size: 17px; color: var(--accent); }
 .tools .card p { margin: 0; font-size: 14px; line-height: 1.35; }
 .tools .tools__wide { grid-column: 1 / -1; }
 .tools .card.is-key h3 { color: inherit; }
+
+/* ---------- Points clés courts, à côté d'une planche (module 07, feedback) ---------- */
+.fb-points { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 14px; }
+.fb-points li { margin: 0; padding: 4px 0 4px 16px; border-left: 4px solid var(--line); font-size: 25px; line-height: 1.25; }
+.fb-points li::before, .fb-points li::marker { content: none; }
+.fb-points li.is-key { border-left-color: var(--hl); }
+.fb-points li span { display: block; margin-top: 2px; font-size: 18px; color: var(--muted); }
+.fb-tags { margin-top: 28px; gap: 8px; }
+.fb-tags span { font-size: 18px; padding: 6px 12px; }

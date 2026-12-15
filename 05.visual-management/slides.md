@@ -168,7 +168,7 @@ But de l'activité : passer d'une information noyée dans un fil (la connexion) 
 Distribuer le fil imprimé (un exemplaire par équipe, lien en haut à droite), des post-its de trois couleurs (étapes, obstacles, décisions), feutres épais, gommettes, un paperboard par équipe.
 Ce qu'il y a dans le fil : caisses au hangar à 5h30 (Cassian), départ 6h hangar nord (Leia, msg 27), patrouille dans la ceinture vers 7h, ceinture en plein jour déconseillée, Mon Mothma valide. Les pièges : Han croit encore 8h (msg 31), Lando n'est pas prévenu, les 12 points de C-3PO ne sont pas tranchés. Une bonne carte les montre (zone « à clarifier »).
 Montrer l'exemple (la réparation du Faucon, faite main, pas trop belle) pour la forme, pas pour le contenu : les équipes ne doivent pas la recopier.
-La carte sert ensuite au compte rendu au conseil (module suivant).
+La carte sert ensuite au conseil, qui doit choisir la route du convoi (module suivant).
 -->
 ---
 

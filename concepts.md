@@ -29,9 +29,6 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le deck.
 | Visual management | Visual management | Rendre l'information visible et partagée (cartes, tableaux, post-its) pour que l'équipe comprenne d'un coup d'œil l'état d'un travail et les décisions prises. |
 | Grammaire visuelle | Visual management | Opérations de base pour structurer une idée visuellement : utiliser une métaphore, ordonner, délimiter, relier, grouper, cartographier. |
 | Règle « une idée par post-it » | Visual management | Écrire une seule idée par post-it, en capitales et lisible de loin, pour pouvoir trier, déplacer et regrouper les idées facilement. |
-| Structure d'une prise de parole | M4 · Prendre la parole | Un message clé, trois points pour l'étayer, un exemple concret. Elle aide l'auditoire à retenir l'essentiel. |
-| Présence orale | M4 · Prendre la parole | Voix (volume, rythme, pauses), regard (balayer l'auditoire) et posture (ancrage, gestes ouverts), qui soutiennent le message. |
-| Amorces d'intervention | M4 · Prendre la parole | Formules courtes pour prendre la parole en réunion sans couper brutalement : « je rebondis sur… », « je propose de… ». |
 | Dysfonctionnements de réunion | Facilitation | Comportements qui font dérailler un point d'équipe : monologue, retard, distraction, résolution de problème hors sujet, blocage caché, interruptions. |
 | Facilitation | Facilitation | Rôle qui consiste à guider un groupe vers son objectif (comprendre, décider, produire) en s'occupant du processus plutôt que du contenu. |
 | Posture du facilitateur | Facilitation | Le facilitateur n'a pas besoin d'être expert du sujet ni d'avoir un plan parfait, et il n'évite pas le conflit : il le rend utile. |
@@ -40,7 +37,7 @@ Glossaire des concepts du cours, dans l'ordre où ils apparaissent dans le deck.
 | 1-2-4-Tous (1-2-4-All) | Facilitation | Format des Liberating Structures : chacun réfléchit seul, puis à deux, puis à quatre, avant la mise en commun. Tout le monde contribue avant que les plus rapides ne parlent. |
 | Time-box | Facilitation | Durée fixée à l'avance pour un sujet, tenue par un gardien du temps. |
 | Vote par points (dot voting) | Facilitation | Chacun répartit quelques points (gommettes) entre les options pour faire émerger les priorités. |
-| Poing à cinq (fist of five) | Facilitation | Chacun montre de 0 à 5 doigts pour indiquer son adhésion à une proposition avant de décider. |
+| Fist of Five (poing à cinq) | Facilitation | Chacun montre de 0 à 5 doigts pour indiquer son adhésion à une proposition avant de décider. |
 | Responsabilité partagée de la facilitation | Facilitation | Chaque participant contribue au bon déroulement d'une réunion, pas seulement l'animateur. |
 | Feedback | Feedback | Retour donné à quelqu'un sur son comportement et ses effets, pour qu'il puisse s'ajuster ou continuer. |
 | Méthode DESC (Décrire, Exprimer, Spécifier, Conséquences) | Feedback | Préparer un feedback en quatre temps : décrire les faits, exprimer son émotion en « je », spécifier la solution envisagée, puis les conséquences positives. Méthode de Sharon et Gordon Bower (Asserting Yourself, 1976). Autres méthodes citées : OSCAR et la CNV (OSBD). |

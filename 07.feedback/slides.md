@@ -1,6 +1,6 @@
 ---
 layout: section
-number: 8
+number: 7
 part: Feedback
 ---
 
@@ -15,7 +15,7 @@ class: chapter-slide
 transition: film
 ---
 
-<ChapterText episode="Chapitre VIII" title="Après le combat">
+<ChapterText episode="Chapitre VII" title="Après le combat">
 
 Le convoi d'essai est tombé sur une patrouille. Tout le monde est rentré, mais de justesse.
 
@@ -42,18 +42,24 @@ Avant le départ définitif, l'équipage doit se dire les choses, sans se blesse
 <div class="cols cols--wide-right" style="align-items: start">
 <div>
 
-Le retour d'une personne à une autre, sur **une situation, un comportement, un travail**.
+<p class="lead">Un retour sur <mark>un fait</mark>, pas sur une personne.</p>
 
-- **Positif** : il montre ce qui marche, pour le renforcer
-- **Négatif** : il montre ce qui n'est pas optimal, pour l'améliorer
+<ul class="fb-points">
+<li><b>Positif</b><span>pour renforcer ce qui marche</span></li>
+<li><b>Négatif</b><span>pour améliorer ce qui ne marche pas</span></li>
+</ul>
 
-### Quatre conditions
-
-En **tête-à-tête**, au bon moment · **clair** · **spécifique** (un sujet) · **objectif** (des faits, pas un jugement)
+<div class="tags fb-tags"><span>Tête-à-tête</span><span>Clair</span><span>Spécifique</span><span>Objectif</span></div>
 
 </div>
 <Sketch src="feedback/definition.webp" alt="Le feedback : définition, positif et négatif, conditions de succès" :height="455" />
 </div>
+
+<!--
+Le feedback : le retour d'une personne à une autre, sur une situation, un comportement ou un travail.
+Positif : il montre ce qui marche, pour le renforcer. Négatif : il montre ce qui n'est pas optimal, pour l'améliorer.
+Quatre conditions : en tête-à-tête et au bon moment ; clair ; spécifique (un seul sujet) ; objectif (des faits, pas un jugement).
+-->
 
 ---
 
@@ -64,17 +70,22 @@ En **tête-à-tête**, au bon moment · **clair** · **spécifique** (un sujet) 
 <div class="cols cols--wide-right" style="align-items: start">
 <div>
 
-Un bon feedback est **fréquent** et **enrichissant**. C'est un facteur de performance, individuelle et collective.
-
-- **Niveau 0** : pas de feedback. Non-dits, crainte de la réaction, manque d'habitude
-- **Débutant** : un feedback maladroit. Blagues, injonctions, flou
-- **Confirmé** : sincérité, impact, dialogue
+<ul class="fb-points">
+<li><b>Niveau 0 : le silence</b><span>non-dits, peur de la réaction</span></li>
+<li><b>Débutant : la maladresse</b><span>blagues, injonctions, flou</span></li>
+<li class="is-key"><b>Confirmé : le dialogue</b><span>sincère, fréquent, utile</span></li>
+</ul>
 
 <p class="lead">Il concerne <mark>tout le monde</mark> dans l'équipe.</p>
 
 </div>
 <Sketch src="feedback/efficacite.webp" alt="Efficacité du feedback : niveau 0, débutant, confirmé" :height="440" />
 </div>
+
+<!--
+Un bon feedback est fréquent et enrichissant : c'est un facteur de performance, individuelle et collective.
+Niveau 0 : pas de feedback (non-dits, crainte de la réaction, manque d'habitude). Débutant : un feedback maladroit (blagues, injonctions, flou). Confirmé : sincérité, impact, dialogue.
+-->
 
 ---
 
@@ -85,15 +96,24 @@ Un bon feedback est **fréquent** et **enrichissant**. C'est un facteur de perfo
 <div class="cols cols--wide-right" style="align-items: start">
 <div>
 
-- **Le sandwich** : un positif, le négatif, un positif. Le négatif est noyé et les positifs perdent leur valeur. → **Un feedback par message**
-- **Le « tu »** : « tu es mauvais », « tu n'es pas bon ». Agressif et jugeant
-- **Le « on »** : « on pense », « on m'a dit ». Imprécis, source de désaccord
+<ul class="fb-points">
+<li><b>Le sandwich</b><span>le négatif est noyé : un feedback par message</span></li>
+<li><b>Le « tu »</b><span>« tu es mauvais » : il juge</span></li>
+<li><b>Le « on »</b><span>« on m'a dit » : il reste flou</span></li>
+</ul>
 
-<p class="lead">Parler de <mark>faits</mark> et de <mark>besoins</mark>, en « je » : « j'ai vu que… », « j'ai besoin de… »</p>
+<p class="lead">Parler en <mark>« je »</mark>, de faits et de besoins.</p>
 
 </div>
 <Sketch src="feedback/pieges.webp" alt="Les trois pièges : le sandwich, le tu, le on" :height="460" />
 </div>
+
+<!--
+Le sandwich : un positif, le négatif, un positif. Le négatif est noyé et les positifs perdent leur valeur. D'où la règle : un feedback par message.
+Le « tu » : « tu es mauvais », « tu n'es pas bon ». Agressif et jugeant.
+Le « on » : « on pense », « on m'a dit ». Imprécis, source de désaccord.
+L'alternative : « j'ai vu que… », « j'ai besoin de… ».
+-->
 
 ---
 
@@ -104,9 +124,11 @@ Un bon feedback est **fréquent** et **enrichissant**. C'est un facteur de perfo
 <div class="cols cols--wide-right" style="align-items: start">
 <div>
 
-1. **Dur avec les problèmes, doux avec les personnes**
-2. **Pour un feedback négatif, faites-en plusieurs positifs** : tout travail mérite un feedback
-3. **Un feedback, ça se prépare** : avec une méthode
+<ul class="fb-points">
+<li><b>Dur avec les problèmes</b><span>doux avec les personnes</span></li>
+<li><b>Bien plus de positifs</b><span>que de négatifs : tout travail mérite un feedback</span></li>
+<li class="is-key"><b>Ça se prépare</b><span>avec une méthode</span></li>
+</ul>
 
 </div>
 <Sketch src="feedback/regles-or.webp" alt="Trois règles d'or du feedback" :height="430" />
@@ -120,7 +142,7 @@ Règle 2 : la planche dit « 9 positifs pour 1 négatif ». Le chiffre est une i
 
 <span class="kicker">Concepts · 4'</span>
 
-<Artefacts :items="[['08-feedback/memo-desc-cnv.html', 'Mémo DESC et CNV']]" />
+<Artefacts :items="[['07-feedback/memo-desc-cnv.html', 'Mémo DESC et CNV']]" />
 
 # Préparer un feedback avec DESC
 
@@ -160,7 +182,7 @@ Les conséquences positives.
 <p class="source">Méthode DESC · Sharon et Gordon Bower, Asserting Yourself (1976)</p>
 
 <!--
-Exemple tiré du fil rouge : Cassian parle à C-3PO, dont les briefings durent vingt minutes. Au chapitre X, C-3PO « résume désormais en trois points ».
+Exemple tiré du fil rouge : Cassian parle à C-3PO, dont les briefings durent vingt minutes. Au chapitre IX, C-3PO « résume désormais en trois points ».
 Pour un feedback positif : mêmes étapes, mais la solution (S) devient « Bravo, et merci pour ça ».
 -->
 
@@ -243,10 +265,11 @@ Une action concrète et négociable.
 
 <div class="line-before">« Tu nous as encore fait perdre du temps ! »</div>
 
-<div class="line-after" style="margin-top: 16px" v-click>
-
-« Quand tu as attendu dix minutes avant de donner ton avis sur la route <b>(O)</b>, j'étais tendu <b>(S)</b>, parce que j'ai besoin qu'on avance avant la patrouille impériale <b>(B)</b>. Est-ce que tu peux me dire tout de suite quand tu hésites ? <b>(D)</b> »
-
+<div class="osbd-split">
+<div class="osbd-step osbd-step--o" v-click><span class="card__key">O · Observation</span><p>« Quand tu as attendu dix minutes avant de donner ton avis sur la route,</p></div>
+<div class="osbd-step osbd-step--s" v-click><span class="card__key">S · Sentiment</span><p>j'étais tendu,</p></div>
+<div class="osbd-step osbd-step--b" v-click><span class="card__key">B · Besoin</span><p>parce que j'ai besoin qu'on avance avant la patrouille impériale.</p></div>
+<div class="osbd-step osbd-step--d" v-click><span class="card__key">D · Demande</span><p>Est-ce que tu peux me dire tout de suite quand tu hésites ? »</p></div>
 </div>
 
 <div class="box" style="margin-top: 16px" v-click>
@@ -254,6 +277,18 @@ Une action concrète et négociable.
 La CNV va plus loin que le DESC : l'**émotion** est reliée à un **besoin**, et la solution devient une **demande** négociable.
 
 </div>
+
+<style scoped>
+.osbd-split { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
+.osbd-step { border: 4px solid var(--c); border-top-width: 10px; padding: 12px 16px; }
+.osbd-step .card__key { color: var(--c); }
+.slidev-layout .osbd-step p { margin: 6px 0 0; font-size: 20px; line-height: 1.35; max-width: none; }
+.osbd-step--o { --c: var(--accent); }
+.osbd-step--s { --c: var(--sith); }
+.osbd-step--b { --c: var(--saber-purple); }
+.osbd-step--d { --c: var(--hl); background: var(--hl); }
+.osbd-step--d .card__key, .slidev-layout .osbd-step--d p { color: var(--onhl); }
+</style>
 
 <!--
 Piège courant : « je me sens ignoré·e » n'est pas un sentiment, c'est un jugement déguisé. Distribuer une liste de sentiments et de besoins.
@@ -301,14 +336,15 @@ Pour un feedback positif, gardez les mêmes étapes, mais remplacez la dernière
 </div>
 <div>
 
-Le feedback **réduit la zone aveugle**.
+<p class="lead">Il <mark>réduit la zone aveugle</mark>.</p>
 
 ### Pour bien le recevoir
 
-1. **Ne pas réagir** tout de suite
-2. **Reformuler** pour vérifier
-3. **Questionner** pour avoir un exemple
-4. **Remercier**, puis décider par soi-même quoi en faire
+<ul class="fb-points">
+<li><b>Écouter</b><span>sans réagir tout de suite</span></li>
+<li><b>Reformuler, questionner</b><span>pour vérifier, avoir un exemple</span></li>
+<li class="is-key"><b>Remercier</b><span>puis décider soi-même quoi en faire</span></li>
+</ul>
 
 </div>
 </div>
@@ -322,10 +358,10 @@ Le feedback **réduit la zone aveugle**.
 <div class="cols cols--wide-right" style="align-items: start">
 <div>
 
-- Pour un feedback **positif** : mêmes étapes, et on termine par **« Bravo, et merci pour ça »**
-- Le feedback se **demande** aussi :
-  - « Qu'as-tu aimé dans ce que j'ai fait ? »
-  - « Qu'est-ce que tu améliorerais ? Comment ? »
+<ul class="fb-points">
+<li><b>Donnez du positif</b><span>mêmes étapes, puis « Bravo, et merci pour ça »</span></li>
+<li class="is-key"><b>Demandez-en</b><span>« Qu'as-tu aimé ? Qu'améliorerais-tu ? »</span></li>
+</ul>
 
 </div>
 <Sketch src="feedback/a-vous.webp" alt="Pratiquez : donnez et demandez des feedbacks utiles" :height="300" />
@@ -335,14 +371,14 @@ Le feedback **réduit la zone aveugle**.
 
 <span class="kicker">Pratique · en binômes · 20'</span>
 
-<Artefacts :items="[['08-feedback/memo-desc-cnv.html', 'Mémo DESC et CNV'], ['sentiments-besoins.html', 'Sentiments et besoins'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
+<Artefacts :items="[['07-feedback/memo-desc-cnv.html', 'Mémo DESC et CNV'], ['sentiments-besoins.html', 'Sentiments et besoins'], ['liste-sentiments-besoins.html', 'Liste CNV complète']]" />
 
 # Le débriefing après le combat
 
 <div class="cols">
 <div>
 
-1. Choisissez **une scène du voyage** (le conseil, la carte, le compte rendu)
+1. Choisissez **une scène du voyage** (le conseil, la carte, le briefing)
 2. A **prépare** puis donne un feedback à B, **en DESC ou en CNV**
 3. B **reçoit** : reformule, questionne
 4. On inverse
@@ -362,7 +398,7 @@ Le feedback **réduit la zone aveugle**.
 
 <span class="kicker">Conclusion · 10'</span>
 
-<Artefacts :items="[['08-feedback/carte-garder-essayer.html', 'Carte « Garder, essayer »']]" />
+<Artefacts :items="[['07-feedback/carte-garder-essayer.html', 'Carte « Garder, essayer »']]" />
 
 # Garder, essayer
 

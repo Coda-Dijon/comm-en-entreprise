@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
-// Carte personnage du Daily Stand-up from hell (module 07), avec l'image imprimée sur la carte.
-// Les images sont dans artefacts/07-facilitation/images/<id>.png (publiées via public/artefacts).
+// Carte personnage du Daily Stand-up from hell (module 06), avec l'image imprimée sur la carte.
+// Les images sont dans artefacts/06-facilitation/images/<id>.png (publiées via public/artefacts).
 const props = defineProps<{ id: string; name: string; color?: string; quote?: string; reserve?: boolean }>()
 
-const url = computed(() => `${import.meta.env.BASE_URL}artefacts/07-facilitation/images/${props.id}.png`)
+const url = computed(() => `${import.meta.env.BASE_URL}artefacts/06-facilitation/images/${props.id}.png`)
 </script>
 
 <template>

@@ -202,3 +202,42 @@ layout: statement
 # Que la communication <mark>soit avec vous</mark>.
 
 Merci pour ces deux jours de mission.
+
+---
+
+<span class="kicker">Prochaine mission · jeudi 4 mars · 17 h 30</span>
+
+# La mission <mark>continue</mark>
+
+<div class="promo">
+<a class="promo__poster" href="https://guild.host/events/lia-ne-sauvera-pas-vos-hhg83l" target="_blank" rel="noopener"><PublicImg class="promo__img" src="images/coda-telier-4-mars.jpg" alt="Affiche du coda_telier du jeudi 4 mars à 17 h 30 : « L'IA ne sauvera pas vos réunions mais ces 2 heures, oui !!! », avec Yoan Thirion, à l'École Coda, 8 rue des Bons-Enfants, Dijon" /></a>
+<div class="promo__txt">
+<p class="promo__galaxy">Dans une autre galaxie lointaine, très lointaine…<br><strong>Coda.</strong></p>
+
+- **2 heures** pour découvrir d'autres outils de facilitation
+- Des réunions qui avancent, **sans IA**
+
+<a class="promo__qr" href="https://guild.host/events/lia-ne-sauvera-pas-vos-hhg83l" target="_blank" rel="noopener">
+<PublicImg src="images/qr-coda-telier.svg" alt="QR code vers la page d'inscription sur guild.host" />
+<span><strong>Inscription</strong><br>Scanne le QR code<br><em>guild.host</em></span>
+</a>
+</div>
+</div>
+
+<style scoped>
+.promo { display: grid; grid-template-columns: 1.35fr 1fr; gap: 36px; align-items: center; margin-top: 14px; }
+.promo :deep(.promo__img) { display: block; width: 100%; border-radius: 14px; box-shadow: 0 0 28px rgba(47, 184, 255, .28); }
+.promo__galaxy { font-family: var(--title); color: var(--saber-blue); font-size: 19px; line-height: 1.45; margin: 0 0 14px; }
+.promo__galaxy strong { color: var(--accent); font-size: 1.5em; letter-spacing: .04em; }
+.promo__txt li { font-size: 18px; }
+.promo__poster { display: block; }
+.promo__qr { display: flex; align-items: center; gap: 18px; margin-top: 14px; padding: 12px 16px; border-radius: 12px; background: var(--hl); color: var(--onhl); text-decoration: none; }
+.promo__qr :deep(img) { display: block; width: 118px; height: 118px; border-radius: 6px; }
+.promo__qr span { font-size: 17px; line-height: 1.4; }
+.promo__qr strong { font-size: 1.2em; }
+.promo__qr em { font-style: normal; opacity: .75; }
+</style>
+
+<!--
+Pour qui veut aller plus loin : le coda_telier du jeudi 4 mars, à 17 h 30, à l'École Coda (Dijon). Deux heures pour pratiquer d'autres outils de facilitation et rendre les réunions utiles. Inscription sur guild.host.
+-->

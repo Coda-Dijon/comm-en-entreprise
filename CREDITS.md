@@ -48,6 +48,7 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 - `SwLogo.vue` : titre de couverture façon logo de film, dessiné en CSS avec la police Orbitron. Ni le logo ni la police officiels de la saga ne sont utilisés.
 - `OpeningCrawl.vue` : texte d'ouverture qui défile en perspective (Épisodes I et II), écrit pour ce cours.
 - `EndCredits.vue` : générique de fin (fermeture en iris, puis cartons), écrit pour ce cours.
+- `RoundTimer.vue` : minuteur à tours avec mini alarme (Web Audio, sans fichier son), écrit pour ce cours.
 - `ChapterText.vue` : présentation des chapitres, texte posé en fondu puis fondu au noir, écrit pour ce cours.
 - `Saber.vue` et `theme/saber.ts` : sabres lasers en CSS. Chaque module a sa couleur de lame (bleu, vert, violet, rouge pour les freins).
 

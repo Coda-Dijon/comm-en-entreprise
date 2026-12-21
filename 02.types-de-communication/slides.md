@@ -53,14 +53,23 @@ Une fois de plus, personne n'a prévenu Lando. Quel canal aurait permis de prév
 3. On continue : **3 dessins et 3 mots**. Chaque personne ne voit que l'étape d'avant.
 
 </div>
+<div class="sa-side">
 <div class="box box--accent">
 
 Un carnet par personne : toutes les chaînes tournent en même temps.
 
 </div>
+<RoundTimer />
+</div>
 </div>
 
+<style scoped>
+.sa-side { display: flex; flex-direction: column; gap: 12px; }
+.sa-side .box p { margin: 0; }
+</style>
+
 <!--
+Minuteur : 45 secondes pour dessiner, 20 secondes pour écrire le mot. À zéro, une mini alarme sonne et le bandeau dit de plier et de passer le carnet, puis qui prend la main. Cliquer sur « Tour suivant » pour lancer le tour d'après.
 Mots de départ : mélanger des mots concrets (vaisseau, carte, base cachée) et des mots abstraits qui dérivent davantage (confiance, trahison, urgence, embuscade).
 Il faut au moins 6 personnes pour 3 passages de chaque sans répétition.
 À distance : Gartic Phone.

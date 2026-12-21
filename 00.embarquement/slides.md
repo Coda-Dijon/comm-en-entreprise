@@ -127,6 +127,21 @@ L'équipe arrive, cartographie la mission, rend compte au conseil, décide de la
 | **Le Messager**        | Lando Calrissian  | Sociable, négocie, fait le lien avec l'extérieur  |
 | **Le Cœur**            | Chewbacca         | Veille sur tout le monde, sent quand l'ambiance se tend  |
 
+<div class="crew-chief" v-click>
+<span class="crew-chief__tag" >La hiérarchie</span>
+<p><strong>Mon Mothma</strong>, cheffe de l'Alliance rebelle. Elle n'est pas dans l'équipage : elle préside le conseil et valide les missions. C'est à elle qu'on rend compte.</p>
+</div>
+
+<style scoped>
+.crew-chief { display: flex; align-items: center; gap: 16px; margin-top: 14px; padding: 10px 16px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; }
+.crew-chief__tag { flex: none; font-family: var(--title); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.crew-chief p { margin: 0; font-size: 17px; line-height: 1.4; }
+</style>
+
+<!--
+Mon Mothma ne se tire pas au sort : c'est le personnage de la hiérarchie. On la retrouve dans les quatre oreilles (module 01), puis dans la scène du changement d'itinéraire (module 03), où Leia doit obtenir son accord.
+-->
+
 ---
 layout: statement
 ---

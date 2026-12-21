@@ -1,0 +1,26 @@
+00.embarquement/slides.md
+  s_9032573c62a148::t_03ca1876e3cadf 130-144
+CREDITS.md
+  s_9032573c62a148::t_567985274756ac 51
+02.types-de-communication/slides.md
+  s_9032573c62a148::t_298c8b77d09839 56,62,64-69,72
+components/RoundTimer.vue
+  s_9032573c62a148::t_501e6258a14868 1-116,121-123,126-127,130-131,135-136,140-144,163
+  s_9032573c62a148::t_681478085e52e0 117-120,124-125,128-129,132-134,137-139,145-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f32077139a378689da02909843425f6a75e99c0",
+  "prompts": {},
+  "sessions": {
+    "s_9032573c62a148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f09b171a-7cb7-4421-a163-fe61d3f0985c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

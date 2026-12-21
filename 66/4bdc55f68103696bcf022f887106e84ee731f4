@@ -1,0 +1,28 @@
+04.process-com/slides.md
+  s_9032573c62a148::t_f494d1a9fcd134 398
+  s_9032573c62a148::t_e545276961d6ef 425,434,453
+  s_9032573c62a148::t_79636b1bf06a0a 459,466
+  s_9032573c62a148::t_11633bc8db6547 386,392,424,458
+artefacts/04-process-com/fiche-vaisseau.html
+  s_9032573c62a148::t_4a0659b8ca97cb 28,69,86-91,94,97,99,109
+  s_9032573c62a148::t_b8969de52fde37 46-49,56,116-117
+  s_9032573c62a148::t_ac5adab25de104 11-12,42-45,50-55,57-59,63,65,104,115,119-127,153
+styles/star-wars.css
+  s_9032573c62a148::t_79636b1bf06a0a 667-675
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "664bdc55f68103696bcf022f887106e84ee731f4",
+  "prompts": {},
+  "sessions": {
+    "s_9032573c62a148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f09b171a-7cb7-4421-a163-fe61d3f0985c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

@@ -139,7 +139,7 @@ Ne pas montrer le détail des comportements avant le jeu : il est révélé apr�
 # Qu'avez-vous vu ?
 
 - L'observation **devine les cartes**
-- **Lesquels** de ces comportements avez-vous vus dans une vraie réunion ce mois-ci ?
+- **Lesquels** de ces comportements avez-vous vus dans une vraie réunion ?
 - Qu'aurait-on pu faire pour **faciliter** ?
 
 <div class="box" v-click>
@@ -383,8 +383,6 @@ Pour la mini-réunion qui suit : chaque personne peut ouvrir avec un Meeting Wiz
 </div>
 </div>
 
-> C-3PO montre la différence : l'expertise donne la réponse, la facilitation pose la question.
-
 <p class="more">D'autres outils : <a href="https://www.sessionlab.com/library" target="_blank" rel="noopener">SessionLab</a> · <a href="https://www.liberatingstructures.com/ls-menu/" target="_blank" rel="noopener">Liberating Structures</a> · <a href="https://toolbox.hyperisland.com/" target="_blank" rel="noopener">Hyper Island Toolbox</a> · <a href="https://retromat.org/fr/" target="_blank" rel="noopener">Retromat</a> · <a href="https://pipdecks.com/products/workshop-tactics" target="_blank" rel="noopener">Workshop Tactics</a></p>
 
 <style scoped>
@@ -401,3 +399,5 @@ Pour la mini-réunion qui suit : chaque personne peut ouvrir avec un Meeting Wiz
 <p class="lead">La facilitation n'est pas réservée à la personne qui anime : <mark>tout le monde</mark> peut aider une réunion à avancer.</p>
 
 Quel geste de facilitation ferez-vous, même sans animer ?
+
+Si toutes les réunions étaient facilitées, qu'est-ce que cela changerait ?

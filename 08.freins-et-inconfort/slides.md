@@ -260,19 +260,33 @@ Faire le lien avec les cartes du Daily Stand-up from hell : l'Empereur, C-3PO, L
 - **Client·e** : raconte sa situation en CNV
 - **Consultant·es** : rôle, sentiment, besoin
 - **3 tours de 10'** : chaque personne passe une fois
+- **Joker** possible. Tout **reste dans le trio**
 
 </div>
-<div class="box box--accent">
-
-**Joker** possible. Tout **reste dans le trio**.
-
+<div class="troika-side">
+<RoundTimer compact next-label="Temps suivant" :rounds="troikaRounds" done-stop="Fin des trois tours." done-then="Débrief collectif : qu'est-ce que ça fait d'écouter les autres parler de soi, dos tourné ?" />
 </div>
 </div>
+
+<script setup>
+const temps = k => [
+  { group: `Tour ${k}/3 · Temps 1/4`, role: 'Récit', action: 'La personne cliente raconte en CNV', seconds: 120,
+    stop: 'Fin du récit.', then: '<strong>Temps 2</strong> : questions de clarification, pas de conseils' },
+  { group: `Tour ${k}/3 · Temps 2/4`, role: 'Questions', action: 'Questions de clarification uniquement', seconds: 60,
+    stop: 'Fin des questions.', then: '<strong>Temps 3</strong> : la personne cliente tourne sa chaise' },
+  { group: `Tour ${k}/3 · Temps 3/4`, role: 'Dos tourné', action: 'Le duo échange, la personne cliente écoute', seconds: 300,
+    stop: 'La personne cliente se retourne.', then: "<strong>Temps 4</strong> : elle dit ce qu'elle garde, sans se justifier" },
+  { group: `Tour ${k}/3 · Temps 4/4`, role: 'Retour', action: "La personne cliente dit ce qu'elle garde", seconds: 120,
+    stop: 'Changement de rôles !', then: `Une autre personne devient <strong>cliente</strong> : tour ${k + 1}/3` },
+]
+const troikaRounds = [...temps(1), ...temps(2), ...temps(3)]
+</script>
 
 <style scoped>
 .troika-cols { margin-top: 6px; align-items: center; grid-template-columns: 1.7fr 1fr; }
 .troika-cols li { font-size: 18px; line-height: 1.35; }
-.troika-cols .box p { font-size: 17px; }
+.troika-cols .box p { font-size: 17px; margin: 0; }
+.troika-side { display: flex; flex-direction: column; gap: 10px; }
 </style>
 
 <p class="source">Troika Consulting · Liberating Structures (Henri Lipmanowicz et Keith McCandless)</p>
@@ -284,7 +298,7 @@ Temps 1 (2') : la personne cliente raconte ce qu'elle a vécu en CNV : « Quand 
 Temps 2 (1') : questions de clarification uniquement, pas de conseils.
 Temps 3 (5') : la personne cliente tourne sa chaise et écoute sans intervenir. Les consultant·es échangent sur ce qu'elles et ils entendent : quel rôle du triangle ? quel sentiment, quel besoin ? quelle demande possible ? quelle première phrase ?
 Temps 4 (2') : la personne cliente se retourne et dit ce qu'elle garde, sans se justifier ni répondre aux idées.
-Annoncer chaque temps à voix haute, minuteur visible. Si le temps manque : deux tours seulement.
+Annoncer chaque temps à voix haute. Le minuteur du slide enchaîne les 4 temps de chaque tour (2', 1', 5', 2') : à chaque fin de temps, une mini alarme sonne et le bandeau dit ce qui change ; cliquer sur « Temps suivant » pour lancer le temps d'après. Si le temps manque : deux tours seulement.
 Débrief collectif sur le format, pas sur les histoires : qu'est-ce que ça fait d'écouter les autres parler de soi, dos tourné ?
 -->
 

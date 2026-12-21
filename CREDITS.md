@@ -49,6 +49,7 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 - `OpeningCrawl.vue` : texte d'ouverture qui défile en perspective (Épisodes I et II), écrit pour ce cours.
 - `EndCredits.vue` : générique de fin (fermeture en iris, puis cartons), écrit pour ce cours.
 - `RoundTimer.vue` : minuteur à tours avec mini alarme (Web Audio, sans fichier son), écrit pour ce cours.
+- `Chrono.vue` : chronomètre avec bouton « Trouvé ! » et mini alarme, écrit pour ce cours.
 - `ChapterText.vue` : présentation des chapitres, texte posé en fondu puis fondu au noir, écrit pour ce cours.
 - `Saber.vue` et `theme/saber.ts` : sabres lasers en CSS. Chaque module a sa couleur de lame (bleu, vert, violet, rouge pour les freins).
 

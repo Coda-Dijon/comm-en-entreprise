@@ -311,7 +311,7 @@ Points à faire émerger :
 - le signal est rapide mais ne porte pas d'heure précise
 - le holo-message montre le lieu mais l'heure reste à interpréter.
 
-La confirmation « par le même canal » rend visible la boucle de retour absente du schéma de Shannon (module 1).
+La confirmation « par le même canal » rend visible la boucle de retour absente du schéma de Shannon (module 01).
 
 Faire noter les observations : elles servent à remplir la grille « quel canal pour quel message » de la slide suivante.
 -->

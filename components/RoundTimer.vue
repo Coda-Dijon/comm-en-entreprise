@@ -1,18 +1,23 @@
 <!--
-Minuteur à tours pour les ateliers en rotation (Specifier and Artist).
+Minuteur à tours pour les ateliers en rotation (Specifier and Artist, Troika Consulting).
 Chaque tour a un rôle et une durée ; à zéro, une mini alarme sonne (Web Audio, sans fichier)
 et un bandeau dit qui change. Le tour suivant démarre au clic.
+Par tour, facultatif : group (remplace « Tour n/N » dans l'en-tête), stop et then (messages de fin de tour).
 Les boutons arrêtent la propagation du clic pour ne pas faire avancer le slide.
 -->
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useNav } from '@slidev/client'
 
-interface Round { role: string; action: string; seconds: number }
+interface Round { role: string; action: string; seconds: number; group?: string; stop?: string; then?: string }
 
 const props = withDefaults(defineProps<{
   rounds?: Round[]
   handoff?: string
+  doneStop?: string
+  doneThen?: string
+  compact?: boolean
+  nextLabel?: string
 }>(), {
   rounds: () => [
     { role: 'Artist', action: 'Dessinez le mot', seconds: 45 },
@@ -23,6 +28,9 @@ const props = withDefaults(defineProps<{
     { role: 'Specifier', action: "Écrivez le mot d'arrivée", seconds: 20 },
   ],
   handoff: 'Pliez, puis passez le carnet à la personne à votre gauche',
+  nextLabel: 'Tour suivant',
+  doneStop: 'Dépliez les carnets.',
+  doneThen: "Comparez le mot de départ et le mot d'arrivée.",
 })
 
 const { isPrintMode } = useNav()
@@ -105,7 +113,7 @@ const label = computed(() => ({
   idle: 'Démarrer',
   running: 'Pause',
   paused: 'Reprendre',
-  ring: `Tour suivant`,
+  ring: props.nextLabel,
   done: 'Recommencer',
 }[state.value]))
 
@@ -114,24 +122,27 @@ onBeforeUnmount(() => { stop(); audio?.close() })
 </script>
 
 <template>
-  <div class="rtimer" :class="`is-${state}`">
+  <div class="rtimer" :class="[`is-${state}`, { 'is-compact': compact }]">
     <div class="rtimer__head">
-      <span class="rtimer__round">Tour {{ index + 1 }}/{{ rounds.length }}</span>
+      <span class="rtimer__round">{{ round.group ?? `Tour ${index + 1}/${rounds.length}` }}</span>
       <span class="rtimer__role">{{ round.role }}</span>
     </div>
 
     <template v-if="state === 'ring' && next">
-      <p class="rtimer__alert"><strong>Stop !</strong> {{ handoff }}.</p>
-      <p class="rtimer__next">Au tour des <strong>{{ next.role }}s</strong> : {{ next.action.toLowerCase() }}</p>
+      <p class="rtimer__alert"><strong>Stop !</strong> {{ round.stop ?? `${handoff}.` }}</p>
+      <p v-if="round.then" class="rtimer__next" v-html="round.then" />
+      <p v-else class="rtimer__next">Au tour des <strong>{{ next.role }}s</strong> : {{ next.action.toLowerCase() }}</p>
     </template>
     <template v-else-if="state === 'done'">
-      <p class="rtimer__alert"><strong>Stop !</strong> Dépliez les carnets.</p>
-      <p class="rtimer__next">Comparez le mot de départ et le mot d'arrivée.</p>
+      <p class="rtimer__alert"><strong>Stop !</strong> {{ doneStop }}</p>
+      <p class="rtimer__next">{{ doneThen }}</p>
     </template>
     <template v-else>
-      <div class="rtimer__clock">{{ clock }}</div>
-      <div class="rtimer__bar"><span :style="{ transform: `scaleX(${progress})` }" /></div>
-      <p class="rtimer__action">{{ round.action }}</p>
+      <div class="rtimer__body">
+        <div class="rtimer__clock">{{ clock }}</div>
+        <div class="rtimer__bar"><span :style="{ transform: `scaleX(${progress})` }" /></div>
+        <p class="rtimer__action">{{ round.action }}</p>
+      </div>
     </template>
 
     <div class="rtimer__btns">
@@ -159,5 +170,15 @@ onBeforeUnmount(() => { stop(); audio?.close() })
 .rtimer__btns { display: flex; gap: 8px; margin-top: 8px; }
 .rtimer__btn { font: 700 14px var(--font); padding: 5px 12px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg); cursor: pointer; }
 .rtimer__btn.is-main { flex: 1; background: var(--hl); color: var(--onhl); border-color: var(--hl); }
+.is-compact { padding: 8px 12px; }
+.is-compact .rtimer__body { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "clock action" "bar bar"; align-items: center; column-gap: 14px; margin-top: 2px; }
+.is-compact .rtimer__body .rtimer__clock { grid-area: clock; }
+.is-compact .rtimer__body .rtimer__action { grid-area: action; }
+.is-compact .rtimer__body .rtimer__bar { grid-area: bar; margin-top: 4px; }
+.is-compact .rtimer__clock { font-size: 34px; }
+.is-compact .rtimer__action { margin: 0; text-align: left; font-size: 14px; line-height: 1.3; }
+.is-compact .rtimer__alert, .is-compact .rtimer__next { font-size: 14px; margin-top: 3px; }
+.is-compact .rtimer__btns { margin-top: 6px; }
+.is-compact .rtimer__btn { padding: 3px 10px; font-size: 13px; }
 .rtimer__btn:hover { filter: brightness(1.1); }
 </style>

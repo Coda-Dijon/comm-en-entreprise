@@ -37,10 +37,18 @@ Leia tranche : désormais, tout ce qui compte sera visible, sur une carte, sous 
 
 <p class="lead">Combien de temps faut-il pour retrouver <mark>une décision</mark> dans un fil de <mark>40 messages</mark> ?</p>
 
-Chronométrez-vous sur le fil affiché.
+<div class="find-row">
+<p>Chronométrez-vous sur le fil affiché : <strong>quelle heure</strong>, <strong>quel lieu</strong>, <strong>qui est au courant</strong> ?</p>
+<Chrono label="Recherche en cours" found="Décision trouvée en" />
+</div>
+
+<style scoped>
+.find-row { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 18px; }
+.find-row p { margin: 0; max-width: 560px; }
+</style>
 
 <!--
-Projeter le fil (lien en haut à droite) et lancer son chronomètre. Question aux équipes : quelle heure, quel lieu, qui est au courant ? On arrête quand une équipe a les trois réponses.
+Projeter le fil (lien en haut à droite) et lancer le chronomètre du slide (« Démarrer »). Cliquer sur « Trouvé ! » quand une équipe a les trois réponses : une mini alarme sonne et le temps reste affiché. Question aux équipes : quelle heure, quel lieu, qui est au courant ? On arrête quand une équipe a les trois réponses.
 Dans l'histoire : la décision « départ à 6h, hangar nord » est au message 27, Han écrit encore « Ok pour 8h » au message 31, et Lando n'est ni dans le canal ni mentionné.
 Le bouton « Révéler » surligne les messages 27 et 31 pour le débrief. La version imprimée (un exemplaire par équipe) a une page de réponses pour l'équipe d'animation.
 -->

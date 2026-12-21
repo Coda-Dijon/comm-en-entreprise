@@ -383,19 +383,19 @@ Les types qui reviennent souvent dans un récit de rêve : Imagineur (« et si�
 <p class="ex">« Tu as l'air épuisé. Je prends ton quart, va dormir. »</p>
 <p class="who">Pour <b>Chewbacca</b><br>empathique</p>
 </div>
-<div class="card" data-pcm="analyseur">
+<div class="card" data-pcm="analyseur" v-click>
 <span class="card__key">Interrogatif</span>
 <p class="tone">Une question, une information</p>
 <p class="ex">« On sort de l'hyperespace quand ? »<br>« Dans six heures. »</p>
 <p class="who">Pour <b>C-3PO, Leia, Luke</b><br>analyseur, persévérant, imagineur</p>
 </div>
-<div class="card" data-pcm="energiseur">
+<div class="card" data-pcm="energiseur" v-click>
 <span class="card__key">Ludique</span>
 <p class="tone">Légèreté, jeu, énergie</p>
 <p class="ex">« Une ceinture d'astéroïdes ? Génial, on va s'amuser ! »</p>
 <p class="who">Pour <b>Han</b><br>énergiseur</p>
 </div>
-<div class="card" data-pcm="promoteur">
+<div class="card" data-pcm="promoteur" v-click>
 <span class="card__key">Directif</span>
 <p class="tone">Court, à l'impératif, sans détour</p>
 <p class="ex">« Vérifie le réacteur. Rapport dans dix minutes. »</p>
@@ -422,6 +422,8 @@ Revenir au binôme de la connexion : sur quel canal avez-vous entendu le rêve d
 -->
 
 ---
+clicks: 6
+---
 
 <span class="kicker">Concepts</span>
 
@@ -429,7 +431,7 @@ Revenir au binôme de la connexion : sur quel canal avez-vous entendu le rêve d
 
 <span class="scene">Sous stress, on descend d'un étage… et on joue un rôle bien connu</span>
 
-<div class="pcm-table needs-hl">
+<div class="pcm-table needs-hl rows-reveal" :data-shown="$clicks">
 
 | Type | 1er degré : le signal | 2e degré : le masque | Le besoin à nourrir |
 |------|-----------------------|----------------------|---------------------|
@@ -448,17 +450,20 @@ Revenir au binôme de la connexion : sur quel canal avez-vous entendu le rêve d
 </style>
 
 <!--
+Les lignes apparaissent une à une, à chaque clic : présenter un type à la fois.
 Faire le lien avec les cartes du Daily Stand-up from hell (Jour 2) : C-3PO qui surcontrôle par le détail, Luke en retrait, Han qui blâme.
 Le stress vient d'un besoin non nourri : on ne « répare » pas la personne, on nourrit le besoin et on lui parle sur son canal.
 -->
 
+---
+clicks: 6
 ---
 
 <span class="kicker">Concepts</span>
 
 # Remettre un pilote en vol
 
-<div class="pcm-table">
+<div class="pcm-table rows-reveal" :data-shown="$clicks">
 
 | Type | Ce qui remotive | À éviter |
 |------|-----------------|----------|

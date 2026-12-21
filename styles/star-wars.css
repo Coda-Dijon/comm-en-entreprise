@@ -664,3 +664,12 @@ html:root .gc-dark {
 .fb-points li span { display: block; margin-top: 2px; font-size: 18px; color: var(--muted); }
 .fb-tags { margin-top: 28px; gap: 8px; }
 .fb-tags span { font-size: 18px; padding: 6px 12px; }
+
+/* Tableau révélé ligne par ligne : frontmatter « clicks: N » et <div class="rows-reveal" :data-shown="$clicks"> (jusqu'à 6 lignes) */
+.rows-reveal tbody tr { opacity: 0; transform: translateY(6px); transition: opacity .35s ease, transform .35s ease; }
+.rows-reveal[data-shown="1"] tbody tr:nth-child(-n+1),
+.rows-reveal[data-shown="2"] tbody tr:nth-child(-n+2),
+.rows-reveal[data-shown="3"] tbody tr:nth-child(-n+3),
+.rows-reveal[data-shown="4"] tbody tr:nth-child(-n+4),
+.rows-reveal[data-shown="5"] tbody tr:nth-child(-n+5),
+.rows-reveal[data-shown="6"] tbody tr { opacity: 1; transform: none; }

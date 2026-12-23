@@ -1,0 +1,42 @@
+package.json
+  s_9032573c62a148::t_3f848d568e7391 8-9
+04.process-com/slides.md
+  s_9032573c62a148::t_e36e28c7db64f3 65-88,90-94
+  s_9032573c62a148::t_053a1cba455e2b 89
+scripts/ressources-pdf.js
+  s_9032573c62a148::t_3f848d568e7391 1-16
+CREDITS.md
+  s_9032573c62a148::t_142979486dbc77 54
+  s_9032573c62a148::t_cc74fd79d05829 44
+artefacts/09-cloture-et-evaluation/ressources.html
+  s_9032573c62a148::t_011ce95f7ffecc 16-22,54,59,61,74,83,91,102,111,122,127,131,144,153,163,193
+  s_9032573c62a148::t_588a223d1d0cb0 156
+  s_9032573c62a148::t_1838c973190b10 1-15,23-53,55-58,60,62-73,75-80,82,84-90,92-101,103-110,112-121,123-126,128-130,132-143,145-152,154-155,157-162,164-192,194-197
+  s_9032573c62a148::t_e3618332bfafae 81
+artefacts/09-cloture-et-evaluation/qr-coda-telier.svg
+  s_9032573c62a148::t_e3618332bfafae 1
+09.cloture-et-evaluation/slides.md
+  s_9032573c62a148::t_f56d3d754d83a9 244-268,270-298
+  s_9032573c62a148::t_2c71f2ce267bce 269
+components/VideoPreview.vue
+  s_9032573c62a148::t_9bc1b8f91716c8 42,61
+  s_9032573c62a148::t_54516fad32ae2e 1-41,43-60,62-63
+public/images/qr-ressources.svg
+  s_9032573c62a148::t_8198d8b2651a08 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b41b42c8ed43667d127e8b9691f8b4e0084a336d",
+  "prompts": {},
+  "sessions": {
+    "s_9032573c62a148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f09b171a-7cb7-4421-a163-fe61d3f0985c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

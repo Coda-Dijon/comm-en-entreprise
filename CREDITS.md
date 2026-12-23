@@ -41,6 +41,7 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 - **Workshop Tactics** : Charles Burdett, *Workshop Tactics*, Pip Decks (2021), <https://pipdecks.com>. Deux cartes reformulées en français dans le module 06 (Meeting Wizard, d'après Hoier, Hersted et Lausten ; Democratic Discussion, d'après Jim Benson et Jeremy Lightsmith). Les illustrations et le texte des cartes ne sont pas reproduits ; seule la photo du paquet (`public/images/workshop-tactics-box.webp`, issue de pipdecks.com) illustre la référence. Workshop Tactics et Pip Decks sont des marques déposées.
 - **Canevas de préparation à la facilitation** : `artefacts/06-facilitation/canevas-facilitation.html`, inspiré d'un canevas de préparation existant (but, personnes et inputs, espace, processus, moi). Liens vers d'autres outils : SessionLab (sessionlab.com/library), Liberating Structures (liberatingstructures.com), Hyper Island Toolbox (toolbox.hyperisland.com), Retromat (retromat.org).
 - **Affiche du coda_telier du 4 mars** : `public/images/coda-telier-4-mars.jpg`, issue de la page de l'événement sur guild.host, utilisée en fin de module 09 pour annoncer l'atelier.
+- **Ressources de la mission** : `artefacts/09-cloture-et-evaluation/ressources.html` et sa version PDF `ressources.pdf` (générée par `npm run ressources`), présentées sur le dernier slide. Couvertures de livres (`artefacts/09-cloture-et-evaluation/couvertures/`) issues d'Open Library (covers.openlibrary.org), reproduites en vignette pour identifier les ouvrages ; droits réservés aux éditeurs. Les vidéos citées restent hébergées par leurs auteurs sur YouTube.
 - **Test en ligne** : <https://owlnext-fr.github.io/process-gomme/>, lien externe proposé en conclusion du module 04.
 
 ## Habillage
@@ -50,6 +51,7 @@ Toutes les illustrations sont dessinées pour ce cours, en SVG et en CSS, dans `
 - `EndCredits.vue` : générique de fin (fermeture en iris, puis cartons), écrit pour ce cours.
 - `RoundTimer.vue` : minuteur à tours avec mini alarme (Web Audio, sans fichier son), écrit pour ce cours.
 - `Chrono.vue` : chronomètre avec bouton « Trouvé ! » et mini alarme, écrit pour ce cours.
+- `VideoPreview.vue` : aperçu de vidéo YouTube lancé d'un clic (lecteur youtube-nocookie chargé seulement au clic), écrit pour ce cours. Miniature de la vidéo « Qu'est-ce que la Process Communication Model ? » (chaîne Process Communication Model, module 04) dans `public/images/videos/`, droits réservés à son auteur.
 - `ChapterText.vue` : présentation des chapitres, texte posé en fondu puis fondu au noir, écrit pour ce cours.
 - `Saber.vue` et `theme/saber.ts` : sabres lasers en CSS. Chaque module a sa couleur de lame (bleu, vert, violet, rouge pour les freins).
 

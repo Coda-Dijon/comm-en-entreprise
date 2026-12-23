@@ -241,3 +241,58 @@ Merci pour ces deux jours de mission.
 <!--
 Pour qui veut aller plus loin : le coda_telier du jeudi 4 mars, à 17 h 30, à l'École Coda (Dijon). Deux heures pour pratiquer d'autres outils de facilitation et rendre les réunions utiles. Inscription sur guild.host.
 -->
+
+---
+
+<span class="kicker">Pour aller plus loin</span>
+
+<Artefacts :items="[['09-cloture-et-evaluation/ressources.pdf', 'Ressources (PDF)'], ['09-cloture-et-evaluation/ressources.html', 'Version web']]" />
+
+# La bibliothèque <mark>de la mission</mark>
+
+<div class="biblio">
+<div class="biblio__shelf">
+<PublicImg src="artefacts/09-cloture-et-evaluation/couvertures/ansembourg.jpg" alt="Cessez d'être gentil, soyez vrai !, Thomas d'Ansembourg" />
+<PublicImg src="artefacts/09-cloture-et-evaluation/couvertures/rosenberg.jpg" alt="Les mots sont des fenêtres, Marshall B. Rosenberg" />
+<PublicImg src="artefacts/09-cloture-et-evaluation/couvertures/schulz.jpg" alt="Miteinander reden, Friedemann Schulz von Thun" />
+<PublicImg src="artefacts/09-cloture-et-evaluation/couvertures/collignon.jpg" alt="Comment leur dire… La Process Communication, Gérard Collignon" />
+<PublicImg src="artefacts/09-cloture-et-evaluation/couvertures/lipmanowicz.jpg" alt="The Surprising Power of Liberating Structures" />
+<PublicImg class="is-wrap" src="artefacts/09-cloture-et-evaluation/couvertures/karpman.jpg" alt="A Game Free Life, Stephen B. Karpman" />
+</div>
+<div class="biblio__side">
+<p class="lead">Tout ce qui a été cité pendant ces deux jours, <strong>partie par partie</strong>, avec des vidéos pour revoir chaque sujet.</p>
+<div class="biblio__stats">
+<span><b>14</b> livres</span>
+<span><b>11</b> vidéos</span>
+<span><b>11</b> sites et outils</span>
+</div>
+<a class="biblio__qr" href="artefacts/09-cloture-et-evaluation/ressources.pdf" target="_blank" rel="noopener">
+<PublicImg src="images/qr-ressources.svg" alt="QR code vers le PDF des ressources" />
+<span><strong>Le PDF des ressources</strong><br>Scannez pour l'emporter<br><em>liens cliquables</em></span>
+</a>
+</div>
+</div>
+
+<style scoped>
+.biblio { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; margin-top: 18px; }
+.biblio__shelf { display: flex; align-items: flex-end; justify-content: center; padding: 0 0 14px; border-bottom: 6px solid var(--line); }
+.biblio__shelf :deep(img) { width: 104px; height: 156px; object-fit: cover; border-radius: 3px; margin-left: -14px; box-shadow: -6px 6px 18px rgba(0, 0, 0, .6); transform: rotate(var(--r, 0deg)); transition: transform .2s; }
+.biblio__shelf :deep(img:first-child) { margin-left: 0; }
+.biblio__shelf :deep(img:nth-child(odd)) { --r: -3deg; }
+.biblio__shelf :deep(img:nth-child(even)) { --r: 2deg; }
+.biblio__shelf :deep(img.is-wrap) { object-position: right center; }
+.biblio__shelf :deep(img:hover) { transform: translateY(-10px) rotate(0); }
+.biblio__side .lead { margin: 0 0 14px; }
+.biblio__stats { display: flex; gap: 18px; margin-bottom: 16px; font-size: 16px; color: var(--muted); }
+.biblio__stats b { display: block; font-family: var(--title); font-size: 30px; color: var(--saber-blue); line-height: 1.1; }
+.biblio__qr { display: flex; align-items: center; gap: 18px; padding: 12px 16px; border-radius: 12px; background: var(--hl); color: var(--onhl); text-decoration: none; }
+.biblio__qr :deep(img) { width: 112px; height: 112px; border-radius: 6px; display: block; }
+.biblio__qr span { font-size: 17px; line-height: 1.4; }
+.biblio__qr strong { font-size: 1.15em; }
+.biblio__qr em { font-style: normal; opacity: .75; }
+</style>
+
+<!--
+Le PDF reprend toutes les ressources externes citées dans les slides, partie par partie : livres (avec leur couverture), articles, sites, outils, et une sélection de vidéos (Rosenberg, d'Ansembourg, Kahler, Mehrabian, Karpman, Troika). Le QR code mène à la version publiée sur le site du cours.
+La version web (ressources.html) sert de source : après modification, régénérer le PDF avec « npm run ressources ».
+-->

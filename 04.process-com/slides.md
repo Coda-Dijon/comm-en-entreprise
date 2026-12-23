@@ -62,6 +62,36 @@ Vous pouvez lancer l'exemple : « Mon rêve, c'est d'ouvrir une école de pilota
 
 ---
 
+<span class="kicker">Concepts · vidéo · 5'</span>
+
+# La Process Com <mark>en 4 minutes</mark>
+
+<div class="pcm-video">
+<VideoPreview id="JaKloM93Q2g" title="Qu'est-ce que la Process Communication Model ?" channel="Process Communication Model · chaîne officielle" duration="4:21" />
+<div class="pcm-video__watch">
+<span class="card__key">Pendant la vidéo, repérez</span>
+
+- Les **six types** de personnalité
+- La **base** et la **phase** : ce qui ne change pas, ce qui évolue
+- Le **canal** : parler à l'autre dans sa langue
+
+</div>
+</div>
+
+<style scoped>
+.pcm-video { display: grid; grid-template-columns: 1.75fr 1fr; gap: 32px; align-items: center; margin-top: 10px; }
+.pcm-video__watch ul { margin: 8px 0 0; }
+.pcm-video__watch li { font-size: 19px; line-height: 1.4; margin: 6px 0; }
+</style>
+
+<!--
+Lancer la vidéo d'un clic sur l'aperçu (elle s'arrête si on change de slide). Elle est en français, 4 minutes 21, sur la chaîne officielle Process Communication Model.
+Avant de lancer : donner les trois choses à repérer. Après : demander au groupe ce qu'il a retenu de chaque point, puis enchaîner sur d'où vient le modèle (Taibi Kahler, la NASA), avant l'immeuble, qui reprend la base et la phase.
+Si la connexion manque : la vidéo est aussi dans le PDF des ressources (dernier slide).
+-->
+
+---
+
 <span class="kicker">Concepts · contexte</span>
 
 # La Process Com, <mark>d'où ça vient ?</mark>
